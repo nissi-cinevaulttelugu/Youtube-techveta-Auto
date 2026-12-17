@@ -1,3 +1,9 @@
 __pycache__/
 *.pyc
 .DS_Store
+
+# Private voice-clone recordings, profile pointer, and generated previews
+/voice_sample_1.wav
+/voice_sample_2.wav
+/.voice_clone/
+/voice_clone_output/
