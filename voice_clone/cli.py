@@ -234,6 +234,15 @@ def _setup(args) -> int:
 
 def _speak(args) -> int:
     client = _client(args)
+    if args.text_file:
+        try:
+            text = Path(args.text_file).expanduser().read_text(encoding="utf-8")
+        except (OSError, UnicodeError) as exc:
+            raise VoiceStudioError(f"Could not read the UTF-8 script file {args.text_file}: {exc}") from exc
+    else:
+        text = args.text or ""
+    if not text.strip():
+        raise VoiceStudioError("Text to speak must not be blank.")
     manifest = load_profile_manifest(args.profile_file)
     profile = client.get_profile(manifest["profile_id"])
     if profile.get("kind") != "clone" or not profile.get("ref_audio_path"):
@@ -250,7 +259,7 @@ def _speak(args) -> int:
         client,
         output=output,
         profile_id=manifest["profile_id"],
-        text=args.text,
+        text=text,
         language=args.language,
         engine_id=engine_id,
         response_format=args.format,
@@ -263,7 +272,7 @@ def _speak(args) -> int:
     for warning in qc.warnings:
         print(f"Audio warning: {warning}")
     if args.verify_pronunciation:
-        review = _pronunciation_review(client, path, args.text, args.language)
+        review = _pronunciation_review(client, path, text, args.language)
         if review["status"] == "pass":
             print(f"Pronunciation ASR check passed (WER {review['word_error_rate']:.1%}); listen before publishing.")
         elif review["status"] == "review":
@@ -298,8 +307,10 @@ def build_parser() -> argparse.ArgumentParser:
     setup.add_argument("--output-dir", default=str(DEFAULT_OUTPUT_DIR), help="directory for English/Telugu preview WAVs")
     setup.set_defaults(func=_setup)
 
-    speak = commands.add_parser("speak", help="generate WAV or MP3 using the saved clone profile only")
-    speak.add_argument("--text", required=True, help="text to synthesize (maximum 4096 characters)")
+    speak = commands.add_parser("speak", help="generate a complete WAV or MP3 voiceover using the saved clone profile only")
+    text_source = speak.add_mutually_exclusive_group(required=True)
+    text_source.add_argument("--text", help="short text to synthesize")
+    text_source.add_argument("--text-file", help="UTF-8 script file (up to 16,000 characters; long scripts are chunked by VoiceStudio)")
     speak.add_argument("--language", choices=("en", "te"), required=True, help="explicit language: en (English) or te (Telugu)")
     speak.add_argument("--format", choices=("wav", "mp3"), default="wav", help="output format (default: wav)")
     speak.add_argument("--output", help="destination path; extension must match --format")

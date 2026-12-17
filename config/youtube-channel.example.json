@@ -1,0 +1,30 @@
+{
+  "channel_name": "TechVeta",
+  "niche": "Practical technology, AI, apps, and digital tools",
+  "target_audience": "Telugu-speaking learners and everyday technology users in India",
+  "default_language": "te",
+  "language_name": "Telugu",
+  "technical_terms_language": "en",
+  "region": "India",
+  "default_video_format": "YouTube long-form explainer/tutorial",
+  "target_duration_minutes": 7,
+  "target_words_per_minute": 135,
+  "tone": [
+    "conversational",
+    "clear",
+    "practical",
+    "curious",
+    "honest"
+  ],
+  "avoid": [
+    "fake urgency",
+    "unverified statistics",
+    "invented prices or features",
+    "keyword stuffing",
+    "unrequested voice conversion"
+  ],
+  "voice_profile_file": ".voice_clone/profile.json",
+  "default_voiceover_format": "wav",
+  "production_output_directory": "production_packs",
+  "publish_automatically": false
+}

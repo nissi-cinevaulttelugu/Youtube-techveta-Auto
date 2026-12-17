@@ -1,10 +1,10 @@
 # Youtube-techveta-Auto
 
-Installed copy of the [youtube-agent-skill](https://github.com/Jakeschincariol/youtube-agent-skill) pack — its eleven Claude skills and six dependency-free Python tools, plus a twelfth `/yt-voiceover` skill and an optional local VoiceStudio integration. The original pack is MIT, by [Jake Schincariol](https://opusjake.ai); the added integration calls VoiceStudio's supported local HTTP API and does not bundle its code or models.
+Installed copy of the [youtube-agent-skill](https://github.com/Jakeschincariol/youtube-agent-skill) pack — its eleven original Claude skills and six dependency-free Python tools, plus `/yt-voiceover` and a new `/yt-produce` end-to-end workflow. The original pack is MIT, by [Jake Schincariol](https://opusjake.ai); the added VoiceStudio integration uses its supported local API and does not bundle its code or models.
 
-The original eleven skills work without signup or an API key. The optional voiceover integration requires a local VoiceStudio install and a clone-capable model, which is not included here.
+The original skills work without signup or an API key. The topic-to-video workflow defaults to Telugu-first TechVeta content; its optional voiceover requires local VoiceStudio, the user's two-sample clone profile, and an installed clone-capable model.
 
-Twelve Claude skills for a YouTube channel, with an optional personal voiceover workflow. The original skills help plan, script, package, edit, and optimize videos.
+Thirteen Claude skills for a YouTube channel, including one topic → production pack: script, edit blueprint, voiceover, and SEO together.
 
 One of them writes your script off 21 hook formulas and scores the hook before you waste a take on
 it. One lints the title and the thumbnail as a single pairing, because writing them separately is
@@ -18,27 +18,21 @@ channel, not by how big the channel is.
 
 ## Install
 
-Paste this into Claude:
-
-```
-https://github.com/Jakeschincariol/youtube-agent-skill
-
-Install this skill, then confirm /yt-script works.
-```
-
-Or do it yourself, in Claude Code:
+Install this repo in Claude Code to get the original skill pack plus the TechVeta production and voiceover flows:
 
 ```bash
-git clone https://github.com/Jakeschincariol/youtube-agent-skill.git
-cp -r youtube-agent-skill/skills/yt-* ~/.claude/skills/
+git clone https://github.com/nissi-cinevaulttelugu/Youtube-techveta-Auto.git
+cp -r Youtube-techveta-Auto/skills/yt-* ~/.claude/skills/
 ```
 
-Or as a plugin:
+Or install as a plugin:
 
 ```
-/plugin marketplace add Jakeschincariol/youtube-agent-skill
+/plugin marketplace add nissi-cinevaulttelugu/Youtube-techveta-Auto
 /plugin install youtube-agent
 ```
+
+The upstream pack by Jake Schincariol is at [Jakeschincariol/youtube-agent-skill](https://github.com/Jakeschincariol/youtube-agent-skill); this repository keeps its original attribution and adds the topic-to-video workflow.
 
 Project-local instead of global: copy the same folders into your repo's `.claude/skills/`. No Claude
 Code at all? Paste any single `SKILL.md` at the top of a chat and it runs as a mode. You lose the six
@@ -50,7 +44,7 @@ Then spend ten minutes on [`templates/voice.md`](templates/voice.md). Copy it to
 my voice.md from these". Every skill reads that file. It matters more here than anywhere else,
 because you have to say the words out loud.
 
-## The twelve
+## The thirteen
 
 | command | what it does |
 | --- | --- |
@@ -66,6 +60,13 @@ because you have to say the words out loud.
 | `/yt-chapters` | Chapters from a transcript, validated against YouTube's own rules so they render. |
 | `/yt-audit` | The whole channel, ending in ONE fix rather than twenty. |
 | `/yt-voiceover` | An approved script into a WAV/MP3 voiceover using your saved two-sample VoiceStudio clone. |
+| `/yt-produce` | One topic into a full production pack: script, edit blueprint, clone voiceover, and SEO. |
+
+## One topic → full production pack
+
+Give `/yt-produce` just a topic. It defaults to Telugu-first TechVeta tech content and creates a saved pack with a researched script, hook options, time-coded edit blueprint, title and thumbnail brief, SEO description, chapters, search queries, tags, and a voiceover using the saved personal clone when VoiceStudio is ready. It never publishes. If footage is not provided, the edit deliverable is a blueprint—not a fake rendered video or exact footage EDL. Missing voice prerequisites are reported while the rest of the pack is still completed.
+
+Generated packs are private/local and ignored by Git. Customize defaults by copying [`config/youtube-channel.example.json`](config/youtube-channel.example.json) to `.youtube/channel.json`. Details: [`docs/topic-to-video.md`](docs/topic-to-video.md).
 
 ## Personal voice clone (optional, local)
 
@@ -77,8 +78,8 @@ No samples or model weights are bundled. VoiceStudio must be installed and runni
 python3 -m voice_clone doctor --engine omnivoice
 python3 -m voice_clone setup --name "TechVeta Voice" \
   --sample-1 voice_sample_1.wav --sample-2 voice_sample_2.wav
-python3 -m voice_clone speak --text "Your approved script." --language en \
-  --format wav --output voice_clone_output/episode-01.wav
+python3 -m voice_clone speak --text-file /path/to/script.txt \
+  --language te --format wav --output voice_clone_output/episode-01.wav
 ```
 
 ## The six original tools
@@ -98,10 +99,7 @@ python3 skills/yt-viral/swipe.py collected.json --min 2.0      # outliers by own
 
 The part most packs leave out.
 
-**It does not publish.** YouTube's Data API would allow it with your own OAuth, which makes this
-pack different from the LinkedIn and Instagram ones, where posting is not available at all. It is
-still not built here: every skill ends in a block you copy and a question — ship it, or change it?
-Anything that claims to run your channel unattended should be read with that distinction in mind.
+**It does not publish.** The skills create drafts, production plans, and optionally local voiceover files. `/yt-produce` saves an editable pack in `production_packs/`; it does not upload or schedule a video. Review the output, record/capture the planned visuals, then publish it yourself. Anything that claims to run your channel unattended should be read with that distinction in mind.
 
 **`hookscore.py` is a heuristic, not a predictor.** The panel was built and calibrated against 74
 real short-form hooks (the first 15 seconds of auto-captions, top-8 and bottom-8 by views across

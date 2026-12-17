@@ -17,7 +17,24 @@ DEFAULT_BASE_URL = "http://127.0.0.1:3900"
 MAX_JSON_BYTES = 16 * 1024 * 1024
 MAX_AUDIO_BYTES = 128 * 1024 * 1024
 MAX_REFERENCE_BYTES = 128 * 1024 * 1024
+MAX_GENERATION_CHARS = 16_000
 PROFILE_ID_RE = re.compile(r"^[A-Za-z0-9_-]{1,64}$")
+AUDIO_ID_RE = re.compile(r"^[0-9a-f]{8}$")
+
+
+def _multipart_text_fields(fields: list[tuple[str, str]]) -> tuple[bytes, str]:
+    """Encode bounded plain-text multipart fields for VoiceStudio's /generate API."""
+    boundary = "----VoiceClone" + secrets.token_hex(20)
+    chunks: list[bytes] = []
+    for key, value in fields:
+        if not re.fullmatch(r"[a-z_]+", key):
+            raise ValueError("Invalid multipart field name")
+        chunks.append(f"--{boundary}\r\n".encode("ascii"))
+        chunks.append(f'Content-Disposition: form-data; name="{key}"\r\n\r\n'.encode("ascii"))
+        chunks.append(value.encode("utf-8"))
+        chunks.append(b"\r\n")
+    chunks.append(f"--{boundary}--\r\n".encode("ascii"))
+    return b"".join(chunks), boundary
 
 
 class VoiceStudioError(RuntimeError):
@@ -342,6 +359,12 @@ class VoiceStudioClient:
 
     def generate_speech(self, *, profile_id: str, text: str, language: str, engine_id: str,
                         response_format: str = "wav", seed: int = 42, speed: float = 1.0) -> bytes:
+        """Generate from a saved clone profile using VoiceStudio's long-form /generate API.
+
+        VoiceStudio handles sentence chunking/crossfades server-side, so complete
+        video scripts are not truncated at the OpenAI-compatible endpoint's
+        4096-character limit. The profile ID is always explicit.
+        """
         if not PROFILE_ID_RE.fullmatch(profile_id):
             raise VoiceStudioError("A saved VoiceStudio clone-profile id is required; default voices are never used.")
         if response_format not in {"wav", "mp3"}:
@@ -351,29 +374,61 @@ class VoiceStudioClient:
         value = text.strip()
         if not value:
             raise VoiceStudioError("Text to speak must not be blank.")
+        if len(value) > MAX_GENERATION_CHARS:
+            raise VoiceStudioError(
+                f"VoiceStudio voiceover is limited to {MAX_GENERATION_CHARS:,} characters per take; split this script at a scene boundary."
+            )
         if not 0.25 <= float(speed) <= 4.0:
             raise VoiceStudioError("Speech speed must be between 0.25 and 4.0.")
-        if len(value) > 4096:
-            raise VoiceStudioError("VoiceStudio accepts at most 4096 characters per speech request.")
-        payload = {
-            "model": engine_id,
-            "voice": profile_id,
-            "input": value,
-            "language": language,
-            "response_format": response_format,
-            "speed": float(speed),
-            "seed": int(seed),
-            "denoise": True,
-            "preprocess_prompt": True,
-        }
-        audio, _ = self._request(
+        if not isinstance(engine_id, str) or not engine_id.strip() or len(engine_id) > 64:
+            raise VoiceStudioError("A valid VoiceStudio TTS engine id is required.")
+
+        body, boundary = _multipart_text_fields([
+            ("text", value),
+            ("language", language),
+            ("profile_id", profile_id),
+            ("engine", engine_id),
+            ("seed", str(int(seed))),
+            ("speed", str(float(speed))),
+            ("denoise", "true"),
+            ("postprocess_output", "true"),
+            ("effect_preset", "broadcast"),
+            ("wav_bits", "16"),
+            ("max_chunk_chars", "800"),
+            ("crossfade_ms", "50"),
+            ("stream", "false"),
+        ])
+        wav, headers = self._request(
             "POST",
-            "/v1/audio/speech",
-            json.dumps(payload, ensure_ascii=False).encode("utf-8"),
-            content_type="application/json",
+            "/generate",
+            body,
+            content_type=f"multipart/form-data; boundary={boundary}",
             response_limit=MAX_AUDIO_BYTES,
         )
-        return audio
+        content_type = headers.get("content-type", "").lower()
+        if not content_type.startswith("audio/wav") and not content_type.startswith("audio/x-wav"):
+            raise VoiceStudioAPIError(502, f"VoiceStudio /generate returned unexpected content type {content_type or 'unknown'}")
+        try:
+            dropped_chunks = int(headers.get("x-omnivoice-dropped-chunks", "0"))
+        except ValueError:
+            dropped_chunks = 1
+        if dropped_chunks:
+            detail = headers.get("x-omnivoice-dropped-text") or f"{dropped_chunks} speech chunk(s) produced no audio"
+            raise VoiceStudioAPIError(422, f"VoiceStudio did not render all requested text: {detail}")
+        if response_format == "wav":
+            return wav
+
+        audio_id = headers.get("x-audio-id", "")
+        if not AUDIO_ID_RE.fullmatch(audio_id):
+            raise VoiceStudioAPIError(502, "VoiceStudio did not return a valid audio id for MP3 export")
+        mp3, mp3_headers = self._request(
+            "GET",
+            f"/audio/{audio_id}.mp3",
+            response_limit=MAX_AUDIO_BYTES,
+        )
+        if "audio/mpeg" not in mp3_headers.get("content-type", "").lower():
+            raise VoiceStudioAPIError(502, "VoiceStudio MP3 export returned an unexpected content type")
+        return mp3
 
     def transcribe_file(self, path: str | os.PathLike[str], *, language: str) -> str:
         """Round-trip ASR for optional pronunciation review; does not change audio."""
