@@ -1,10 +1,10 @@
 # Youtube-techveta-Auto
 
-Installed copy of the [youtube-agent-skill](https://github.com/Jakeschincariol/youtube-agent-skill) pack — eleven Claude skills that run a YouTube channel, plus six dependency-free Python tools. MIT, by [Jake Schincariol](https://opusjake.ai).
+Installed copy of the [youtube-agent-skill](https://github.com/Jakeschincariol/youtube-agent-skill) pack — its eleven Claude skills and six dependency-free Python tools, plus a twelfth `/yt-voiceover` skill and an optional local VoiceStudio integration. The original pack is MIT, by [Jake Schincariol](https://opusjake.ai); the added integration calls VoiceStudio's supported local HTTP API and does not bundle its code or models.
 
+The original eleven skills work without signup or an API key. The optional voiceover integration requires a local VoiceStudio install and a clone-capable model, which is not included here.
 
-Eleven Claude skills that run a YouTube channel. Free, MIT, no signup, no API key, nothing to
-connect.
+Twelve Claude skills for a YouTube channel, with an optional personal voiceover workflow. The original skills help plan, script, package, edit, and optimize videos.
 
 One of them writes your script off 21 hook formulas and scores the hook before you waste a take on
 it. One lints the title and the thumbnail as a single pairing, because writing them separately is
@@ -50,7 +50,7 @@ Then spend ten minutes on [`templates/voice.md`](templates/voice.md). Copy it to
 my voice.md from these". Every skill reads that file. It matters more here than anywhere else,
 because you have to say the words out loud.
 
-## The eleven
+## The twelve
 
 | command | what it does |
 | --- | --- |
@@ -65,11 +65,25 @@ because you have to say the words out loud.
 | `/yt-seo` | The description, the tags that are worth having, and the three queries this should win. |
 | `/yt-chapters` | Chapters from a transcript, validated against YouTube's own rules so they render. |
 | `/yt-audit` | The whole channel, ending in ONE fix rather than twenty. |
+| `/yt-voiceover` | An approved script into a WAV/MP3 voiceover using your saved two-sample VoiceStudio clone. |
 
-## The six tools
+## Personal voice clone (optional, local)
 
-Every one of these runs on a clean Python 3 with no dependencies. They are the reason the skills are
-not just prompts.
+This repository integrates with [VoiceStudio](https://github.com/debpalash/VoiceStudio) to create a saved clone from exactly two of your own WAV samples, then generate English or Telugu narration as WAV or MP3. The API accepts one profile reference file, so the integration combines a speech-active excerpt from each of the two input samples, checks audio integrity, and smoke-tests both languages. It never selects a default voice or publishes audio.
+
+No samples or model weights are bundled. VoiceStudio must be installed and running locally; model download is never automatic. Keep your recordings outside Git. See [`docs/voice-clone.md`](docs/voice-clone.md) for setup, privacy, audio preparation, QC limits, and commands.
+
+```bash
+python3 -m voice_clone doctor --engine omnivoice
+python3 -m voice_clone setup --name "TechVeta Voice" \
+  --sample-1 voice_sample_1.wav --sample-2 voice_sample_2.wav
+python3 -m voice_clone speak --text "Your approved script." --language en \
+  --format wav --output voice_clone_output/episode-01.wav
+```
+
+## The six original tools
+
+The six original utilities run on a clean Python 3 with no dependencies. The VoiceStudio integration also uses only Python's standard library; the TTS model and VoiceStudio app are separate requirements.
 
 ```bash
 python3 skills/yt-script/hookscore.py --hook "one line"        # 5-property hook panel
