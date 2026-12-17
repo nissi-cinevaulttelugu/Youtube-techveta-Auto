@@ -55,14 +55,16 @@ A rough median-pitch comparison is an **acoustic sanity check, not speaker ident
 
 The setup smoke tests are saved as `voice_clone_output/voice_clone_test_en.wav` and `voice_clone_output/voice_clone_test_te.wav`. They are valid local previews; optional round-trip ASR is advisory and may be unavailable or imperfect, especially for Telugu.
 
+`--text-file` accepts a UTF-8 script up to 16,000 characters. VoiceStudio's native `/generate` route sentence-chunks long scripts and crossfades the audio, so full video scripts do not hit the OpenAI-compatible `/v1/audio/speech` 4096-character limit.
+
 Use the saved profile for a new approved script:
 
 ```bash
 python3 -m voice_clone speak \
-  --text "Your approved English script goes here." \
+  --text-file production_packs/episode-01/script.txt \
   --language en \
   --format wav \
-  --output voice_clone_output/episode-01.wav
+  --output production_packs/episode-01/voiceover.wav
 ```
 
 Telugu and MP3:

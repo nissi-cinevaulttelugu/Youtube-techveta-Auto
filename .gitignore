@@ -7,3 +7,5 @@ __pycache__/
 /voice_sample_2.wav
 /.voice_clone/
 /voice_clone_output/
+/.youtube/
+/production_packs/

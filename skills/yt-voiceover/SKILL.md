@@ -42,10 +42,10 @@ Use the approved final script verbatim. Ask the user to choose English or Telugu
 
 ```bash
 python3 -m voice_clone speak \
-  --text "The approved script goes here." \
+  --text-file production_packs/episode-01/script.txt \
   --language en \
   --format wav \
-  --output voice_clone_output/episode-01.wav
+  --output production_packs/episode-01/voiceover.wav
 ```
 
 Use `--language te` for Telugu, and `--format mp3` with an `.mp3` output path if requested. The CLI retries one transient/invalid generation, validates the output before atomically saving it, and never exposes a partial/corrupted file as the result. It checks pronunciation via VoiceStudio's ASR endpoint by default when possible; the result is advisory, so the user still needs to listen.

@@ -12,7 +12,7 @@ import unittest
 import wave
 
 from voice_clone.audio import AudioPreparationError, _repair_isolated_clicks, prepare_two_samples
-from voice_clone.client import VoiceStudioClient, VoiceStudioError, checked_generate
+from voice_clone.client import VoiceStudioAPIError, VoiceStudioClient, VoiceStudioError, checked_generate
 from voice_clone.qc import AudioValidationError, validate_audio, word_error_rate
 
 
@@ -26,6 +26,12 @@ def wav_bytes(*, seconds: float = 0.8, rate: int = 24000, amplitude: int = 10000
         writer.setframerate(rate)
         writer.writeframes(samples.tobytes())
     return buffer.getvalue()
+
+
+def fake_mp3_bytes() -> bytes:
+    # MPEG-1 Layer III, 128 kbps, 44.1 kHz; three frame-shaped test packets.
+    frame = bytes.fromhex("fffb9000") + bytes(413)
+    return frame * 3
 
 
 def write_pcm16(path: Path, *, seconds: float, frequency: float, leading_silence: float = 0.0,
@@ -154,6 +160,9 @@ class _FakeVoiceStudio(BaseHTTPRequestHandler):
     fail_first_speech = False
     always_invalid_speech = False
     last_speech_body = b""
+    mp3_audio = b""
+    mp3_downloads = 0
+    drop_chunks = False
     transcription_calls = 0
     profile_uploads = 0
     last_profile_body = b""
@@ -184,6 +193,9 @@ class _FakeVoiceStudio(BaseHTTPRequestHandler):
             }]}).encode())
         elif self.path == "/profiles/profile-1":
             self._reply(200, json.dumps({"id": "profile-1", "kind": "clone", "ref_audio_path": "profile-1.wav"}).encode())
+        elif self.path == "/audio/abcdef12.mp3":
+            type(self).mp3_downloads += 1
+            self._reply(200, type(self).mp3_audio, "audio/mpeg")
         else:
             self._reply(404, b'{"detail":"not found"}')
 
@@ -194,13 +206,22 @@ class _FakeVoiceStudio(BaseHTTPRequestHandler):
             type(self).profile_uploads += 1
             type(self).last_profile_body = body
             self._reply(200, json.dumps({"id": "profile-1", "kind": "clone", "ref_audio_path": "profile-1.wav"}).encode())
-        elif self.path == "/v1/audio/speech":
+        elif self.path == "/generate":
             type(self).speech_count += 1
             type(self).last_speech_body = body
             if type(self).always_invalid_speech or (type(self).fail_first_speech and type(self).speech_count == 1):
-                self._reply(200, b"not a wav", "audio/wav")
+                payload = b"not a wav"
             else:
-                self._reply(200, type(self).speech_audio, "audio/wav")
+                payload = type(self).speech_audio
+            self.send_response(200)
+            self.send_header("Content-Type", "audio/wav")
+            self.send_header("Content-Length", str(len(payload)))
+            self.send_header("X-Audio-Id", "abcdef12")
+            if type(self).drop_chunks:
+                self.send_header("X-OmniVoice-Dropped-Chunks", "1")
+                self.send_header("X-OmniVoice-Dropped-Text", "some narration was not synthesized")
+            self.end_headers()
+            self.wfile.write(payload)
         elif self.path == "/v1/audio/transcriptions":
             type(self).transcription_calls += 1
             language = b"name=\"language\"\r\n\r\nen" if b"\r\n\r\nen\r\n" in body else b"te"
@@ -215,6 +236,9 @@ class VoiceCloneClientTests(unittest.TestCase):
     def setUpClass(cls):
         _FakeVoiceStudio.speech_count = 0
         _FakeVoiceStudio.speech_audio = wav_bytes()
+        _FakeVoiceStudio.mp3_audio = fake_mp3_bytes()
+        _FakeVoiceStudio.mp3_downloads = 0
+        _FakeVoiceStudio.drop_chunks = False
         _FakeVoiceStudio.fail_first_speech = False
         _FakeVoiceStudio.transcription_calls = 0
         _FakeVoiceStudio.profile_uploads = 0
@@ -231,6 +255,8 @@ class VoiceCloneClientTests(unittest.TestCase):
 
     def setUp(self):
         _FakeVoiceStudio.speech_count = 0
+        _FakeVoiceStudio.mp3_downloads = 0
+        _FakeVoiceStudio.drop_chunks = False
         _FakeVoiceStudio.fail_first_speech = False
         _FakeVoiceStudio.always_invalid_speech = False
 
@@ -262,10 +288,76 @@ class VoiceCloneClientTests(unittest.TestCase):
         self.assertEqual(qc.format, "wav")
         self.assertEqual(_FakeVoiceStudio.speech_count, 2)
         self.assertFalse(list(output.parent.glob("*.part")))
-        request = json.loads(_FakeVoiceStudio.last_speech_body.decode("utf-8"))
-        self.assertEqual(request["voice"], "profile-1")
-        self.assertTrue(request["denoise"])
-        self.assertTrue(request["preprocess_prompt"])
+        separator = bytes((13, 10, 13, 10))
+        ending = bytes((13, 10))
+        self.assertIn(b'name="profile_id"' + separator + b'profile-1' + ending, _FakeVoiceStudio.last_speech_body)
+        self.assertIn(b'name="denoise"' + separator + b'true' + ending, _FakeVoiceStudio.last_speech_body)
+        self.assertIn(b'name="max_chunk_chars"' + separator + b'800' + ending, _FakeVoiceStudio.last_speech_body)
+        self.assertIn(b'name="crossfade_ms"' + separator + b'50' + ending, _FakeVoiceStudio.last_speech_body)
+
+    def test_long_video_script_uses_native_chunked_generation_not_4096_char_api(self):
+        client = VoiceStudioClient(self.base_url)
+        long_text = "This is one video script sentence. " * 220
+        self.assertGreater(len(long_text), 4096)
+        audio = client.generate_speech(
+            profile_id="profile-1", text=long_text, language="en", engine_id="omnivoice",
+            response_format="wav", seed=42, speed=1.0,
+        )
+        self.assertEqual(audio, _FakeVoiceStudio.speech_audio)
+        self.assertEqual(_FakeVoiceStudio.speech_count, 1)
+        self.assertIn(b"This is one video script sentence.", _FakeVoiceStudio.last_speech_body)
+        self.assertIn(b'name="max_chunk_chars"', _FakeVoiceStudio.last_speech_body)
+
+    def test_text_file_cli_reads_and_generates_a_complete_long_script(self):
+        from voice_clone.cli import main
+
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            script = root / "script.txt"
+            script.write_text("This is a full video narration sentence. " * 150, encoding="utf-8")
+            profile_file = root / "profile.json"
+            profile_file.write_text(json.dumps({
+                "profile_id": "profile-1",
+                "sample_count": 2,
+                "sample_sha256": ["a" * 64, "b" * 64],
+                "engine_id": "omnivoice",
+                "seed": 42,
+            }), encoding="utf-8")
+            output = root / "narration.wav"
+            result = main([
+                "--base-url", self.base_url,
+                "speak",
+                "--text-file", str(script),
+                "--language", "en",
+                "--format", "wav",
+                "--output", str(output),
+                "--profile-file", str(profile_file),
+                "--no-verify-pronunciation",
+            ])
+            self.assertEqual(result, 0)
+            self.assertTrue(output.is_file())
+            self.assertGreater(len(script.read_text(encoding="utf-8")), 4096)
+            self.assertIn(b"This is a full video narration sentence.", _FakeVoiceStudio.last_speech_body)
+
+    def test_generation_refuses_voice_studio_reported_dropped_script_chunks(self):
+        client = VoiceStudioClient(self.base_url)
+        _FakeVoiceStudio.drop_chunks = True
+        with self.assertRaisesRegex(VoiceStudioAPIError, "did not render all requested text") as caught:
+            client.generate_speech(
+                profile_id="profile-1", text="A full script.", language="en", engine_id="omnivoice",
+                response_format="wav", seed=42, speed=1.0,
+            )
+        self.assertEqual(caught.exception.status, 422)
+
+    def test_mp3_generation_fetches_encoded_export_from_voice_studio(self):
+        client = VoiceStudioClient(self.base_url)
+        audio = client.generate_speech(
+            profile_id="profile-1", text="Hello from the full production pack.", language="en",
+            engine_id="omnivoice", response_format="mp3", seed=42, speed=1.0,
+        )
+        self.assertEqual(audio, _FakeVoiceStudio.mp3_audio)
+        self.assertEqual(_FakeVoiceStudio.mp3_downloads, 1)
+        self.assertEqual(validate_audio(audio, "mp3").format, "mp3")
 
     def test_two_invalid_generation_attempts_never_publish_output(self):
         client = VoiceStudioClient(self.base_url)

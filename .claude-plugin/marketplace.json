@@ -1,15 +1,15 @@
 {
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
-  "name": "youtube-agent-skill",
-  "description": "The YouTube agent skill pack for Claude",
-  "owner": { "name": "Jake Schincariol", "url": "https://opusjake.ai" },
+  "name": "youtube-techveta",
+  "description": "The TechVeta YouTube production skills and local voiceover integration",
+  "owner": { "name": "TechVeta", "url": "https://github.com/nissi-cinevaulttelugu/Youtube-techveta-Auto" },
   "plugins": [
     {
       "name": "youtube-agent",
-      "description": "Twelve Claude skills for YouTube creators, including an optional local VoiceStudio voiceover workflow based on exactly two owner-provided WAV samples.",
+      "description": "Thirteen Claude skills for YouTube creators, including a one-topic workflow for a complete script, edit blueprint, local two-sample VoiceStudio voiceover, and SEO pack.",
       "source": "./",
       "category": "productivity",
-      "homepage": "https://github.com/Jakeschincariol/youtube-agent-skill"
+      "homepage": "https://github.com/nissi-cinevaulttelugu/Youtube-techveta-Auto"
     }
   ]
 }
