@@ -10,7 +10,14 @@ as the final VO without telling the user first.
   `https://youtube.com/shorts/rUOBt0tkWj8` ("Jio Hotstar Subscription every month just 1₹
   Rupees #shorts", 15 s, Telugu). Transcript heard in it: *"So guys, literally nijam
   chepthunna. So Jio Hotstar prati nela oka rupayiki..."* — fast, casual creator energy.
-- **Status: RECEIVED (2026-12-25).** The user uploaded the Short's audio to Drive
+- **Status: APPROVED & LOCKED (2026-12-25) — this is THE final reference voice.** The user
+  explicitly fixed/approved this exact sample ("fix ade, ippudu icchina voice ne approval
+  cheyyu"). Do NOT ask for a re-record or a longer sample; the clone for every video is made
+  from this file. It is replaced only if the user explicitly supplies a new sample.
+  QA measured 2026-12-25: original 15.42 s, peak -15.5 dBFS, **0 clipped samples**, speech
+  RMS -29.8 dBFS vs noise floor -50.0 dBFS (**≈20 dB SNR**), 59.7 % speech frames with clean
+  natural pauses, no music bed/intro bursts (LRA 2.3 LU) — pass for zero-shot cloning.
+  The user uploaded the Short's audio to Drive
   (`Jio Hotstar Subscription..._shorts.m4a`, Drive id `1v8S1YnO-6A_rvntbFDanNwTe9kfcfvDV`,
   250,331 bytes). Measured: 15.42 s, AAC 44.1 kHz stereo, very quiet (integrated
   **-29.3 LUFS**, peak -15.5 dB, clean speech pauses, no music intro/outro).
@@ -50,8 +57,8 @@ voicestudio speak --voice TechVeta --language Telugu \
 App UI equivalent: Voice cloning → add reference recording (`reference-voice.wav`,
 transcript from `reference-voice.txt`) → name it `TechVeta` → generate per line.
 Upload the generated WAV(s) back (Drive/workspace); they drop into the project as
-`vo/part*.wav` / `vo.wav` and the video is finished with that voice. If the 15 s clone
-sounds thin, re-record a clean 30-60 s sample (see below) and re-run step 1.
+`vo/part*.wav` / `vo.wav` and the video is finished with that voice. This approved sample
+is final — do not request a re-record; only a new user-supplied sample replaces it.
 
 ## Voice style to preserve (from the reference Short)
 

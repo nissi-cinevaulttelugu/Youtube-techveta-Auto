@@ -169,9 +169,11 @@ for word times. Local option: **`voice-studio/`** (VoiceStudio, AGPL-3.0 — see
 `voice-studio/README-ADD.md`) can generate/clone/transcribe VO locally; output WAVs drop
 into a project as `vo/part*.wav` exactly like TTS takes.
 **VOICE-CLONE LOCK (2026-12-25): every video's VO is the user's own cloned voice**, cloned in
-`voice-studio/` from `assets/voice/reference-voice.wav` (sample RECEIVED 2026-12-25 from the
-user's TechVeta Short `youtube.com/shorts/rUOBt0tkWj8`, prepared mono/normalised 14.6 s +
-transcript in `assets/voice/`; generation commands and status in `assets/voice/README.md` —
+`voice-studio/` from `assets/voice/reference-voice.wav` (**APPROVED & LOCKED by the user
+2026-12-25** — sample received from his TechVeta Short `youtube.com/shorts/rUOBt0tkWj8`,
+QA-passed, prepared mono/normalised 14.6 s + transcript in `assets/voice/`; never ask for
+a re-record, replace only on a new user-supplied sample; generation commands/status in
+`assets/voice/README.md` —
 clone profile name `TechVeta`, models run on the user's machine, generated WAVs come back
 into the project as `vo/part*.wav`). Same clone, same energy/pacing for every video. Generic TTS voices
 (ElevenLabs "Adi", Runway "Aditya", stock library voices) are emergency fallback ONLY — if
