@@ -165,7 +165,9 @@ VO (PDF Hawala path): TTS one take of the whole script — ElevenLabs v4 (Adi vo
 Runway `generate_speech` eleven_v4 library voice "Aditya" if credits run out. TTS text: Hindi
 in Devanagari, English words in Latin, numbers spelled out. Timing: silence detection for
 line starts (`vo.segs.json`), then `python -I scripts/words.py vo.wav vo.words.json --roman`
-for word times.
+for word times. Local option: **`voice-studio/`** (VoiceStudio, AGPL-3.0 — see
+`voice-studio/README-ADD.md`) can generate/clone/transcribe VO locally; output WAVs drop
+into a project as `vo/part*.wav` exactly like TTS takes.
 
 ### 6. Edit (`make_edit.py -> edit.json -> scripts/build_edit.py`, schema in `references/edit-json.md`)
 - `make_edit.py` writes `edit.json` from LINES (start, end, roman caption per VO line ->
