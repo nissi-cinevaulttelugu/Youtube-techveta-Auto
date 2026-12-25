@@ -397,6 +397,8 @@ Open http://localhost:3900 and use the API key printed below.
 
 Android 10+ · Preview · On-device, offline after model download.
 
+For a phone-first source build and a GitHub Actions APK workflow, see [Android mobile quick start](ANDROID-MOBILE-QUICKSTART.md).
+
 [Download APK](https://github.com/debpalash/VoiceStudio/releases/latest) · [Guide](docs/mobile.md#install)
 
 <details>

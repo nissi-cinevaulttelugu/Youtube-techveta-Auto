@@ -32,6 +32,21 @@ See the upstream `README.md` here (§ Get started) and `docs/install/`:
   on CPU with smaller models.
 - **CLI/API:** `cli/`, `examples/`, `docs/speech-platform.md`, MCP docs under `docs/`.
 
+## Mobile-ready sync (2026-12-25)
+
+Re-synced from the user's `VoiceStudio-Android-Mobile-Ready.zip` (Drive id
+`1QPv3caq3_jvA8rQ8YXSl_ASLZkodVrI7`, 66,980,341 bytes, md5 `4b3541a39703578e409a781802372b90`):
+added `ANDROID-MOBILE-QUICKSTART.md` + upstream `.github/**` (68 files) and the updated
+upstream `README.md`; `docs/media/**` screenshots remain skipped as before. NOTE: this zip
+is the newer **source** tree (incl. native Android app in `mobile/android/`), not a ready
+APK — no `.apk` inside. To get an installable phone app, this repo's root workflow
+`.github/workflows/android-apk-manual.yml` (adapted upstream workflow, working-directory
+`voice-studio/mobile/android`) builds a debug APK via GitHub Actions: repo **Actions →
+Build Android APK → Run workflow** (workflow_dispatch runs from the default branch), then
+download the `VoiceStudio-Android-debug-APK` artifact and install it on the Android phone.
+On the phone: open the app, download the needed models (Models), then use Voices/cloning
+with `../assets/voice/reference-voice.wav`, generate speech, and send the WAV back.
+
 ## Why it's here
 
 The channel's videos need Telugu voice-over. VoiceStudio is the user's local voice tool
