@@ -1,5 +1,9 @@
 # Style decode: 3 reference reels (decoded 2026-12-04)
 
+> **Newer locked default (2026-12-25):** the user's supplied reference video overrides this
+> decode as the day-to-day format — see `reference-video-format.md`. This file remains the
+> decode for the PDF Flow-3D explainer mode.
+
 Sources (all 720x1280, 30 fps, Hinglish, creator "ProfessorOfHow"):
 | id | topic | length | shot changes (scene detect > 0.3) |
 |---|---|---|---|

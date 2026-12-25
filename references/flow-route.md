@@ -22,6 +22,11 @@
    the creator from text alone.
 1. **Character sheets (stills)** - creator first (from the reference image), then one per recurring character: front + 3/4 view, full body,
    neutral pose, on plain dark-grey, in the style lock below. Save as `stills/char_<name>.png`.
+   **Reference-video mode:** the creator sheet wears the signature costume — mustard-yellow
+   crew-neck t-shirt, blue jeans, brown sneakers — with the face/hair/beard taken EXACTLY from
+   the reference image (never from `references/reference-video.mp4` frames). Add a stage plate
+   (teal wall, glowing orange 4-pane window, pendant spot, pale floor) per
+   `references/reference-video-format.md` §3.
 2. **World plates (stills)** - the map board (with focus region coloured), the clay town, or
    the interior set, 9:16, the exact camera you want the shot to START on. Short labels
    ("INDIA", "DUBAI") may be baked in here: image models spell 1-2 short caps words well.

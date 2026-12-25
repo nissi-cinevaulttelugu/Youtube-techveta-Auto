@@ -1,0 +1,34 @@
+{
+  "_comment": "Reference-video mode preset (references/reference-video-format.md): top-left phrase titles, NO bottom captions, no handle. Stills with slow push-ins; badge PNGs in bottom corners.",
+  "out": "final.mp4",
+  "W": 1080,
+  "H": 1920,
+  "fps": 30,
+  "captions": [],
+  "shots": [
+    {"src": "stills/s01_hook_desk.jpg", "dur": 3.4, "zoom": 1.0, "zoom_to": 1.07},
+    {"src": "stills/s02_stage_confused.jpg", "dur": 4.2, "zoom": 1.0, "zoom_to": 1.06},
+    {"src": "stills/s03_number1.jpg", "dur": 2.4, "zoom": 1.0, "zoom_to": 1.08},
+    {"src": "stills/s04_stage_thumbsup.jpg", "dur": 5.0, "zoom": 1.0, "zoom_to": 1.06},
+    {"src": "stills/s05_studio_desk_cta.jpg", "dur": 4.0, "zoom": 1.0, "zoom_to": 1.05}
+  ],
+  "overlays": [
+    {"type": "toptitle", "lines": [{"text": "VIEWS RAAVATLEDU"}, {"text": "SETTINGS THAPPU?", "color": [255, 43, 43]}], "t0": 0.0, "t1": 3.4, "x": 48, "y": 150, "size": 64, "anchor": "left", "in": "cut"},
+    {"type": "toptitle", "lines": [{"text": "CHALA MANDI"}], "t0": 3.4, "t1": 7.6, "x": 48, "y": 130, "size": 64, "anchor": "left", "in": "cut"},
+    {"type": "label", "text": "1", "style": "red3d", "t0": 7.6, "t1": 10.0, "x": 540, "y": 700, "size": 260},
+    {"type": "toptitle", "lines": [{"text": "MISTAKE 1"}], "t0": 10.0, "t1": 15.0, "x": 48, "y": 130, "size": 64, "anchor": "left", "in": "cut"},
+    {"type": "png", "img": "icons/badge_views.png", "w": 110, "t0": 0.0, "t1": 3.4, "x": 105, "y": 1780, "in": "cut"},
+    {"type": "png", "img": "icons/badge_follow.png", "w": 170, "t0": 15.0, "t1": 19.0, "x": 930, "y": 1740, "in": "cut"},
+    {"type": "toptitle", "lines": [{"text": "SETTING ENTI?"}, {"text": "COMMENT CHEYYANDI", "color": [255, 196, 0]}], "t0": 15.0, "t1": 19.0, "x": 48, "y": 150, "size": 64, "anchor": "left", "in": "cut"}
+  ],
+  "audio": {
+    "vo": "vo.wav",
+    "bgm": {"file": "vo/bgm.wav", "start": 0, "db": -27},
+    "sfx": [
+      {"file": "sfx/pop.wav", "t": 3.4, "db": -9},
+      {"file": "sfx/whoosh.wav", "t": 7.6, "db": -10},
+      {"file": "sfx/pop.wav", "t": 10.0, "db": -9},
+      {"file": "sfx/pop.wav", "t": 15.0, "db": -9}
+    ]
+  }
+}

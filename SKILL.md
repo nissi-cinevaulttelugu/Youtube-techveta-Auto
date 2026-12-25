@@ -10,7 +10,12 @@ description: >
   cards, roman-Hinglish captions added in post by a tested Python edit kit. Covers script formula,
   Flow character sheets + plates + one-generation-per-shot prompts, face-cam, VO, edit, SFX, QA.
   The creator appears from the user's exact reference image, visible on screen, wherever the
-  creator is shown. Use whenever the user says "3D animation explainer", "ProfessorOfHow jaisa",
+  creator is shown. TWO production formats: (A) DEFAULT/locked — the user's reference-video
+  Shorts format (the "Youtube settings mistakes" example: top-left ALL-CAPS phrase titles,
+  stage-set full-body character in a mustard-yellow tee acting every beat, numbered-mistake
+  listicle, ~60 s; see references/reference-video-format.md); (B) the PDF Flow-3D explainer
+  format below, only when the user explicitly asks for it. Use whenever the user says
+  "reference video format", "shorts format lo", that example's style, "3D animation explainer", "ProfessorOfHow jaisa",
   "Professor of How style", "3D animation ki madad se samjho", "hawala wala video jaisa",
   "map wala 3D explainer", "news ko 3D me samjhao", "Google Flow se 3D explainer", "flow 3d",
   or drops a news topic / incident / "how X works" idea and wants it as an animated 3D explainer -
@@ -29,6 +34,16 @@ the Hawala build (100.8 s, 16 Flow shots, 0 re-rolls, ~410 Flow credits). Follow
 shots **4-13 s**, stills free then Frames-mode video, clean clips in `clips/clean/`, VO **-14 LUFS**,
 BGM **-27 dB**, 1080x1920 final.
 
+## DEFAULT FORMAT (locked 2026-12-25): the user's reference-video Shorts format
+
+`references/reference-video-format.md` is the full decode of the user's supplied example
+(`references/reference-video.mp4`, "Youtube settings mistakes shorts", 61.9 s) and is now the
+**default for every new video**, ahead of the PDF format. In one line: **a ~60 s Roman-Telugu
+listicle ("MISTAKE 1/2/3") where every beat is acted by the creator as a full-body character
+on a teal stage set (or a single hero object/UI scene), with ALL-CAPS phrase titles at the
+top-left synced to the VO — and NO bottom word-by-word captions.** The PDF Flow-3D format
+below remains the alternate pipeline, used only when the user explicitly asks for it.
+
 Generator: **Google Flow** (user's choice, 4 Dec 2026). Higgsfield only if they ask.
 
 ## Creator reference image — mandatory, exact, visible
@@ -45,6 +60,12 @@ Generator: **Google Flow** (user's choice, 4 Dec 2026). Higgsfield only if they 
 - Match the supplied image exactly — face, hair, beard/moustache, skin tone and outfit as shown —
   unless the user supplies a new reference image or outfit for that project. A new supplied image
   replaces the old one everywhere.
+- **Reference-video mode costume lock:** face/hair/beard come EXACTLY from the reference image,
+  but the generated character wears the reference video's signature costume in every shot —
+  **mustard-yellow crew-neck t-shirt, blue jeans, brown sneakers** (full-body sheet: front +
+  3/4, same costume). Poses act the beat: head-scratch (confused), thumbs-up (fix/correct),
+  pointing at object/camera (CTA), hand-on-cheek worried (hook desk). **Never copy the face
+  from the reference-video frames** — the video locks presentation only, never identity.
 - If no reference image is available for a project, STOP and ask the user for it first. The user
   gives the exact image when asked; do not generate the creator from text alone.
 - This is the one exception to the generic-people guardrail below: the creator himself may appear
@@ -75,6 +96,13 @@ final.mp4
 
 ## Workflow
 
+### 0. Mode check (do this first)
+Default = **reference-video mode** (`references/reference-video-format.md`): ~60 s listicle,
+stage-set/object beats, top-left `toptitle` phrase titles, **no bottom captions**, costume
+lock (yellow tee/jeans/sneakers, face exact from the reference image). Use the PDF Flow-3D
+mode (§§2-6 below) only when the user explicitly asks for that format / Flow generation.
+Everything else (facts-first, reference image, VO -14 LUFS, QA, `videos/` copy) is shared.
+
 ### 1. Topic + facts
 News/incident: get the facts from real sources (date, place, numbers, quotes) and note the
 source of each. No invented numbers. Mechanism topics ("how X works"): verify every step.
@@ -86,6 +114,11 @@ Follow the 9-beat structure in `style-decode.md` §5: hook (split screen) -> who
 reasons with props -> twist/payoff -> one-line close + "Follow for more 3D videos".
 Mark each sentence **[3D]**, **[FACE]** or **[CARD]**. Ask the user to approve the script
 before spending Flow credits.
+**Reference-video mode script instead:** ~60 s / ~150-170 Roman-Telugu words — hook problem
+(two-line title) → empathy + count promise → `MISTAKE 1/2/3` (header → problem visual →
+fix visual) → one consequence-warning beat → final check + comment CTA. Write the per-beat
+**phrase title** (1-3 words, ALL-CAPS; line 2 accent colour) next to every line in `script.md`;
+the titles are the on-screen text in this mode.
 
 ### 3. Shot list (`shots.md`)
 Group [3D] sentences into shots of **4-13 s** (one camera move each, grammar table in
@@ -94,6 +127,12 @@ the still it starts from, the one action the video adds, world type (map / clay 
 interior), characters with one fixed description pasted word-for-word into every prompt,
 start + end framing, and the overlay plan (which word gets the arrow, X, label).
 Keep faces out of the 50-65 % height caption band.
+**Reference-video mode shots instead:** 2-5 s beats — set A stage (teal wall, orange 4-pane
+window, pendant spot; full-body creator acting one gesture), set B creator desk (hook worry /
+ending studio point-at-camera), set C single hero object/UI (big number, phone card, paper
+card, laptop, clock, padlock, hooded figure, meter). Row also records title lines + colour
+and corner-badge icons. Whip/zoom-blur joins between beats (slow push-in on stills in the
+free build is the accepted equivalent).
 
 ### 4. Flow generation (`references/flow-route.md`) — exact PDF order
 1. **Creator + character sheets** (free stills): creator sheet first, derived from the exact
@@ -140,6 +179,13 @@ for word times.
 - Captions: roman-Hinglish, white semi-bold, soft shadow, no box, at ~57 % of height, cut in/out
   cleanly (no fade). Auto-chunk from `vo.words.json` (fix spelling in `_build/captions_auto.json`,
   then pass that list back).
+- **Reference-video preset (default):** `"captions": []`, no handle; per-beat `toptitle`
+  overlays (`anchor: "left"`, x=48, size ~58-72, `in: "cut"`) — line 1 white, line 2 accent
+  (red problem / yellow CTA / green fix / cyan tech / pink mistake); section numbers as big
+  `label` red3d/yellow3d; phone/paper UI cards drawn in post (exact spelling) or spell-checked
+  baked stills; small circular badge PNGs bottom corners; FOLLOW badge on the CTA beat;
+  pop SFX on every title change, whoosh on every scene change. See
+  `references/reference-video-format.md` §4 and `references/edit-json.md`.
 - Audio: SFX and BGM from the user's library ONLY (memory `sound-sources-only-user-library`):
   `D:/editor/CAPCUT/sfx/{pop,Woosh,Money & Cash,Hits}`, BGM from `D:/editor/CAPCUT/reel bgm`
   at **-27 dB**, ducked under the VO; VO loudness-normalised to **-14 LUFS**. Flow clip audio is muted.
@@ -152,10 +198,19 @@ appearance; no caption collides with an overlay or face; no AI-garbled text visi
 face/outfit same across shots; no black frames or frozen tails between shots; watermark
 removed (`clips/clean/` clips used); VO **-14 LUFS**, BGM inaudible under speech.
 Send the final with SendUserFile.
+**Reference-video QA adds:** titles top-left, left-aligned, never over the face; NO bottom
+captions; creator's face matches the reference image in every creator shot and the yellow-tee
+costume is identical across shots; pose matches the beat; UI text spell-checked; badges only
+in bottom corners; no generator watermark/sparkle. Then copy the master to the workspace
+**`videos/<slug>-final.mp4`** and add a row to `videos/README.md` (every finished video gets
+this copy — the user collects ready videos there).
 
 ## Guardrails
 - Creator appears ONLY from the user's exact reference image, visible on screen — if no image
   is supplied, ask for it first. Never substitute another person/avatar for the creator.
+- In reference-video mode the face is still ONLY from the user's reference image — never lift
+  the face from `references/reference-video.mp4` frames; that video locks format/costume/poses
+  only. And no bottom captions in this mode unless the user explicitly asks for them.
 - Other real people (news figures) appear as generic CG figures; real faces only in credited
   photo cards.
 - No invented facts, quotes or casualty numbers; tragedies are told plainly, not as entertainment.
