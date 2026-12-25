@@ -260,7 +260,11 @@ captions; creator's face matches the reference image in every creator shot and t
 costume is identical across shots; pose matches the beat; UI text spell-checked; badges only
 in bottom corners; no generator watermark/sparkle. Then copy the master to the workspace
 **`videos/<slug>-final.mp4`** and add a row to `videos/README.md` (every finished video gets
-this copy — the user collects ready videos there).
+this copy — the user collects ready videos there). Then upload the final to the user's
+Drive ratio folders (Shorts for 9:16, Long videos for 16:9 — ids in `videos/README.md`)
+together with its SEO file `<slug>-seo.txt`: Shorts SEO = title options, description,
+tags/hashtags; Long SEO = title options, description, tags + **chapter timestamps** taken
+from the project's `timings.json` line starts. Verify both files landed in the Drive folder.
 
 ## Guardrails
 - Creator appears ONLY from the user's exact reference image, visible on screen **inside the
