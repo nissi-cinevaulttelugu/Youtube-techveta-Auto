@@ -494,7 +494,7 @@ def bar_sprite(o, t):
         ImageDraw.Draw(hl).rounded_rectangle([0, 0, fw - 1, bh // 2], bh // 2, fill=(255, 255, 255, 70))
         im.alpha_composite(hl, (pad, y))
     d = ImageDraw.Draw(im)
-    d.text((pad + inner_w - vw, y + bh + 8), val_txt, font=vf, fill=col + (255,), stroke_width=2, stroke_fill=(0, 0, 0, 150))
+    d.text((max(pad, pad + inner_w - vw), y + bh + 8), val_txt, font=vf, fill=col + (255,), stroke_width=2, stroke_fill=(0, 0, 0, 150))
     return shadowed(im, 10, (0, 8), 175)
 
 

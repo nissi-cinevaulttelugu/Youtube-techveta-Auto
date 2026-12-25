@@ -98,3 +98,13 @@ ravali.** Enforced on every video:
   Never clone a third-party/person-from-a-video voice.
 - If the clone fails or sounds wrong, tell the user and show a sample before rendering the
   full video — do not silently fall back to a stock voice.
+
+## Post-clean every generated line (background-noise fix, 2026-12-25)
+
+Cloned lines carry the reference sample's room tone (measured pause RMS
+≈ -38 dBFS, mostly <300 Hz rumble). Before mixing, clean every line with
+`fix_audio.clean_line` (monetization project): highpass 80 Hz ×2 +
+afftdn=nr=12:nf=-45 + head/tail hiss replaced by silence at the SAME
+positions (no gating — word onsets/tails untouched, timings unchanged).
+Then master with measured two-pass loudnorm to -14.0 LUFS / TP -1.5; never
+use a limiter with makeup gain (it raises the noise floor).

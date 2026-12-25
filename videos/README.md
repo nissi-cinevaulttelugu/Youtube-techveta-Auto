@@ -5,7 +5,10 @@ All videos generated in this workspace go in this `videos/` folder.
 | File | Topic | Source project |
 |---|---|---|
 | `ai-venaka-parugu-final.mp4` | Assala endhukani janalu andharu AI venaka parugeduthunnaru? (9:16 Short) | `projects/ai-venaka-parugu/flow3d/final.mp4` (same copy) |
-| `youtube-monetization-process-telugu-final.mp4` | YouTube monetization process proper ga Telugu lo (16:9, cloned VO v2 natural pace + animated motion graphics/SFX v3, 2:51, md5 `7655c2fcad22b589689907f0f0d55c93`) | `projects/youtube-monetization-process-telugu/flow3d/final.mp4` (same copy) |
+| `youtube-monetization-process-telugu-final.mp4` | YouTube monetization process proper ga Telugu lo (16:9, cloned VO v2 natural pace + animated motion graphics/SFX v3, 2:51, md5 `94bcd96d1f0cb356f2e61dfecf7ed65c` (v3.1 noise-fixed audio)) | `projects/youtube-monetization-process-telugu/flow3d/final.mp4` (same copy) |
+| `youtube-monetization-500-subs-final.mp4` | 500 Subs = Money Start? Level 1 (9:16 Short, cloned VO, full-video CTA) | `projects/monetization-shorts/flow3d/youtube-monetization-500-subs-final.mp4` (same copy) |
+| `youtube-monetization-1000-subs-final.mp4` | 1000 Subs Ki Ad Revenue (9:16 Short, cloned VO, full-video CTA) | `projects/monetization-shorts/flow3d/youtube-monetization-1000-subs-final.mp4` (same copy) |
+| `youtube-monetization-earnings-payment-final.mp4` | Meeke 55% — Earnings + Payment (9:16 Short, cloned VO, full-video CTA) | `projects/monetization-shorts/flow3d/youtube-monetization-earnings-payment-final.mp4` (same copy) |
 
 SEO files live here too as `<topic-slug>-seo.txt` (Shorts SEO: titles,
 description, tags/hashtags; Long SEO: titles, description, tags + chapter
@@ -39,3 +42,11 @@ checklist, popping pills) with element-matched SFX. Old Drive video/SEO
 moved to trash; new video (id `1i1SPX_PU82X25SOEkYYXOa2955nbuklF`, 62,998,065 B)
 + updated SEO with new chapters (id `1ClGQuNPZOHjDBqSQaSZjktIYrG3H1HRO`) added
 in the same Long videos folder; thumbnail unchanged. Folder verified: trio.
+
+Noise fix + Shorts (2026-12-25): long video audio rebuilt clean
+(`fix_audio.py` — rumble highpass + head/tail hiss silenced, same timings);
+Drive Long video replaced (id `11xqDTaEyYJzkQj_uwy_27bUARbVA93Zu`).
+Three monetization Shorts in the same format (9:16, cloned VO reusing the
+long video's per-line recordings + 2 freshly cloned CTA lines, animated
+elements + matched SFX, ends with "LINK ani comment cheyyandi" CTA) added
+to Drive Shorts with SEO + thumbnails; Long folder trio verified.
