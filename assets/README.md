@@ -13,3 +13,4 @@ No generic filler visuals.
 | `reference-image.png` | User's exact reference image | Creator face/likeness in every video (exact, visible **inside the scene as a character** — never split/overlay; on-screen name exactly **VIJAY** — see `../SKILL.md`) |
 | `voice/` | User's approved reference voice (`reference-voice.wav` + transcript) | Voice clone for EVERY video's VO — see `voice/README.md` |
 | `motion-graphics/` | YouTube-AI-Motion-Graphics boards + EffectCraft studio | Animated boards, titles/intros/transitions rendered to clips for edits — see `motion-graphics/README.md` |
+| `sfx/sfx-kit/` | SFX Kit — 320 CC0 WAV sound effects + metadata | Element-matched sound effects per beat (transitions, pops, hits, money, warnings...) — see `sfx/README.md` |

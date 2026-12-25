@@ -1,0 +1,66 @@
+# Generate the cloned VO for projects/youtube-monetization-process-telugu
+# with OmniVoice (bundled in voice-studio/omnivoice), cloned ONLY from the
+# user's approved sample assets/voice/reference-voice.wav (+ transcript).
+# Manual run: Actions tab -> "Clone monetization VO" -> Run workflow.
+# Downloads vo/test-line.wav + vo/part1..7.wav as the run artifact.
+name: Clone monetization VO
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "test = first line only, full = test line + all 7 parts"
+        type: choice
+        options: [test, full]
+        default: full
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  clone-vo:
+    name: Clone VO (OmniVoice, CPU)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 300
+    steps:
+      - name: Check out source
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install system audio tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg libsndfile1
+
+      - name: Install CPU torch
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+
+      - name: Install OmniVoice inference deps
+        run: |
+          python -m pip install "transformers>=5.25.0,<6" accelerate pydub soundfile psutil safetensors einops "huggingface_hub>=2.4" hf-xet sentencepiece
+
+      - name: Generate cloned VO
+        env:
+          PYTHONPATH: ${{ github.workspace }}/voice-studio
+          OMNIVOICE_CPU_DTYPE: bfloat16
+          MODE: ${{ inputs.mode }}
+        run: python projects/youtube-monetization-process-telugu/flow3d/clone_vo.py "$MODE"
+
+      - name: Upload cloned VO artifact
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: monetization-clone-vo
+          path: |
+            projects/youtube-monetization-process-telugu/flow3d/vo/test-line.wav
+            projects/youtube-monetization-process-telugu/flow3d/vo/part*.wav
+          if-no-files-found: error
+          retention-days: 14
