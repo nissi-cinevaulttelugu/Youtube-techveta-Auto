@@ -68,8 +68,9 @@ def build_base(cfg, root, work, W, H, fps):
             z0, z1 = s.get("zoom", 1.0), s.get("zoom_to", s.get("zoom", 1.0))
             if z1 != z0:
                 n = max(1, int(dur * fps))
+                fx, fy = s.get("fx", 0.5), s.get("fy", 0.5)
                 zf = (f"scale={W * 2}:{H * 2}:force_original_aspect_ratio=increase,crop={W * 2}:{H * 2},"
-                      f"zoompan=z='{z0}+({z1}-{z0})*on/{n}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s={W}x{H}:fps={fps}")
+                      f"zoompan=z='{z0}+({z1}-{z0})*on/{n}':x='(iw-iw/zoom)*{fx}':y='(ih-ih/zoom)*{fy}':d=1:s={W}x{H}:fps={fps}")
                 fc = f"[0:v]trim=start={s.get('in', 0)}:duration={dur},setpts=PTS-STARTPTS,fps={fps},{zf}{flip},format=yuv420p[v]"
             else:
                 fc = f"[0:v]trim=start={s.get('in', 0)}:duration={dur},setpts=PTS-STARTPTS,{cover(W, H, z0)},fps={fps}{flip},format=yuv420p[v]"
@@ -327,6 +328,11 @@ def anim(o, t):
     if o.get("in", "pop") != "cut" and b < o.get("out", 0.12):
         alpha = min(alpha, b / o.get("out", 0.12))
     dx = dy = 0.0
+    if o.get("in", "pop") == "slide":  # titles slide in from the left with ease-out
+        pp = min(1.0, max(0.0, a / o.get("slide_dur", 0.35)))
+        e = 1 - (1 - pp) ** 3
+        dx -= (1 - e) * o.get("slide_px", 260)
+        alpha = min(alpha, max(0.001, e))
     if o.get("bob", o["type"] in ("arrow", "pin")):
         amp = o.get("bob_px", 14)
         ang = math.radians(o.get("angle", 0))
@@ -368,6 +374,8 @@ def make_sprite(o, root):
         if "w" in o:
             im = im.resize((int(o["w"]), int(im.height * o["w"] / im.width)), Image.LANCZOS)
         im = shadowed(im, 8, (0, 8)) if o.get("shadow", True) else im
+    elif t == "pill":
+        im = pill_sprite(o["text"], int(o.get("size", 54)), tuple(o.get("bg", RED)), tuple(o.get("fg", (255, 255, 255))))
     elif t == "caption":
         im = caption_sprite(o["text"], o.get("size", 50))
     else:
@@ -387,6 +395,154 @@ def handle_sprite(text):
     d.polygon([(14, 15), (14, 31), (28, 23)], fill=(255, 255, 255, 255))
     d.text((48, 5), text, font=f, fill=(255, 255, 255, 255))
     return shadowed(im, 4, (0, 2), 160)
+
+
+
+# ---------------------------------------------------------------- dynamic sprites (v3 motion graphics)
+def ease_out(p):
+    p = max(0.0, min(1.0, p))
+    return 1 - (1 - p) ** 3
+
+
+def fmt_num(v, decimals=0):
+    if decimals:
+        return f"{v:,.{decimals}f}"
+    return f"{round(v):,}"
+
+
+def pill_sprite(text, size=54, bg=RED, fg=(255, 255, 255)):
+    f = font(BOLD_FONTS, size)
+    d0 = ImageDraw.Draw(Image.new("RGBA", (1, 1)))
+    bx = d0.textbbox((0, 0), text, font=f, stroke_width=2)
+    tw, th = bx[2] - bx[0], bx[3] - bx[1]
+    pad_x, pad_y = int(size * 0.7), int(size * 0.42)
+    im = Image.new("RGBA", (tw + pad_x * 2, th + pad_y * 2), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    d.rounded_rectangle([3, 3, im.width - 4, im.height - 4], (im.height) // 2, fill=bg + (255,), outline=(255, 255, 255, 255), width=4)
+    d.text((pad_x - bx[0], pad_y - bx[1]), text, font=f, fill=fg + (255,), stroke_width=2, stroke_fill=(0, 0, 0, 90))
+    return shadowed(im, 10, (0, 8), 170)
+
+
+def _panel(im, d, pad=38, fill=(10, 18, 24, 205), r=34):
+    d.rounded_rectangle([0, 0, im.width - 1, im.height - 1], r, fill=fill, outline=(255, 255, 255, 70), width=3)
+
+
+def counter_sprite(o, t):
+    """Big number counting up (ease-out) + label below. o: to, suffix, label, color, size, delay, count_dur, panel."""
+    a = t - o["t0"] - o.get("delay", 0.0)
+    p = ease_out(a / o.get("count_dur", 1.4)) if a > 0 else 0.0
+    val = o.get("from", 0) + (o["to"] - o.get("from", 0)) * p
+    txt = fmt_num(val, o.get("decimals", 0)) + o.get("suffix", "")
+    size = int(o.get("size", 118))
+    f = font(BOLD_FONTS, size)
+    col = tuple(o.get("color", (255, 255, 255)))
+    lab = o.get("label", "")
+    lf = font(BOLD_FONTS, int(size * 0.34))
+    d0 = ImageDraw.Draw(Image.new("RGBA", (1, 1)))
+    bx = d0.textbbox((0, 0), txt, font=f, stroke_width=max(2, size // 16))
+    lb = d0.textbbox((0, 0), lab, font=lf, stroke_width=2) if lab else (0, 0, 0, 0)
+    tw = max(bx[2] - bx[0], lb[2] - lb[0])
+    pad = 44
+    th = (bx[3] - bx[1]) + ((lb[3] - lb[1]) + 14 if lab else 0)
+    im = Image.new("RGBA", (int(tw) + pad * 2, th + pad * 2), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    if o.get("panel", True):
+        _panel(im, d)
+    sw = max(2, size // 16)
+    for k in range(5, 0, -1):  # extrusion
+        d.text((pad - bx[0], pad + k - bx[1]), txt, font=f, fill=tuple(int(c * 0.45) for c in col) + (255,), stroke_width=sw, stroke_fill=tuple(int(c * 0.45) for c in col) + (255,))
+    d.text((pad - bx[0], pad - bx[1]), txt, font=f, fill=col + (255,), stroke_width=sw, stroke_fill=(255, 255, 255, 255))
+    if lab:
+        d.text((pad + (tw - (lb[2] - lb[0])) / 2 - lb[0], pad + (bx[3] - bx[1]) + 12 - lb[1]), lab, font=lf, fill=(255, 255, 255, 255), stroke_width=2, stroke_fill=(0, 0, 0, 160))
+    return shadowed(im, 10, (0, 8), 175)
+
+
+def bar_sprite(o, t):
+    """Horizontal progress bar: track + fill animating to pct% (ease-out) + label and %/value text."""
+    a = t - o["t0"] - o.get("delay", 0.0)
+    p = ease_out(a / o.get("count_dur", 1.5)) if a > 0 else 0.0
+    pct = o.get("pct", 100) * p
+    w = int(o.get("w", 800)); bh = int(o.get("h", 46))
+    lab = o.get("label", "")
+    lsize = int(o.get("size", 46))
+    lf = font(BOLD_FONTS, lsize)
+    vf = font(BOLD_FONTS, int(o.get("vsize", 54)))
+    col = tuple(o.get("color", (43, 217, 107)))
+    pad = 36
+    val_txt = o.get("fixed_text") if (p >= 0.999 and o.get("fixed_text")) else (o.get("fixed_text", "") if p < 1 and o.get("pct_text_mode") == "fixed" else fmt_num(pct, o.get("decimals", 0)) + "%")
+    if o.get("value_mode") == "fixed_always":
+        val_txt = o.get("fixed_text", "")
+    d0 = ImageDraw.Draw(Image.new("RGBA", (1, 1)))
+    lw = d0.textlength(lab, font=lf) if lab else 0
+    vw = d0.textlength(val_txt, font=vf)
+    inner_w = w
+    total_w = max(inner_w, int(lw), int(vw)) + pad * 2
+    lab_h = int(lsize * 1.35) if lab else 0
+    im = Image.new("RGBA", (int(total_w), lab_h + bh + 58 + pad * 2), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    if o.get("panel", True):
+        _panel(im, d)
+    y = pad
+    if lab:
+        d.text((pad, y), lab, font=lf, fill=(255, 255, 255, 255), stroke_width=2, stroke_fill=(0, 0, 0, 150))
+        y += lab_h
+    d.rounded_rectangle([pad, y, pad + inner_w, y + bh], bh // 2, fill=(255, 255, 255, 46), outline=(255, 255, 255, 90), width=2)
+    fw = int(inner_w * pct / 100)
+    if fw > bh:
+        d.rounded_rectangle([pad, y, pad + fw, y + bh], bh // 2, fill=col + (255,))
+        hl = Image.new("RGBA", (fw, bh), (0, 0, 0, 0))
+        ImageDraw.Draw(hl).rounded_rectangle([0, 0, fw - 1, bh // 2], bh // 2, fill=(255, 255, 255, 70))
+        im.alpha_composite(hl, (pad, y))
+    d = ImageDraw.Draw(im)
+    d.text((pad + inner_w - vw, y + bh + 8), val_txt, font=vf, fill=col + (255,), stroke_width=2, stroke_fill=(0, 0, 0, 150))
+    return shadowed(im, 10, (0, 8), 175)
+
+
+def checklist_sprite(o, t):
+    """Card with rows ticking in one by one: box pops, green tick draws on, text fades in."""
+    items = o["items"]
+    size = int(o.get("size", 44))
+    f = font(BOLD_FONTS, size)
+    w = int(o.get("w", 860))
+    row_h = int(o.get("row_h", 92))
+    pad = 40
+    im = Image.new("RGBA", (w + pad * 2, row_h * len(items) + pad * 2 - 10), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    d.rounded_rectangle([0, 0, im.width - 1, im.height - 1], 36, fill=(255, 255, 255, 248), outline=(0, 0, 0, 40), width=3)
+    d = ImageDraw.Draw(im)
+    bad = set(o.get("x_items", []))
+    for i, item in enumerate(items):
+        yy = pad + i * row_h
+        a = t - o["t0"] - o.get("delay", 0.0) - i * o.get("stagger", 0.55)
+        p_in = ease_out(a / 0.3) if a > 0 else 0.0
+        alpha = int(70 + 185 * p_in)
+        box = int(52 * max(0.05, ease_back(min(1.0, a / 0.28)))) if a > 0 else 52
+        bx0, by0 = pad + 6, yy + (row_h - box) // 2
+        ok = i not in bad
+        d.rounded_rectangle([bx0, by0, bx0 + box, by0 + box], 12, outline=(43, 200, 100, alpha) if ok else (232, 20, 28, alpha), width=6)
+        if a > 0.1:
+            tp = min(1.0, (a - 0.1) / 0.22)
+            if ok:
+                pts = [(bx0 + box * 0.18, by0 + box * 0.54), (bx0 + box * 0.42, by0 + box * 0.78 * tp + box * 0.2), (bx0 + box * 0.84, by0 + box * 0.26)]
+                d.line(pts, fill=(43, 200, 100, alpha), width=10, joint="curve")
+            else:
+                ix = box * (0.5 + 0.34 * tp) - box * 0.34 * tp
+                d.line([bx0 + box * 0.22, by0 + box * 0.22, bx0 + box * 0.78, by0 + box * 0.78], fill=(232, 20, 28, alpha), width=9)
+                d.line([bx0 + box * 0.78, by0 + box * 0.22, bx0 + box * 0.22, by0 + box * 0.78], fill=(232, 20, 28, alpha), width=9)
+        col = (24, 32, 40, alpha)
+        d.text((pad + 86, yy + (row_h - size) // 2 - 4), item, font=f, fill=col)
+    return shadowed(im, 12, (0, 10), 180)
+
+
+DYNAMIC_TYPES = {"counter", "bar", "checklist"}
+
+
+def make_dynamic_sprite(o, t):
+    if o["type"] == "counter":
+        return counter_sprite(o, t)
+    if o["type"] == "bar":
+        return bar_sprite(o, t)
+    return checklist_sprite(o, t)
 
 
 # ---------------------------------------------------------------- main
@@ -415,7 +571,8 @@ def main():
         ovs.append({"type": "caption", "t0": c["t0"], "t1": c["t1"], "text": c["text"], "x": W // 2,
                     "y": int(H * c.get("y", cy)), "in": "cut", "z": 99, "size": cfg.get("caption_size", 50)})
     for o in ovs:
-        o["_img"] = make_sprite(o, root)
+        if o["type"] not in DYNAMIC_TYPES:
+            o["_img"] = make_sprite(o, root)
     ovs.sort(key=lambda o: o.get("z", 10))
     hd = handle_sprite(cfg["handle"]) if cfg.get("handle") else None
 
@@ -425,7 +582,7 @@ def main():
     vid = os.path.join(work, "video.mp4")
     p = subprocess.Popen([FFMPEG, "-v", "error", "-y", "-i", base,
                           "-f", "rawvideo", "-pix_fmt", "rgba", "-s", f"{ow}x{oh}", "-r", str(fps), "-i", "-",
-                          "-filter_complex", f"[0:v]scale={ow}:{oh}[b];[b][1:v]overlay=0:0:shortest=1,format=yuv420p[v]",
+                          "-filter_complex", f"[0:v]tpad=stop_mode=clone:stop_duration=120,scale={ow}:{oh}[b];[b][1:v]overlay=0:0:shortest=1,format=yuv420p[v]",
                           "-map", "[v]", "-c:v", "libx264", "-crf", "17" if not preview else "24", "-preset", "medium" if not preview else "ultrafast", vid],
                          stdin=subprocess.PIPE)
     cache = {}
@@ -441,6 +598,20 @@ def main():
                 continue
             sc, dx, dy, al = anim(o, t)
             sc *= k
+            if o["type"] in DYNAMIC_TYPES:
+                im = make_dynamic_sprite(o, t)
+                if k != 1:
+                    im = im.resize((max(1, int(im.width * k)), max(1, int(im.height * k))), Image.BILINEAR)
+                if al < 1:
+                    im = im.copy()
+                    im.putalpha(im.getchannel("A").point(lambda v, al=al: int(v * al)))
+                if o.get("anchor") == "left":
+                    x = int((o["x"] + dx) * k)
+                else:
+                    x = int((o["x"] + dx) * k - im.width / 2)
+                y = int((o["y"] + dy) * k - im.height / 2)
+                fr.alpha_composite(im, (x, y)) if 0 <= x and 0 <= y and x + im.width <= ow and y + im.height <= oh else fr.paste(im, (x, y), im)
+                continue
             key = (id(o), round(sc, 3))
             im = cache.get(key)
             if im is None:

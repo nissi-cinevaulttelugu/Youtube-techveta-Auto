@@ -9,19 +9,25 @@
    "src": "stills/s01_desk_point.jpg",
    "dur": 5.454,
    "zoom": 1.0,
-   "zoom_to": 1.05
+   "zoom_to": 1.12,
+   "fx": 0.28,
+   "fy": 0.42
   },
   {
    "src": "stills/s02_stage_neutral.jpg",
    "dur": 4.492,
    "zoom": 1.0,
-   "zoom_to": 1.06
+   "zoom_to": 1.12,
+   "fx": 0.28,
+   "fy": 0.42
   },
   {
    "src": "stills/s04_stage_point.jpg",
    "dur": 5.484,
    "zoom": 1.0,
-   "zoom_to": 1.06
+   "zoom_to": 1.12,
+   "fx": 0.28,
+   "fy": 0.42
   },
   {
    "src": "boards/board_matrix.jpg",
@@ -30,52 +36,68 @@
    "zoom_to": 1.02
   },
   {
-   "src": "boards/board_matrix.jpg",
+   "src": "stills/s03_stage_thumbsup.jpg",
    "dur": 9.815,
    "zoom": 1.0,
-   "zoom_to": 1.02
+   "zoom_to": 1.12,
+   "fx": 0.28,
+   "fy": 0.42
   },
   {
    "src": "stills/s03_stage_thumbsup.jpg",
    "dur": 5.893,
    "zoom": 1.0,
-   "zoom_to": 1.06
+   "zoom_to": 1.12,
+   "fx": 0.28,
+   "fy": 0.42
   },
   {
-   "src": "boards/board_matrix.jpg",
+   "src": "stills/s04_stage_point.jpg",
    "dur": 6.473,
    "zoom": 1.0,
-   "zoom_to": 1.02
+   "zoom_to": 1.12,
+   "fx": 0.28,
+   "fy": 0.42
   },
   {
    "src": "stills/s04_stage_point.jpg",
    "dur": 6.415,
    "zoom": 1.0,
-   "zoom_to": 1.06
+   "zoom_to": 1.12,
+   "fx": 0.28,
+   "fy": 0.42
   },
   {
-   "src": "boards/board_checklist.jpg",
+   "src": "stills/s02_stage_neutral.jpg",
    "dur": 3.182,
    "zoom": 1.0,
-   "zoom_to": 1.02
+   "zoom_to": 1.12,
+   "fx": 0.28,
+   "fy": 0.42
   },
   {
-   "src": "boards/board_checklist.jpg",
+   "src": "stills/s02_stage_neutral.jpg",
    "dur": 4.013,
    "zoom": 1.0,
-   "zoom_to": 1.02
+   "zoom_to": 1.12,
+   "fx": 0.28,
+   "fy": 0.42
   },
   {
    "src": "stills/s03_stage_thumbsup.jpg",
    "dur": 2.748,
    "zoom": 1.0,
-   "zoom_to": 1.06
+   "zoom_to": 1.12,
+   "fx": 0.28,
+   "fy": 0.42
   },
   {
    "src": "stills/s04_stage_point.jpg",
    "dur": 7.475,
    "zoom": 1.0,
-   "zoom_to": 1.06
+   "zoom_to": 1.12,
+   "fx": 0.28,
+   "fy": 0.42
   },
   {
    "src": "boards/board_timeline.jpg",
@@ -87,7 +109,9 @@
    "src": "stills/s02_stage_neutral.jpg",
    "dur": 3.459,
    "zoom": 1.0,
-   "zoom_to": 1.06
+   "zoom_to": 1.12,
+   "fx": 0.28,
+   "fy": 0.42
   },
   {
    "src": "boards/board_timeline.jpg",
@@ -105,55 +129,73 @@
    "src": "stills/s04_stage_point.jpg",
    "dur": 6.974,
    "zoom": 1.0,
-   "zoom_to": 1.06
+   "zoom_to": 1.12,
+   "fx": 0.28,
+   "fy": 0.42
   },
   {
    "src": "stills/s02_stage_neutral.jpg",
    "dur": 8.328,
    "zoom": 1.0,
-   "zoom_to": 1.06
+   "zoom_to": 1.12,
+   "fx": 0.28,
+   "fy": 0.42
   },
   {
-   "src": "boards/board_numbers.jpg",
+   "src": "stills/s04_stage_point.jpg",
    "dur": 3.759,
    "zoom": 1.0,
-   "zoom_to": 1.02
+   "zoom_to": 1.12,
+   "fx": 0.28,
+   "fy": 0.42
   },
   {
-   "src": "boards/board_numbers.jpg",
+   "src": "stills/s02_stage_neutral.jpg",
    "dur": 5.771,
    "zoom": 1.0,
-   "zoom_to": 1.02
+   "zoom_to": 1.12,
+   "fx": 0.28,
+   "fy": 0.42
   },
   {
    "src": "stills/s02_stage_neutral.jpg",
    "dur": 4.765,
    "zoom": 1.0,
-   "zoom_to": 1.06
+   "zoom_to": 1.12,
+   "fx": 0.28,
+   "fy": 0.42
   },
   {
    "src": "stills/s03_stage_thumbsup.jpg",
    "dur": 6.015,
    "zoom": 1.0,
-   "zoom_to": 1.06
+   "zoom_to": 1.12,
+   "fx": 0.28,
+   "fy": 0.42
   },
   {
    "src": "stills/s02_stage_neutral.jpg",
    "dur": 7.297,
    "zoom": 1.0,
-   "zoom_to": 1.06
+   "zoom_to": 1.12,
+   "fx": 0.28,
+   "fy": 0.42
   },
   {
    "src": "stills/s04_stage_point.jpg",
    "dur": 10.998,
    "zoom": 1.0,
-   "zoom_to": 1.06
+   "zoom_to": 1.12,
+   "fx": 0.28,
+   "fy": 0.42
   },
   {
    "src": "stills/s01_desk_point.jpg",
    "dur": 6.695,
    "zoom": 1.0,
-   "zoom_to": 1.05
+   "zoom_to": 1.12,
+   "fx": 0.28,
+   "fy": 0.42
   }
  ],
  "overlays": [
@@ -180,10 +222,31 @@
    "t0": 0.0,
    "t1": 5.454,
    "x": 56,
-   "y": 150,
-   "size": 62,
+   "y": 108,
+   "size": 58,
    "anchor": "left",
-   "in": "cut"
+   "in": "slide"
+  },
+  {
+   "type": "question",
+   "size": 175,
+   "x": 1650,
+   "y": 330,
+   "in": "pop",
+   "bob": true,
+   "t0": 0.3,
+   "t1": 5.454
+  },
+  {
+   "type": "arrow",
+   "size": 130,
+   "x": 1450,
+   "y": 560,
+   "angle": 30,
+   "in": "pop",
+   "bob": true,
+   "t0": 0.9,
+   "t1": 5.454
   },
   {
    "type": "toptitle",
@@ -200,10 +263,45 @@
    "t0": 5.454,
    "t1": 9.946,
    "x": 56,
-   "y": 150,
-   "size": 62,
+   "y": 108,
+   "size": 58,
    "anchor": "left",
-   "in": "cut"
+   "in": "slide"
+  },
+  {
+   "type": "pill",
+   "text": "VIDEO PAINA ADS",
+   "x": 1420,
+   "y": 470,
+   "size": 54,
+   "bg": [
+    220,
+    38,
+    38
+   ],
+   "in": "pop",
+   "t0": 5.854,
+   "t1": 9.946
+  },
+  {
+   "type": "pill",
+   "text": "REVENUE SHARE",
+   "x": 1420,
+   "y": 600,
+   "size": 54,
+   "bg": [
+    245,
+    158,
+    11
+   ],
+   "in": "pop",
+   "fg": [
+    26,
+    26,
+    26
+   ],
+   "t0": 6.554,
+   "t1": 9.946
   },
   {
    "type": "toptitle",
@@ -220,10 +318,60 @@
    "t0": 9.946,
    "t1": 15.43,
    "x": 56,
-   "y": 150,
-   "size": 62,
+   "y": 108,
+   "size": 58,
    "anchor": "left",
-   "in": "cut"
+   "in": "slide"
+  },
+  {
+   "type": "pill",
+   "text": "1. ELIGIBILITY",
+   "x": 1420,
+   "y": 330,
+   "size": 54,
+   "bg": [
+    2,
+    132,
+    199
+   ],
+   "in": "pop",
+   "t0": 10.146,
+   "t1": 15.43
+  },
+  {
+   "type": "pill",
+   "text": "2. APPLY",
+   "x": 1420,
+   "y": 465,
+   "size": 54,
+   "bg": [
+    245,
+    158,
+    11
+   ],
+   "in": "pop",
+   "fg": [
+    26,
+    26,
+    26
+   ],
+   "t0": 10.946,
+   "t1": 15.43
+  },
+  {
+   "type": "pill",
+   "text": "3. EARN",
+   "x": 1420,
+   "y": 600,
+   "size": 54,
+   "bg": [
+    22,
+    163,
+    74
+   ],
+   "in": "pop",
+   "t0": 11.746,
+   "t1": 15.43
   },
   {
    "type": "toptitle",
@@ -248,10 +396,45 @@
    "t0": 15.43,
    "t1": 18.432,
    "x": 56,
-   "y": 150,
-   "size": 62,
+   "y": 108,
+   "size": 58,
    "anchor": "left",
-   "in": "cut"
+   "in": "slide"
+  },
+  {
+   "type": "pill",
+   "text": "LEVEL 1: EXPANDED",
+   "x": 500,
+   "y": 950,
+   "size": 50,
+   "bg": [
+    22,
+    163,
+    74
+   ],
+   "in": "pop",
+   "t0": 15.83,
+   "t1": 18.432
+  },
+  {
+   "type": "pill",
+   "text": "LEVEL 2: FULL",
+   "x": 1420,
+   "y": 950,
+   "size": 50,
+   "bg": [
+    245,
+    158,
+    11
+   ],
+   "in": "pop",
+   "fg": [
+    26,
+    26,
+    26
+   ],
+   "t0": 16.73,
+   "t1": 18.432
   },
   {
    "type": "toptitle",
@@ -276,10 +459,84 @@
    "t0": 18.432,
    "t1": 28.247,
    "x": 56,
-   "y": 150,
-   "size": 62,
+   "y": 108,
+   "size": 58,
    "anchor": "left",
-   "in": "cut"
+   "in": "slide"
+  },
+  {
+   "type": "counter",
+   "to": 500,
+   "label": "SUBSCRIBERS",
+   "suffix": "",
+   "color": [
+    255,
+    255,
+    255
+   ],
+   "size": 96,
+   "x": 1420,
+   "y": 250,
+   "delay": 0.0,
+   "count_dur": 1.2,
+   "in": "fade",
+   "t0": 18.632,
+   "t1": 28.247
+  },
+  {
+   "type": "bar",
+   "pct": 100,
+   "label": "WATCH HOURS",
+   "color": [
+    43,
+    217,
+    107
+   ],
+   "w": 760,
+   "x": 1420,
+   "y": 500,
+   "delay": 0.0,
+   "count_dur": 1.4,
+   "size": 46,
+   "in": "fade",
+   "value_mode": "fixed_always",
+   "fixed_text": "3,000 HRS",
+   "t0": 19.932,
+   "t1": 28.247
+  },
+  {
+   "type": "counter",
+   "to": 3,
+   "label": "MILLION SHORTS VIEWS",
+   "suffix": "M",
+   "color": [
+    255,
+    255,
+    255
+   ],
+   "size": 96,
+   "x": 1420,
+   "y": 740,
+   "delay": 0.0,
+   "count_dur": 1.2,
+   "in": "fade",
+   "t0": 21.432,
+   "t1": 28.247
+  },
+  {
+   "type": "pill",
+   "text": "3 UPLOADS / 90 DAYS",
+   "x": 1420,
+   "y": 940,
+   "size": 46,
+   "bg": [
+    2,
+    132,
+    199
+   ],
+   "in": "pop",
+   "t0": 22.732,
+   "t1": 28.247
   },
   {
    "type": "toptitle",
@@ -296,10 +553,60 @@
    "t0": 28.247,
    "t1": 34.14,
    "x": 56,
-   "y": 150,
-   "size": 62,
+   "y": 108,
+   "size": 58,
    "anchor": "left",
-   "in": "cut"
+   "in": "slide"
+  },
+  {
+   "type": "pill",
+   "text": "MEMBERSHIPS",
+   "x": 1420,
+   "y": 330,
+   "size": 54,
+   "bg": [
+    22,
+    163,
+    74
+   ],
+   "in": "pop",
+   "t0": 28.547,
+   "t1": 34.14
+  },
+  {
+   "type": "pill",
+   "text": "SUPER THANKS",
+   "x": 1420,
+   "y": 465,
+   "size": 54,
+   "bg": [
+    245,
+    158,
+    11
+   ],
+   "in": "pop",
+   "fg": [
+    26,
+    26,
+    26
+   ],
+   "t0": 29.347,
+   "t1": 34.14
+  },
+  {
+   "type": "pill",
+   "text": "SUPER CHAT",
+   "x": 1420,
+   "y": 600,
+   "size": 54,
+   "bg": [
+    2,
+    132,
+    199
+   ],
+   "in": "pop",
+   "t0": 30.147,
+   "t1": 34.14
   },
   {
    "type": "toptitle",
@@ -316,10 +623,69 @@
    "t0": 34.14,
    "t1": 40.613,
    "x": 56,
-   "y": 150,
-   "size": 62,
+   "y": 108,
+   "size": 58,
    "anchor": "left",
-   "in": "cut"
+   "in": "slide"
+  },
+  {
+   "type": "counter",
+   "to": 1000,
+   "label": "SUBSCRIBERS",
+   "suffix": "",
+   "color": [
+    255,
+    196,
+    0
+   ],
+   "size": 96,
+   "x": 1420,
+   "y": 250,
+   "delay": 0.0,
+   "count_dur": 1.2,
+   "in": "fade",
+   "t0": 34.34,
+   "t1": 40.613
+  },
+  {
+   "type": "bar",
+   "pct": 100,
+   "label": "WATCH HOURS",
+   "color": [
+    255,
+    196,
+    0
+   ],
+   "w": 760,
+   "x": 1420,
+   "y": 500,
+   "delay": 0.0,
+   "count_dur": 1.4,
+   "size": 46,
+   "in": "fade",
+   "value_mode": "fixed_always",
+   "fixed_text": "4,000 HRS",
+   "t0": 35.64,
+   "t1": 40.613
+  },
+  {
+   "type": "counter",
+   "to": 10,
+   "label": "MILLION SHORTS VIEWS",
+   "suffix": "M",
+   "color": [
+    255,
+    196,
+    0
+   ],
+   "size": 96,
+   "x": 1420,
+   "y": 740,
+   "delay": 0.0,
+   "count_dur": 1.2,
+   "in": "fade",
+   "t0": 37.14,
+   "t1": 40.613
   },
   {
    "type": "toptitle",
@@ -336,10 +702,55 @@
    "t0": 40.613,
    "t1": 47.028,
    "x": 56,
-   "y": 150,
-   "size": 62,
+   "y": 108,
+   "size": 58,
    "anchor": "left",
-   "in": "cut"
+   "in": "slide"
+  },
+  {
+   "type": "bar",
+   "pct": 100,
+   "label": "LONG-FORM WATCH HOURS",
+   "color": [
+    43,
+    217,
+    107
+   ],
+   "w": 760,
+   "x": 1420,
+   "y": 380,
+   "delay": 0.0,
+   "count_dur": 1.4,
+   "size": 46,
+   "in": "fade",
+   "value_mode": "fixed_always",
+   "fixed_text": "COUNT AVUTHAYI",
+   "t0": 40.813,
+   "t1": 47.028
+  },
+  {
+   "type": "x",
+   "size": 150,
+   "x": 1290,
+   "y": 700,
+   "in": "pop",
+   "t0": 42.213,
+   "t1": 47.028
+  },
+  {
+   "type": "pill",
+   "text": "SHORTS FEED = 0 HRS",
+   "x": 1520,
+   "y": 700,
+   "size": 48,
+   "bg": [
+    220,
+    38,
+    38
+   ],
+   "in": "pop",
+   "t0": 42.213,
+   "t1": 47.028
   },
   {
    "type": "toptitle",
@@ -364,10 +775,28 @@
    "t0": 47.028,
    "t1": 50.21,
    "x": 56,
-   "y": 150,
-   "size": 62,
+   "y": 108,
+   "size": 58,
    "anchor": "left",
-   "in": "cut"
+   "in": "slide"
+  },
+  {
+   "type": "checklist",
+   "items": [
+    "POLICIES FOLLOW AVVALI",
+    "NO ACTIVE STRIKES",
+    "2-STEP VERIFICATION ON",
+    "ADSENSE ACCOUNT LINKED"
+   ],
+   "x": 1400,
+   "y": 560,
+   "w": 880,
+   "size": 42,
+   "delay": 0.0,
+   "stagger": 0.6,
+   "in": "fade",
+   "t0": 47.228,
+   "t1": 50.21
   },
   {
    "type": "toptitle",
@@ -384,10 +813,34 @@
    "t0": 50.21,
    "t1": 54.223,
    "x": 56,
-   "y": 150,
-   "size": 62,
+   "y": 108,
+   "size": 58,
    "anchor": "left",
-   "in": "cut"
+   "in": "slide"
+  },
+  {
+   "type": "x",
+   "size": 190,
+   "x": 1420,
+   "y": 430,
+   "in": "pop",
+   "t0": 50.51,
+   "t1": 54.223
+  },
+  {
+   "type": "pill",
+   "text": "NO ACTIVE STRIKES",
+   "x": 1420,
+   "y": 700,
+   "size": 56,
+   "bg": [
+    220,
+    38,
+    38
+   ],
+   "in": "pop",
+   "t0": 51.11,
+   "t1": 54.223
   },
   {
    "type": "toptitle",
@@ -404,10 +857,25 @@
    "t0": 54.223,
    "t1": 56.971,
    "x": 56,
-   "y": 150,
-   "size": 62,
+   "y": 108,
+   "size": 58,
    "anchor": "left",
-   "in": "cut"
+   "in": "slide"
+  },
+  {
+   "type": "pill",
+   "text": "2-STEP ON CHEYYANDI",
+   "x": 1420,
+   "y": 470,
+   "size": 56,
+   "bg": [
+    22,
+    163,
+    74
+   ],
+   "in": "pop",
+   "t0": 54.523,
+   "t1": 56.971
   },
   {
    "type": "toptitle",
@@ -424,10 +892,45 @@
    "t0": 56.971,
    "t1": 64.446,
    "x": 56,
-   "y": 150,
-   "size": 62,
+   "y": 108,
+   "size": 58,
    "anchor": "left",
-   "in": "cut"
+   "in": "slide"
+  },
+  {
+   "type": "pill",
+   "text": "ADSENSE ACCOUNT",
+   "x": 1420,
+   "y": 430,
+   "size": 56,
+   "bg": [
+    2,
+    132,
+    199
+   ],
+   "in": "pop",
+   "t0": 57.271,
+   "t1": 64.446
+  },
+  {
+   "type": "pill",
+   "text": "STUDIO LONE CREATE",
+   "x": 1420,
+   "y": 580,
+   "size": 50,
+   "bg": [
+    245,
+    158,
+    11
+   ],
+   "in": "pop",
+   "fg": [
+    26,
+    26,
+    26
+   ],
+   "t0": 58.071,
+   "t1": 64.446
   },
   {
    "type": "toptitle",
@@ -452,10 +955,75 @@
    "t0": 64.446,
    "t1": 67.16,
    "x": 56,
-   "y": 150,
-   "size": 62,
+   "y": 108,
+   "size": 58,
    "anchor": "left",
-   "in": "cut"
+   "in": "slide"
+  },
+  {
+   "type": "pill",
+   "text": "1 APPLY",
+   "x": 330,
+   "y": 950,
+   "size": 44,
+   "bg": [
+    2,
+    132,
+    199
+   ],
+   "in": "pop",
+   "t0": 64.746,
+   "t1": 67.16
+  },
+  {
+   "type": "pill",
+   "text": "2 REVIEW",
+   "x": 830,
+   "y": 950,
+   "size": 44,
+   "bg": [
+    245,
+    158,
+    11
+   ],
+   "in": "pop",
+   "fg": [
+    26,
+    26,
+    26
+   ],
+   "t0": 65.246,
+   "t1": 67.16
+  },
+  {
+   "type": "pill",
+   "text": "3 APPROVE",
+   "x": 1330,
+   "y": 950,
+   "size": 44,
+   "bg": [
+    22,
+    163,
+    74
+   ],
+   "in": "pop",
+   "t0": 65.846,
+   "t1": 67.16
+  },
+  {
+   "type": "pill",
+   "text": "4 EARN",
+   "x": 1720,
+   "y": 950,
+   "size": 44,
+   "bg": [
+    220,
+    38,
+    38
+   ],
+   "in": "pop",
+   "t0": 66.446,
+   "t1": 67.16
   },
   {
    "type": "toptitle",
@@ -472,10 +1040,36 @@
    "t0": 67.16,
    "t1": 70.619,
    "x": 56,
-   "y": 150,
-   "size": 62,
+   "y": 108,
+   "size": 58,
    "anchor": "left",
-   "in": "cut"
+   "in": "slide"
+  },
+  {
+   "type": "pill",
+   "text": "STUDIO -> EARN",
+   "x": 1420,
+   "y": 470,
+   "size": 56,
+   "bg": [
+    2,
+    132,
+    199
+   ],
+   "in": "pop",
+   "t0": 67.56,
+   "t1": 70.619
+  },
+  {
+   "type": "arrow",
+   "size": 120,
+   "x": 1250,
+   "y": 620,
+   "angle": 35,
+   "in": "pop",
+   "bob": true,
+   "t0": 68.26,
+   "t1": 70.619
   },
   {
    "type": "toptitle",
@@ -492,10 +1086,25 @@
    "t0": 70.619,
    "t1": 73.353,
    "x": 56,
-   "y": 150,
-   "size": 62,
+   "y": 108,
+   "size": 58,
    "anchor": "left",
-   "in": "cut"
+   "in": "slide"
+  },
+  {
+   "type": "pill",
+   "text": "APPLY NOW",
+   "x": 960,
+   "y": 920,
+   "size": 64,
+   "bg": [
+    22,
+    163,
+    74
+   ],
+   "in": "pop",
+   "t0": 71.019,
+   "t1": 73.353
   },
   {
    "type": "toptitle",
@@ -512,10 +1121,25 @@
    "t0": 73.353,
    "t1": 77.928,
    "x": 56,
-   "y": 150,
-   "size": 62,
+   "y": 108,
+   "size": 58,
    "anchor": "left",
-   "in": "cut"
+   "in": "slide"
+  },
+  {
+   "type": "pill",
+   "text": "ADSENSE LINK CHEYYANDI",
+   "x": 960,
+   "y": 920,
+   "size": 58,
+   "bg": [
+    2,
+    132,
+    199
+   ],
+   "in": "pop",
+   "t0": 73.753,
+   "t1": 77.928
   },
   {
    "type": "toptitle",
@@ -532,10 +1156,75 @@
    "t0": 77.928,
    "t1": 84.902,
    "x": 56,
-   "y": 150,
-   "size": 62,
+   "y": 108,
+   "size": 58,
    "anchor": "left",
-   "in": "cut"
+   "in": "slide"
+  },
+  {
+   "type": "pill",
+   "text": "VIDEOS",
+   "x": 1420,
+   "y": 300,
+   "size": 50,
+   "bg": [
+    2,
+    132,
+    199
+   ],
+   "in": "pop",
+   "t0": 78.128,
+   "t1": 84.902
+  },
+  {
+   "type": "pill",
+   "text": "TITLES",
+   "x": 1420,
+   "y": 430,
+   "size": 50,
+   "bg": [
+    245,
+    158,
+    11
+   ],
+   "in": "pop",
+   "fg": [
+    26,
+    26,
+    26
+   ],
+   "t0": 78.828,
+   "t1": 84.902
+  },
+  {
+   "type": "pill",
+   "text": "THUMBNAILS",
+   "x": 1420,
+   "y": 560,
+   "size": 50,
+   "bg": [
+    22,
+    163,
+    74
+   ],
+   "in": "pop",
+   "t0": 79.528,
+   "t1": 84.902
+  },
+  {
+   "type": "pill",
+   "text": "DESCRIPTION",
+   "x": 1420,
+   "y": 690,
+   "size": 50,
+   "bg": [
+    220,
+    38,
+    38
+   ],
+   "in": "pop",
+   "t0": 80.228,
+   "t1": 84.902
   },
   {
    "type": "toptitle",
@@ -552,10 +1241,50 @@
    "t0": 84.902,
    "t1": 93.23,
    "x": 56,
-   "y": 150,
-   "size": 62,
+   "y": 108,
+   "size": 58,
    "anchor": "left",
-   "in": "cut"
+   "in": "slide"
+  },
+  {
+   "type": "counter",
+   "to": 30,
+   "label": "DAYS LO DECISION ~",
+   "suffix": " DAYS",
+   "color": [
+    255,
+    255,
+    255
+   ],
+   "size": 112,
+   "x": 1420,
+   "y": 430,
+   "delay": 0.0,
+   "count_dur": 1.4,
+   "in": "fade",
+   "t0": 85.202,
+   "t1": 93.23
+  },
+  {
+   "type": "bar",
+   "pct": 100,
+   "label": "REVIEW TIME",
+   "color": [
+    41,
+    182,
+    246
+   ],
+   "w": 760,
+   "x": 1420,
+   "y": 720,
+   "delay": 0.0,
+   "count_dur": 1.4,
+   "size": 46,
+   "in": "fade",
+   "value_mode": "fixed_always",
+   "fixed_text": "~1 MONTH",
+   "t0": 86.802,
+   "t1": 93.23
   },
   {
    "type": "toptitle",
@@ -572,10 +1301,29 @@
    "t0": 93.23,
    "t1": 96.989,
    "x": 56,
-   "y": 150,
-   "size": 62,
+   "y": 108,
+   "size": 58,
    "anchor": "left",
-   "in": "cut"
+   "in": "slide"
+  },
+  {
+   "type": "bar",
+   "pct": 55,
+   "label": "LONG-FORM ADS - MEE SHARE",
+   "color": [
+    43,
+    217,
+    107
+   ],
+   "w": 820,
+   "x": 1420,
+   "y": 560,
+   "delay": 0.0,
+   "count_dur": 1.8,
+   "size": 50,
+   "in": "fade",
+   "t0": 93.53,
+   "t1": 96.989
   },
   {
    "type": "toptitle",
@@ -592,10 +1340,48 @@
    "t0": 96.989,
    "t1": 102.76,
    "x": 56,
-   "y": 150,
-   "size": 62,
+   "y": 108,
+   "size": 58,
    "anchor": "left",
-   "in": "cut"
+   "in": "slide"
+  },
+  {
+   "type": "bar",
+   "pct": 45,
+   "label": "SHORTS CREATOR POOL",
+   "color": [
+    255,
+    196,
+    0
+   ],
+   "w": 820,
+   "x": 1420,
+   "y": 420,
+   "delay": 0.0,
+   "count_dur": 1.8,
+   "size": 50,
+   "in": "fade",
+   "t0": 97.289,
+   "t1": 102.76
+  },
+  {
+   "type": "bar",
+   "pct": 70,
+   "label": "MEMBERSHIPS / SUPER THANKS",
+   "color": [
+    43,
+    217,
+    107
+   ],
+   "w": 820,
+   "x": 1420,
+   "y": 710,
+   "delay": 0.0,
+   "count_dur": 1.8,
+   "size": 50,
+   "in": "fade",
+   "t0": 98.589,
+   "t1": 102.76
   },
   {
    "type": "toptitle",
@@ -612,10 +1398,45 @@
    "t0": 102.76,
    "t1": 107.525,
    "x": 56,
-   "y": 150,
-   "size": 62,
+   "y": 108,
+   "size": 58,
    "anchor": "left",
-   "in": "cut"
+   "in": "slide"
+  },
+  {
+   "type": "pill",
+   "text": "EARNINGS: 7th - 12th",
+   "x": 1420,
+   "y": 430,
+   "size": 54,
+   "bg": [
+    245,
+    158,
+    11
+   ],
+   "in": "pop",
+   "fg": [
+    26,
+    26,
+    26
+   ],
+   "t0": 103.06,
+   "t1": 107.525
+  },
+  {
+   "type": "pill",
+   "text": "ADSENSE LO KANIPISTHAYI",
+   "x": 1420,
+   "y": 570,
+   "size": 48,
+   "bg": [
+    2,
+    132,
+    199
+   ],
+   "in": "pop",
+   "t0": 103.96,
+   "t1": 107.525
   },
   {
    "type": "toptitle",
@@ -632,10 +1453,40 @@
    "t0": 107.525,
    "t1": 113.54,
    "x": 56,
-   "y": 150,
-   "size": 62,
+   "y": 108,
+   "size": 58,
    "anchor": "left",
-   "in": "cut"
+   "in": "slide"
+  },
+  {
+   "type": "pill",
+   "text": "PAYMENT: 21st - 26th",
+   "x": 1420,
+   "y": 430,
+   "size": 54,
+   "bg": [
+    22,
+    163,
+    74
+   ],
+   "in": "pop",
+   "t0": 107.825,
+   "t1": 113.54
+  },
+  {
+   "type": "pill",
+   "text": "MEE BANK ACCOUNT KI",
+   "x": 1420,
+   "y": 570,
+   "size": 48,
+   "bg": [
+    2,
+    132,
+    199
+   ],
+   "in": "pop",
+   "t0": 108.725,
+   "t1": 113.54
   },
   {
    "type": "toptitle",
@@ -660,10 +1511,34 @@
    "t0": 113.54,
    "t1": 120.837,
    "x": 56,
-   "y": 150,
-   "size": 62,
+   "y": 108,
+   "size": 58,
    "anchor": "left",
-   "in": "cut"
+   "in": "slide"
+  },
+  {
+   "type": "x",
+   "size": 200,
+   "x": 1420,
+   "y": 400,
+   "in": "pop",
+   "t0": 113.84,
+   "t1": 120.837
+  },
+  {
+   "type": "pill",
+   "text": "REUSED CONTENT = REJECT",
+   "x": 1420,
+   "y": 680,
+   "size": 54,
+   "bg": [
+    220,
+    38,
+    38
+   ],
+   "in": "pop",
+   "t0": 114.44,
+   "t1": 120.837
   },
   {
    "type": "toptitle",
@@ -680,10 +1555,72 @@
    "t0": 120.837,
    "t1": 131.835,
    "x": 56,
-   "y": 150,
-   "size": 62,
+   "y": 108,
+   "size": 58,
    "anchor": "left",
-   "in": "cut"
+   "in": "slide"
+  },
+  {
+   "type": "bar",
+   "pct": 50,
+   "label": "IPPUDA: WATCH HOURS",
+   "color": [
+    41,
+    182,
+    246
+   ],
+   "w": 760,
+   "x": 1420,
+   "y": 340,
+   "delay": 0.0,
+   "count_dur": 1.4,
+   "size": 46,
+   "in": "fade",
+   "value_mode": "fixed_always",
+   "fixed_text": "4,000 HRS",
+   "t0": 121.137,
+   "t1": 131.835
+  },
+  {
+   "type": "bar",
+   "pct": 100,
+   "label": "FEB 2027 NUNDI",
+   "color": [
+    255,
+    196,
+    0
+   ],
+   "w": 760,
+   "x": 1420,
+   "y": 600,
+   "delay": 0.0,
+   "count_dur": 1.4,
+   "size": 46,
+   "in": "fade",
+   "value_mode": "fixed_always",
+   "fixed_text": "8,000 HRS",
+   "t0": 122.537,
+   "t1": 131.835
+  },
+  {
+   "type": "pill",
+   "text": "KOTHA APPLICANTS KI",
+   "x": 1420,
+   "y": 800,
+   "size": 48,
+   "bg": [
+    245,
+    158,
+    11
+   ],
+   "in": "pop",
+   "fg": [
+    26,
+    26,
+    26
+   ],
+   "t0": 123.837,
+   "t1": 131.835
   },
   {
    "type": "toptitle",
@@ -700,10 +1637,51 @@
    "t0": 131.835,
    "t1": 138.53,
    "x": 56,
-   "y": 150,
-   "size": 62,
+   "y": 108,
+   "size": 58,
    "anchor": "left",
-   "in": "cut"
+   "in": "slide"
+  },
+  {
+   "type": "arrow",
+   "size": 130,
+   "x": 1520,
+   "y": 310,
+   "angle": 25,
+   "in": "pop",
+   "bob": true,
+   "t0": 132.235,
+   "t1": 138.53
+  },
+  {
+   "type": "pill",
+   "text": "COMMENT CHEYYANDI",
+   "x": 1420,
+   "y": 560,
+   "size": 54,
+   "bg": [
+    220,
+    38,
+    38
+   ],
+   "in": "pop",
+   "t0": 132.435,
+   "t1": 138.53
+  },
+  {
+   "type": "pill",
+   "text": "FOLLOW CHEYYANDI",
+   "x": 1420,
+   "y": 690,
+   "size": 54,
+   "bg": [
+    2,
+    132,
+    199
+   ],
+   "in": "pop",
+   "t0": 133.335,
+   "t1": 138.53
   }
  ],
  "audio": {
@@ -716,9 +1694,44 @@
     "db": -12
    },
    {
+    "file": "../../../assets/sfx/sfx-kit/sounds/pops/pop-medium-in.wav",
+    "t": 0.3,
+    "db": -13
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/whooshes/whoosh-fast-soft.wav",
+    "t": 0.9,
+    "db": -16
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/pops/pop-medium-in.wav",
+    "t": 5.854,
+    "db": -13
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/pops/pop-small-in.wav",
+    "t": 6.554,
+    "db": -13
+   },
+   {
     "file": "../../../assets/sfx/sfx-kit/sounds/whooshes/whoosh-fast-soft.wav",
     "t": 9.946,
     "db": -19
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/pops/pop-medium-in.wav",
+    "t": 10.146,
+    "db": -13
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/pops/pop-medium-in.wav",
+    "t": 10.946,
+    "db": -13
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/notifications/notification-success-pluck.wav",
+    "t": 11.746,
+    "db": -14
    },
    {
     "file": "../../../assets/sfx/sfx-kit/sounds/whooshes/whoosh-fast-soft.wav",
@@ -731,9 +1744,39 @@
     "db": -12
    },
    {
+    "file": "../../../assets/sfx/sfx-kit/sounds/pops/pop-medium-in.wav",
+    "t": 15.83,
+    "db": -13
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/pops/pop-medium-in.wav",
+    "t": 16.73,
+    "db": -13
+   },
+   {
     "file": "../../../assets/sfx/sfx-kit/sounds/data/data-number-land.wav",
     "t": 18.432,
     "db": -12
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/data/data-countup-medium.wav",
+    "t": 18.632,
+    "db": -14
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/data/data-countup-short.wav",
+    "t": 19.932,
+    "db": -14
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/data/data-countup-medium.wav",
+    "t": 21.432,
+    "db": -14
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/pops/pop-small-in.wav",
+    "t": 22.732,
+    "db": -13
    },
    {
     "file": "../../../assets/sfx/sfx-kit/sounds/notifications/notification-success-chime.wav",
@@ -741,9 +1784,49 @@
     "db": -13
    },
    {
+    "file": "../../../assets/sfx/sfx-kit/sounds/pops/pop-medium-in.wav",
+    "t": 28.547,
+    "db": -13
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/pops/pop-medium-in.wav",
+    "t": 29.347,
+    "db": -13
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/notifications/notification-success-ding-ding.wav",
+    "t": 30.147,
+    "db": -14
+   },
+   {
     "file": "../../../assets/sfx/sfx-kit/sounds/cinematic-hits/cinematic-slam-big.wav",
     "t": 34.14,
     "db": -14
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/data/data-countup-medium.wav",
+    "t": 34.34,
+    "db": -14
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/data/data-countup-short.wav",
+    "t": 35.64,
+    "db": -14
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/data/data-countup-medium.wav",
+    "t": 37.14,
+    "db": -14
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/data/data-countup-medium.wav",
+    "t": 40.813,
+    "db": -14
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/notifications/notification-error-clear.wav",
+    "t": 42.213,
+    "db": -13
    },
    {
     "file": "../../../assets/sfx/sfx-kit/sounds/data/data-tick.wav",
@@ -756,6 +1839,41 @@
     "db": -19
    },
    {
+    "file": "../../../assets/sfx/sfx-kit/sounds/writing-and-drawing/writing-marker-tick.wav",
+    "t": 47.228,
+    "db": -16
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/writing-and-drawing/writing-marker-tick.wav",
+    "t": 47.828,
+    "db": -16
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/writing-and-drawing/writing-marker-tick.wav",
+    "t": 48.428,
+    "db": -16
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/writing-and-drawing/writing-marker-tick.wav",
+    "t": 49.028,
+    "db": -16
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/notifications/notification-success-clear.wav",
+    "t": 49.728,
+    "db": -14
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/notifications/notification-error-soft.wav",
+    "t": 50.51,
+    "db": -14
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/pops/pop-medium-in.wav",
+    "t": 51.11,
+    "db": -13
+   },
+   {
     "file": "../../../assets/sfx/sfx-kit/sounds/notifications/notification-success-clear.wav",
     "t": 54.223,
     "db": -13
@@ -766,14 +1884,59 @@
     "db": -19
    },
    {
+    "file": "../../../assets/sfx/sfx-kit/sounds/notifications/notification-success-ding-ding.wav",
+    "t": 54.523,
+    "db": -13
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/interface/click-button-medium.wav",
+    "t": 57.271,
+    "db": -14
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/interface/click-button-soft.wav",
+    "t": 58.071,
+    "db": -14
+   },
+   {
     "file": "../../../assets/sfx/sfx-kit/sounds/whooshes/whoosh-fast-soft.wav",
     "t": 64.446,
     "db": -19
    },
    {
+    "file": "../../../assets/sfx/sfx-kit/sounds/interface/click-tap-firm.wav",
+    "t": 64.746,
+    "db": -14
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/interface/click-tap-firm.wav",
+    "t": 65.246,
+    "db": -14
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/interface/click-tap-firm.wav",
+    "t": 65.846,
+    "db": -14
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/notifications/notification-success-pluck.wav",
+    "t": 66.446,
+    "db": -13
+   },
+   {
     "file": "../../../assets/sfx/sfx-kit/sounds/whooshes/whoosh-fast-soft.wav",
     "t": 66.81,
     "db": -19
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/interface/click-button-firm.wav",
+    "t": 67.56,
+    "db": -14
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/whooshes/whoosh-fast-medium.wav",
+    "t": 68.26,
+    "db": -16
    },
    {
     "file": "../../../assets/sfx/sfx-kit/sounds/interface/click-button-medium.wav",
@@ -786,9 +1949,39 @@
     "db": -19
    },
    {
+    "file": "../../../assets/sfx/sfx-kit/sounds/interface/click-clap-firm.wav",
+    "t": 71.019,
+    "db": -13
+   },
+   {
     "file": "../../../assets/sfx/sfx-kit/sounds/interface/click-button-soft.wav",
     "t": 73.353,
     "db": -14
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/interface/click-button-medium.wav",
+    "t": 73.753,
+    "db": -14
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/data/data-tick.wav",
+    "t": 78.128,
+    "db": -15
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/data/data-tick.wav",
+    "t": 78.828,
+    "db": -15
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/data/data-tick.wav",
+    "t": 79.528,
+    "db": -15
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/data/data-tick.wav",
+    "t": 80.228,
+    "db": -15
    },
    {
     "file": "../../../assets/sfx/sfx-kit/sounds/data/data-progress-short.wav",
@@ -801,9 +1994,29 @@
     "db": -19
    },
    {
+    "file": "../../../assets/sfx/sfx-kit/sounds/data/data-countup-medium.wav",
+    "t": 85.202,
+    "db": -14
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/data/data-progress-short.wav",
+    "t": 86.802,
+    "db": -14
+   },
+   {
     "file": "../../../assets/sfx/sfx-kit/sounds/data/data-number-land.wav",
     "t": 93.23,
     "db": -12
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/data/data-countup-long.wav",
+    "t": 93.53,
+    "db": -14
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/tones/tone-ding-mid.wav",
+    "t": 95.33,
+    "db": -15
    },
    {
     "file": "../../../assets/sfx/sfx-kit/sounds/money/money-coins-pour.wav",
@@ -811,8 +2024,33 @@
     "db": -14
    },
    {
+    "file": "../../../assets/sfx/sfx-kit/sounds/data/data-countup-long.wav",
+    "t": 97.289,
+    "db": -14
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/data/data-countup-long.wav",
+    "t": 98.589,
+    "db": -14
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/money/money-coin-drop.wav",
+    "t": 100.389,
+    "db": -15
+   },
+   {
     "file": "../../../assets/sfx/sfx-kit/sounds/money/money-card-tap.wav",
     "t": 102.76,
+    "db": -14
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/money/money-card-tap.wav",
+    "t": 103.06,
+    "db": -14
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/pops/pop-small-in.wav",
+    "t": 103.96,
     "db": -14
    },
    {
@@ -821,8 +2059,28 @@
     "db": -13
    },
    {
+    "file": "../../../assets/sfx/sfx-kit/sounds/money/money-coin-stack.wav",
+    "t": 107.825,
+    "db": -14
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/pops/pop-small-in.wav",
+    "t": 108.725,
+    "db": -14
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/money/money-coins-pour.wav",
+    "t": 109.525,
+    "db": -15
+   },
+   {
     "file": "../../../assets/sfx/sfx-kit/sounds/cinematic-hits/cinematic-slam-big.wav",
     "t": 113.54,
+    "db": -12
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/notifications/notification-error-clear.wav",
+    "t": 114.44,
     "db": -12
    },
    {
@@ -831,9 +2089,34 @@
     "db": -13
    },
    {
+    "file": "../../../assets/sfx/sfx-kit/sounds/data/data-countup-medium.wav",
+    "t": 121.137,
+    "db": -14
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/data/data-countup-medium.wav",
+    "t": 122.537,
+    "db": -14
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/pops/pop-medium-in.wav",
+    "t": 123.837,
+    "db": -13
+   },
+   {
     "file": "../../../assets/sfx/sfx-kit/sounds/pops/pop-large-in.wav",
     "t": 131.835,
     "db": -12
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/pops/pop-medium-in.wav",
+    "t": 132.435,
+    "db": -13
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/notifications/notification-success-pluck.wav",
+    "t": 133.335,
+    "db": -13
    }
   ]
  }
