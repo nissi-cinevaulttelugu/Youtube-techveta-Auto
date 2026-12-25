@@ -209,6 +209,9 @@ final render; never silently ship a stock voice. Clone ONLY the user's own suppl
 - Audio: SFX and BGM from the user's library ONLY (memory `sound-sources-only-user-library`):
   `D:/editor/CAPCUT/sfx/{pop,Woosh,Money & Cash,Hits}`, BGM from `D:/editor/CAPCUT/reel bgm`
   at **-27 dB**, ducked under the VO; VO loudness-normalised to **-14 LUFS**. Flow clip audio is muted.
+- Motion-graphics library: `assets/motion-graphics/` (YouTube-AI-Motion-Graphics HTML
+  boards + EffectCraft studio) — render boards/compositions to MP4 and drop them in as
+  shots for data beats, titles, transitions (see `assets/motion-graphics/README.md`).
 - `--preview` first, then the full 1080x1920 render.
 
 ### 7. QA (before showing the user)
