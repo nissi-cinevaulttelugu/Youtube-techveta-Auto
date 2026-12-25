@@ -242,6 +242,10 @@ final render; never silently ship a stock voice. Clone ONLY the user's own suppl
 - Motion-graphics library: `assets/motion-graphics/` (YouTube-AI-Motion-Graphics HTML
   boards + EffectCraft studio) — render boards/compositions to MP4 and drop them in as
   shots for data beats, titles, transitions (see `assets/motion-graphics/README.md`).
+- SFX library: `assets/sfx/sfx-kit/` (320 CC0 WAVs + `sounds.json` metadata) — choose the
+  sound per element/beat by `use_for`/`tags`, place it at its `sync.at` point at its listed
+  level (whoosh on transitions, pop on titles, riser/data on reveals, hit/boom on warnings,
+  money on earnings...). Right sound on the right element; no generic filler repeats.
 - `--preview` first, then the full 1080x1920 render.
 
 ### 7. QA (before showing the user)
