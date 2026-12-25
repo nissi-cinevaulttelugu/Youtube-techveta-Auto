@@ -5,7 +5,7 @@ All videos generated in this workspace go in this `videos/` folder.
 | File | Topic | Source project |
 |---|---|---|
 | `ai-venaka-parugu-final.mp4` | Assala endhukani janalu andharu AI venaka parugeduthunnaru? (9:16 Short) | `projects/ai-venaka-parugu/flow3d/final.mp4` (same copy) |
-| `youtube-monetization-process-telugu-final.mp4` | YouTube monetization process proper ga Telugu lo (16:9, cloned VO) | `projects/youtube-monetization-process-telugu/flow3d/final.mp4` (same copy) |
+| `youtube-monetization-process-telugu-final.mp4` | YouTube monetization process proper ga Telugu lo (16:9, cloned VO v2 natural pace + animated motion graphics/SFX v3, 2:51, md5 `7655c2fcad22b589689907f0f0d55c93`) | `projects/youtube-monetization-process-telugu/flow3d/final.mp4` (same copy) |
 
 SEO files live here too as `<topic-slug>-seo.txt` (Shorts SEO: titles,
 description, tags/hashtags; Long SEO: titles, description, tags + chapter
@@ -31,3 +31,11 @@ by ratio, together with its SEO file:
 Uploaded 2026-12-25: `youtube-monetization-process-telugu-final.mp4` + SEO +
 thumbnail to Long videos; `ai-venaka-parugu-final.mp4` + SEO + thumbnail to
 Shorts (verified — video, SEO and thumbnail together in each folder).
+
+Updated 2026-12-25 (v3): monetization video re-rendered on the same topic —
+per-line natural-pace cloned VO (speed 0.85, float32; run `51759245517`) and
+animated motion graphics (count-up counters, progress bars, ticking
+checklist, popping pills) with element-matched SFX. Old Drive video/SEO
+moved to trash; new video (id `1i1SPX_PU82X25SOEkYYXOa2955nbuklF`, 62,998,065 B)
++ updated SEO with new chapters (id `1ClGQuNPZOHjDBqSQaSZjktIYrG3H1HRO`) added
+in the same Long videos folder; thumbnail unchanged. Folder verified: trio.
