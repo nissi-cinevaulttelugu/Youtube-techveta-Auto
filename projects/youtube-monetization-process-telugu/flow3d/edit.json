@@ -1,0 +1,840 @@
+{
+ "out": "final.mp4",
+ "W": 1920,
+ "H": 1080,
+ "fps": 30,
+ "captions": [],
+ "shots": [
+  {
+   "src": "stills/s01_desk_point.jpg",
+   "dur": 5.454,
+   "zoom": 1.0,
+   "zoom_to": 1.05
+  },
+  {
+   "src": "stills/s02_stage_neutral.jpg",
+   "dur": 4.492,
+   "zoom": 1.0,
+   "zoom_to": 1.06
+  },
+  {
+   "src": "stills/s04_stage_point.jpg",
+   "dur": 5.484,
+   "zoom": 1.0,
+   "zoom_to": 1.06
+  },
+  {
+   "src": "boards/board_matrix.jpg",
+   "dur": 3.002,
+   "zoom": 1.0,
+   "zoom_to": 1.02
+  },
+  {
+   "src": "boards/board_matrix.jpg",
+   "dur": 9.815,
+   "zoom": 1.0,
+   "zoom_to": 1.02
+  },
+  {
+   "src": "stills/s03_stage_thumbsup.jpg",
+   "dur": 5.893,
+   "zoom": 1.0,
+   "zoom_to": 1.06
+  },
+  {
+   "src": "boards/board_matrix.jpg",
+   "dur": 6.473,
+   "zoom": 1.0,
+   "zoom_to": 1.02
+  },
+  {
+   "src": "stills/s04_stage_point.jpg",
+   "dur": 6.415,
+   "zoom": 1.0,
+   "zoom_to": 1.06
+  },
+  {
+   "src": "boards/board_checklist.jpg",
+   "dur": 3.182,
+   "zoom": 1.0,
+   "zoom_to": 1.02
+  },
+  {
+   "src": "boards/board_checklist.jpg",
+   "dur": 4.013,
+   "zoom": 1.0,
+   "zoom_to": 1.02
+  },
+  {
+   "src": "stills/s03_stage_thumbsup.jpg",
+   "dur": 2.748,
+   "zoom": 1.0,
+   "zoom_to": 1.06
+  },
+  {
+   "src": "stills/s04_stage_point.jpg",
+   "dur": 7.475,
+   "zoom": 1.0,
+   "zoom_to": 1.06
+  },
+  {
+   "src": "boards/board_timeline.jpg",
+   "dur": 2.714,
+   "zoom": 1.0,
+   "zoom_to": 1.02
+  },
+  {
+   "src": "stills/s02_stage_neutral.jpg",
+   "dur": 3.459,
+   "zoom": 1.0,
+   "zoom_to": 1.06
+  },
+  {
+   "src": "boards/board_timeline.jpg",
+   "dur": 2.734,
+   "zoom": 1.0,
+   "zoom_to": 1.02
+  },
+  {
+   "src": "boards/board_timeline.jpg",
+   "dur": 4.575,
+   "zoom": 1.0,
+   "zoom_to": 1.02
+  },
+  {
+   "src": "stills/s04_stage_point.jpg",
+   "dur": 6.974,
+   "zoom": 1.0,
+   "zoom_to": 1.06
+  },
+  {
+   "src": "stills/s02_stage_neutral.jpg",
+   "dur": 8.328,
+   "zoom": 1.0,
+   "zoom_to": 1.06
+  },
+  {
+   "src": "boards/board_numbers.jpg",
+   "dur": 3.759,
+   "zoom": 1.0,
+   "zoom_to": 1.02
+  },
+  {
+   "src": "boards/board_numbers.jpg",
+   "dur": 5.771,
+   "zoom": 1.0,
+   "zoom_to": 1.02
+  },
+  {
+   "src": "stills/s02_stage_neutral.jpg",
+   "dur": 4.765,
+   "zoom": 1.0,
+   "zoom_to": 1.06
+  },
+  {
+   "src": "stills/s03_stage_thumbsup.jpg",
+   "dur": 6.015,
+   "zoom": 1.0,
+   "zoom_to": 1.06
+  },
+  {
+   "src": "stills/s02_stage_neutral.jpg",
+   "dur": 7.297,
+   "zoom": 1.0,
+   "zoom_to": 1.06
+  },
+  {
+   "src": "stills/s04_stage_point.jpg",
+   "dur": 10.998,
+   "zoom": 1.0,
+   "zoom_to": 1.06
+  },
+  {
+   "src": "stills/s01_desk_point.jpg",
+   "dur": 6.695,
+   "zoom": 1.0,
+   "zoom_to": 1.05
+  }
+ ],
+ "overlays": [
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "YOUTUBE NUNDI MONEY?",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "MONETIZATION PROCESS",
+     "color": [
+      255,
+      196,
+      0
+     ]
+    }
+   ],
+   "t0": 0.0,
+   "t1": 5.454,
+   "x": 56,
+   "y": 150,
+   "size": 62,
+   "anchor": "left",
+   "in": "cut"
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "MONETIZATION ANTE?",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    }
+   ],
+   "t0": 5.454,
+   "t1": 9.946,
+   "x": 56,
+   "y": 150,
+   "size": 62,
+   "anchor": "left",
+   "in": "cut"
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "YOUTUBE PARTNER PROGRAM",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    }
+   ],
+   "t0": 9.946,
+   "t1": 15.43,
+   "x": 56,
+   "y": 150,
+   "size": 62,
+   "anchor": "left",
+   "in": "cut"
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "STEP 1: ELIGIBILITY",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "RENDU LEVELS",
+     "color": [
+      41,
+      182,
+      246
+     ]
+    }
+   ],
+   "t0": 15.43,
+   "t1": 18.432,
+   "x": 56,
+   "y": 150,
+   "size": 62,
+   "anchor": "left",
+   "in": "cut"
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "LEVEL 1: EXPANDED",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "FAN FUNDING ONLY",
+     "color": [
+      43,
+      217,
+      107
+     ]
+    }
+   ],
+   "t0": 18.432,
+   "t1": 28.247,
+   "x": 56,
+   "y": 150,
+   "size": 62,
+   "anchor": "left",
+   "in": "cut"
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "MEMBERSHIPS + SUPER THANKS",
+     "color": [
+      43,
+      217,
+      107
+     ]
+    }
+   ],
+   "t0": 28.247,
+   "t1": 34.14,
+   "x": 56,
+   "y": 150,
+   "size": 62,
+   "anchor": "left",
+   "in": "cut"
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "LEVEL 2: AD REVENUE",
+     "color": [
+      255,
+      196,
+      0
+     ]
+    }
+   ],
+   "t0": 34.14,
+   "t1": 40.613,
+   "x": 56,
+   "y": 150,
+   "size": 62,
+   "anchor": "left",
+   "in": "cut"
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "WATCH HOURS RULE",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    }
+   ],
+   "t0": 40.613,
+   "t1": 47.028,
+   "x": 56,
+   "y": 150,
+   "size": 62,
+   "anchor": "left",
+   "in": "cut"
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "CONDITIONS / CHECKLIST",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "PAKKA UNDALI",
+     "color": [
+      41,
+      182,
+      246
+     ]
+    }
+   ],
+   "t0": 47.028,
+   "t1": 50.21,
+   "x": 56,
+   "y": 150,
+   "size": 62,
+   "anchor": "left",
+   "in": "cut"
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "NO ACTIVE STRIKES",
+     "color": [
+      255,
+      43,
+      43
+     ]
+    }
+   ],
+   "t0": 50.21,
+   "t1": 54.223,
+   "x": 56,
+   "y": 150,
+   "size": 62,
+   "anchor": "left",
+   "in": "cut"
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "2-STEP VERIFICATION ON",
+     "color": [
+      43,
+      217,
+      107
+     ]
+    }
+   ],
+   "t0": 54.223,
+   "t1": 56.971,
+   "x": 56,
+   "y": 150,
+   "size": 62,
+   "anchor": "left",
+   "in": "cut"
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "ADSENSE ACCOUNT",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    }
+   ],
+   "t0": 56.971,
+   "t1": 64.446,
+   "x": 56,
+   "y": 150,
+   "size": 62,
+   "anchor": "left",
+   "in": "cut"
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "STEP 2: APPLY PROCESS",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "STEP BY STEP",
+     "color": [
+      41,
+      182,
+      246
+     ]
+    }
+   ],
+   "t0": 64.446,
+   "t1": 67.16,
+   "x": 56,
+   "y": 150,
+   "size": 62,
+   "anchor": "left",
+   "in": "cut"
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "YOUTUBE STUDIO -> EARN",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    }
+   ],
+   "t0": 67.16,
+   "t1": 70.619,
+   "x": 56,
+   "y": 150,
+   "size": 62,
+   "anchor": "left",
+   "in": "cut"
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "APPLY NOW + BASE TERMS",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    }
+   ],
+   "t0": 70.619,
+   "t1": 73.353,
+   "x": 56,
+   "y": 150,
+   "size": 62,
+   "anchor": "left",
+   "in": "cut"
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "ADSENSE LINK CHEYYANDI",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    }
+   ],
+   "t0": 73.353,
+   "t1": 77.928,
+   "x": 56,
+   "y": 150,
+   "size": 62,
+   "anchor": "left",
+   "in": "cut"
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "CHANNEL REVIEW",
+     "color": [
+      255,
+      196,
+      0
+     ]
+    }
+   ],
+   "t0": 77.928,
+   "t1": 84.902,
+   "x": 56,
+   "y": 150,
+   "size": 62,
+   "anchor": "left",
+   "in": "cut"
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "DECISION ~1 MONTH",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    }
+   ],
+   "t0": 84.902,
+   "t1": 93.23,
+   "x": 56,
+   "y": 150,
+   "size": 62,
+   "anchor": "left",
+   "in": "cut"
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "55% LONG-FORM ADS",
+     "color": [
+      43,
+      217,
+      107
+     ]
+    }
+   ],
+   "t0": 93.23,
+   "t1": 96.989,
+   "x": 56,
+   "y": 150,
+   "size": 62,
+   "anchor": "left",
+   "in": "cut"
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "45% SHORTS • 70% FAN FUNDING",
+     "color": [
+      43,
+      217,
+      107
+     ]
+    }
+   ],
+   "t0": 96.989,
+   "t1": 102.76,
+   "x": 56,
+   "y": 150,
+   "size": 62,
+   "anchor": "left",
+   "in": "cut"
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "EARNINGS: 7-12TH",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    }
+   ],
+   "t0": 102.76,
+   "t1": 107.525,
+   "x": 56,
+   "y": 150,
+   "size": 62,
+   "anchor": "left",
+   "in": "cut"
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "PAYMENT: 21-26TH",
+     "color": [
+      43,
+      217,
+      107
+     ]
+    }
+   ],
+   "t0": 107.525,
+   "t1": 113.54,
+   "x": 56,
+   "y": 150,
+   "size": 62,
+   "anchor": "left",
+   "in": "cut"
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "WARNING",
+     "color": [
+      255,
+      43,
+      43
+     ]
+    },
+    {
+     "text": "REUSED CONTENT",
+     "color": [
+      255,
+      43,
+      43
+     ]
+    }
+   ],
+   "t0": 113.54,
+   "t1": 120.837,
+   "x": 56,
+   "y": 150,
+   "size": 62,
+   "anchor": "left",
+   "in": "cut"
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "UPDATE: FEBRUARY 2027",
+     "color": [
+      255,
+      196,
+      0
+     ]
+    }
+   ],
+   "t0": 120.837,
+   "t1": 131.835,
+   "x": 56,
+   "y": 150,
+   "size": 62,
+   "anchor": "left",
+   "in": "cut"
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "COMMENT CHEYYANDI",
+     "color": [
+      255,
+      196,
+      0
+     ]
+    }
+   ],
+   "t0": 131.835,
+   "t1": 138.53,
+   "x": 56,
+   "y": 150,
+   "size": 62,
+   "anchor": "left",
+   "in": "cut"
+  }
+ ],
+ "audio": {
+  "vo": "vo/vo.wav",
+  "vo_offset": 0,
+  "sfx": [
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/pops/pop-large-in.wav",
+    "t": 0.0,
+    "db": -12
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/whooshes/whoosh-fast-soft.wav",
+    "t": 9.946,
+    "db": -19
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/whooshes/whoosh-fast-soft.wav",
+    "t": 15.08,
+    "db": -19
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/data/data-chart-reveal.wav",
+    "t": 15.43,
+    "db": -12
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/data/data-number-land.wav",
+    "t": 18.432,
+    "db": -12
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/notifications/notification-success-chime.wav",
+    "t": 28.247,
+    "db": -13
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/cinematic-hits/cinematic-slam-big.wav",
+    "t": 34.14,
+    "db": -14
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/data/data-tick.wav",
+    "t": 47.028,
+    "db": -14
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/whooshes/whoosh-fast-soft.wav",
+    "t": 47.028,
+    "db": -19
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/notifications/notification-success-clear.wav",
+    "t": 54.223,
+    "db": -13
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/whooshes/whoosh-fast-soft.wav",
+    "t": 54.223,
+    "db": -19
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/whooshes/whoosh-fast-soft.wav",
+    "t": 64.446,
+    "db": -19
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/whooshes/whoosh-fast-soft.wav",
+    "t": 66.81,
+    "db": -19
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/interface/click-button-medium.wav",
+    "t": 70.619,
+    "db": -14
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/whooshes/whoosh-fast-soft.wav",
+    "t": 70.619,
+    "db": -19
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/interface/click-button-soft.wav",
+    "t": 73.353,
+    "db": -14
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/data/data-progress-short.wav",
+    "t": 84.902,
+    "db": -13
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/whooshes/whoosh-fast-soft.wav",
+    "t": 84.902,
+    "db": -19
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/data/data-number-land.wav",
+    "t": 93.23,
+    "db": -12
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/money/money-coins-pour.wav",
+    "t": 96.989,
+    "db": -14
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/money/money-card-tap.wav",
+    "t": 102.76,
+    "db": -14
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/money/money-register.wav",
+    "t": 107.525,
+    "db": -13
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/cinematic-hits/cinematic-slam-big.wav",
+    "t": 113.54,
+    "db": -12
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/notifications/notification-attention-clear.wav",
+    "t": 120.837,
+    "db": -13
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/pops/pop-large-in.wav",
+    "t": 131.835,
+    "db": -12
+   }
+  ]
+ }
+}

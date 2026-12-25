@@ -89,33 +89,47 @@ def assemble_vo(part_paths):
 def main():
     texts = [l.strip() for l in (ROOT / "vo" / "script.txt").read_text(encoding="utf-8").splitlines() if l.strip()]
     assert len(texts) == 25 and len(LINES) == 25 and len(PART_OF_LINE) == 25, (len(texts), len(LINES))
-    parts = [ROOT / "vo" / f"part{i}.wav" for i in range(1, 8)]
-    missing = [str(p) for p in parts if not p.exists()]
-    if missing:
-        raise SystemExit(f"Missing VO parts: {missing}")
-    assemble_vo(parts)
-    part_durs = [wav_dur(p) for p in parts]
-    starts, t = [], 0.0
-    for i, d in enumerate(part_durs):
-        starts.append(t); t += d + (GAP if i < len(parts) - 1 else 0.0)
-    total = t
+    line_files = [ROOT / "vo" / f"line{i:02d}.wav" for i in range(1, 26)]
+    line_mode = all(p.exists() for p in line_files)
     timings = []
-    for part in range(7):
-        idx = [i for i, p in enumerate(PART_OF_LINE) if p == part]
-        weights = [max(10, len(texts[i])) for i in idx]
-        cur = starts[part]
-        for i, wt in zip(idx, weights):
-            d = part_durs[part] * wt / sum(weights)
+    if line_mode:
+        # v2 per-line VO: exact line durations, GAP of silence after each line
+        assemble_vo(line_files)
+        cur = 0.0
+        for i, p in enumerate(line_files):
+            d = wav_dur(p)
             timings.append({"line": i+1, "text": texts[i], "src": LINES[i][0],
                             "t0": round(cur,3), "t1": round(cur+d,3)})
-            cur += d
+            cur += d + (GAP if i < 24 else 0.0)
+        total = cur
+    else:
+        parts = [ROOT / "vo" / f"part{i}.wav" for i in range(1, 8)]
+        missing = [str(p) for p in parts if not p.exists()]
+        if missing:
+            raise SystemExit(f"Missing VO parts/lines: {missing}")
+        assemble_vo(parts)
+        part_durs = [wav_dur(p) for p in parts]
+        starts, t = [], 0.0
+        for i, d in enumerate(part_durs):
+            starts.append(t); t += d + (GAP if i < len(parts) - 1 else 0.0)
+        total = t
+        for part in range(7):
+            idx = [i for i, p in enumerate(PART_OF_LINE) if p == part]
+            weights = [max(10, len(texts[i])) for i in idx]
+            cur = starts[part]
+            for i, wt in zip(idx, weights):
+                d = part_durs[part] * wt / sum(weights)
+                timings.append({"line": i+1, "text": texts[i], "src": LINES[i][0],
+                                "t0": round(cur,3), "t1": round(cur+d,3)})
+                cur += d
     L = {x["line"]: x for x in timings}
     shots, overlays, sfx = [], [], []
     def sfx_ref(rel): return {"file": SFX_ROOT + rel}
     for x in timings:
         n = x["line"]; i = n - 1
         is_part_end = PART_OF_LINE[i] != 7 and (i == 24 or PART_OF_LINE[i+1] != PART_OF_LINE[i])
-        d = round((x["t1"]-x["t0"]) + (GAP if is_part_end else 0.0), 3)
+        ext = GAP if (line_mode and i < 24) or (not line_mode and is_part_end) else 0.0
+        d = round((x["t1"]-x["t0"]) + ext, 3)
         shots.append({"src": x["src"], "dur": d, "zoom": 1.0, "zoom_to": LINES[i][2]})
         title_lines = [{"text": tx, "color": col} for tx, col in LINES[i][1]]
         overlays.append({"type": "toptitle", "lines": title_lines,
