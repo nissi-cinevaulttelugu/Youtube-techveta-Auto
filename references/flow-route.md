@@ -5,24 +5,37 @@
   Claude in Chrome: `list_connected_browsers` / `switch_browser` to that profile; the user
   clicks Connect. The other profile only has 50 free credits: never use it.
 - Turn OFF the agent "spark" switch so generations run directly.
-- Settings chip: Video, **9:16**, model, 720p, Length, **x1** output (one gen per shot, the
+- Settings chip: Video, **9:16**, model, 720p, Length (= seconds - 3, max 15 s), **x1** output (one gen per shot, the
   user wants single generations, no 4-up batches).
 - Model: open the model picker and take the best available video model (Nov 2026: Omni 1.2
-  Flash, up to 15 s, 24 credits / 10 s; Veo models do 8 s). Re-check the picker each run,
+  Flash, up to 15 s; Nano Banana stills are free, video ~3 credits/s up to 10 s, 11 s = 36, 13 s = 48; Veo models do 8 s). Re-check the picker each run,
   names change. For stills use the image model in Flow (Nano Banana / Imagen) in 9:16.
 - Download: right-click the tile -> Download -> 720p original (lands in Downloads). Move it
-  to `<project>/clips/sNN.mp4` straight away and log it in `shots.md`.
+  to `<project>/clips/sNN.mp4` straight away and log it in `shots.md`; remove the ✦ watermark into `<project>/clips/clean/` (720x1280: `delogo=x=568:y=1129:w=64:h=68`) — the edit uses the clean clips.
 
 ## 1. Order of work (consistency first)
-1. **Character sheets (stills)** - one per recurring character: front + 3/4 view, full body,
+0. **Creator reference image (first, mandatory)** - the user's exact supplied reference image
+   (`assets/reference-image.png` in the skill repo; copy it per project to
+   `stills/char_creator.png`). Derive the creator's sheet and every creator still/face frame
+   from it as an ingredient, and keep the creator **visible** in the hook and `[FACE]`
+   segments. If no reference image is supplied, ask the user for it first — never invent
+   the creator from text alone.
+1. **Character sheets (stills)** - creator first (from the reference image), then one per recurring character: front + 3/4 view, full body,
    neutral pose, on plain dark-grey, in the style lock below. Save as `stills/char_<name>.png`.
+   **Reference-video mode:** the creator sheet wears the signature costume — mustard-yellow
+   crew-neck t-shirt, blue jeans, brown sneakers — with the face/hair/beard taken EXACTLY from
+   the reference image (never from `references/reference-video.mp4` frames). Add a stage plate
+   (teal wall, glowing orange 4-pane window, pendant spot, pale floor) per
+   `references/reference-video-format.md` §3.
 2. **World plates (stills)** - the map board (with focus region coloured), the clay town, or
    the interior set, 9:16, the exact camera you want the shot to START on. Short labels
    ("INDIA", "DUBAI") may be baked in here: image models spell 1-2 short caps words well.
    Check the spelling; regenerate if wrong.
-3. **Shots (video)** - image-to-video / frames-to-video from the plate, with the character
-   sheets as ingredients/references. One generation per shot. If a shot must END on a known
-   framing (so the next shot continues), give a last frame too.
+3. **One still per shot (free)** - sheets + plate (+ creator reference image where the creator
+   appears) as ingredients, so faces, outfits and labels lock before any video spend.
+4. **Shots (video)** - Frames mode from that still (still = Start frame), 9:16, 720p, x1. One
+   generation per shot. If a shot must END on a known framing (so the next shot continues), give a
+   last frame too.
 4. Re-roll only the shots that fail QA (wrong character, melted label, extra limbs, text).
 
 Why stills first: text-only video drifts the look and the faces between shots. A plate
@@ -65,7 +78,7 @@ CAMERA: {move} - slow and smooth, settles at the end.
 ```
 
 Rules that make the shots usable:
-- **One shot = one VO sentence group** (6-15 s). Write the narration it covers above the
+- **One shot = one VO sentence group** (4-13 s). Write the narration it covers above the
   prompt in `shots.md` so the timing is known before generating.
 - **One camera move per shot**, chosen from the grammar below. Slow. The refs never whip.
 - **One or two actions per shot**, simple and physical (hands over cash, walks to the door,
@@ -75,8 +88,10 @@ Rules that make the shots usable:
   start there.
 - Leave the **middle band (50-65 % of height) free of faces** where possible: captions go there.
 - Same character = same one-line description, word for word, in every shot.
-- No real people's likeness. News figures are shown as generic stylised CG figures (bald
-  saint in white robes, etc.), real faces only via credited photo cards in the edit.
+- No real people's likeness — except the creator himself, who appears only from his exact
+  supplied reference image and must be visible where scripted `[FACE]`. News figures are shown
+  as generic stylised CG figures (bald saint in white robes, etc.), real faces only via credited
+  photo cards in the edit.
 
 ## 4. Camera grammar (decoded from the refs)
 | move | prompt words | use |

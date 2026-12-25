@@ -1,0 +1,153 @@
+"""Boundary cases for safe EPUB extraction and archive reads."""
+
+import io
+import zipfile
+from unittest.mock import patch
+
+import pytest
+
+from services import longform_import as li
+
+
+def _archive(container: str, opf: str | None = None) -> bytes:
+    stream = io.BytesIO()
+    with zipfile.ZipFile(stream, "w") as book:
+        book.writestr("META-INF/container.xml", container)
+        if opf is not None:
+            book.writestr("book.opf", opf)
+    return stream.getvalue()
+
+
+def test_page_markers_are_removed_without_joining_surrounding_words():
+    markup = (
+        '<body><p>Alpha<span class="pagenumber">12</span>Beta '
+        '<span class="page-num-rw"/>Gamma.</p>'
+        '<div role="doc-pagebreak">iv</div><p>In 2026, IV remained prose.</p>'
+        '<p class="page-break-after">Layout text remains.</p></body>'
+    )
+    _title, body = li._html_to_title_body(markup)
+    assert "Alpha Beta Gamma." in body
+    assert "12" not in body and "\niv\n" not in f"\n{body}\n"
+    assert "2026" in body and "IV remained" in body and "Layout text remains." in body
+
+
+def test_semantic_prefix_resolution_is_scoped_and_structural_types_are_unioned():
+    markup = (
+        '<body xmlns:book="http://www.idpf.org/2007/ops">'
+        '<section book:type="bodymatter chapter"><span book:type="pagebreak">7</span>A</section>'
+        '<div xmlns:book="urn:not-epub"><span book:type="pagebreak">Keep</span></div>'
+        '<p><span book:type="pagebreak"/>B</p></body>'
+    )
+    types, _title, body = li._html_extract(markup)
+    assert types == {"bodymatter", "chapter"}
+    assert "7" not in body and "Keep" in body and "B" in body
+
+
+def test_parser_failure_returns_text_collected_before_the_error(monkeypatch, caplog):
+    real_feed = li._TextExtractor.feed
+
+    def fail_after_opening(self, markup):
+        real_feed(self, "<body><p>Recovered words.</p>")
+        raise RuntimeError("test parser interruption")
+
+    monkeypatch.setattr(li._TextExtractor, "feed", fail_after_opening)
+    with caplog.at_level("WARNING", logger="omnivoice.longform_import"):
+        _title, body = li._html_to_title_body("<body>ignored</body>")
+    assert body == "Recovered words."
+    assert any("HTML parsing failed" in record.message for record in caplog.records)
+
+
+def test_required_container_and_package_validation_errors_are_actionable():
+    stream = io.BytesIO()
+    with zipfile.ZipFile(stream, "w"):
+        pass
+    with pytest.raises(ValueError, match="container.xml.*missing"):
+        li.epub_to_chapter_script(stream.getvalue())
+
+
+def test_malformed_package_is_rejected_after_a_valid_container():
+    container = (
+        '<container xmlns="urn:oasis:names:tc:opendocument:xmlns:container">'
+        '<rootfiles><rootfile full-path="book.opf"/></rootfiles></container>'
+    )
+    with pytest.raises(ValueError, match="package.*well-formed"):
+        li.epub_to_chapter_script(_archive(container, "<package>"))
+
+
+def test_optional_budget_refusal_does_not_decompress_and_unreadable_members_are_wrapped():
+    stream = io.BytesIO()
+    with zipfile.ZipFile(stream, "w") as book:
+        book.writestr("chapter.xhtml", b"12345")
+    with zipfile.ZipFile(io.BytesIO(stream.getvalue())) as book:
+        budget = li._ReadBudget(4, 100)
+        with patch.object(book, "open", wraps=book.open) as opener:
+            assert li._read_member(book, "chapter.xhtml", budget) is None
+            opener.assert_not_called()
+        budget = li._ReadBudget(10, 100)
+        with patch.object(book, "open", side_effect=RuntimeError("encrypted")):
+            with pytest.raises(ValueError, match="chapter.xhtml.*unreadable"):
+                li._read_member(book, "chapter.xhtml", budget)
+
+
+def test_spoofed_central_directory_size_cannot_trigger_unbounded_decompression():
+    import struct
+    import tracemalloc
+
+    buf = io.BytesIO()
+    with zipfile.ZipFile(buf, "w", zipfile.ZIP_DEFLATED) as book:
+        book.writestr("META-INF/container.xml", b"A" * 5_000_000)
+
+    raw = bytearray(buf.getvalue())
+    cd_offset = raw.find(b"PK\x01\x02")
+    assert cd_offset != -1
+    struct.pack_into("<I", raw, cd_offset + 24, 10)
+
+    tracemalloc.start()
+    try:
+        with zipfile.ZipFile(io.BytesIO(raw)) as book:
+            budget = li._ReadBudget(50, 100)
+            with pytest.raises(ValueError, match="unreadable"):
+                li._read_member(book, "META-INF/container.xml", budget, required=True)
+        _current, peak = tracemalloc.get_traced_memory()
+    finally:
+        tracemalloc.stop()
+    assert peak < 1_000_000
+
+
+@pytest.mark.parametrize("method", [zipfile.ZIP_BZIP2, zipfile.ZIP_LZMA])
+def test_unsupported_compression_methods_are_rejected_before_opening(method):
+    stream = io.BytesIO()
+    with zipfile.ZipFile(stream, "w", compression=method) as book:
+        book.writestr("chapter.xhtml", b"<html><body><p>Hello</p></body></html>")
+    with zipfile.ZipFile(io.BytesIO(stream.getvalue())) as book:
+        budget = li._ReadBudget(1024, 4096)
+        with patch.object(book, "open", wraps=book.open) as opener:
+            with pytest.raises(ValueError, match="unsupported compression method"):
+                li._read_member(book, "chapter.xhtml", budget, required=True)
+            # An optional one is skipped, so the rest of the book still imports.
+            assert li._read_member(book, "chapter.xhtml", budget) is None
+            opener.assert_not_called()
+
+
+def test_streamed_member_exceeding_remaining_budget_is_rejected():
+    stream = io.BytesIO()
+    with zipfile.ZipFile(stream, "w") as book:
+        book.writestr("chapter.xhtml", b"1234")
+    with zipfile.ZipFile(io.BytesIO(stream.getvalue())) as book:
+        budget = li._ReadBudget(10, 10)
+        budget.used = 6
+        with patch.object(book, "open", return_value=io.BytesIO(b"12345")):
+            with pytest.raises(ValueError, match="chapter.xhtml.*exceeds the import size limit"):
+                li._read_member(book, "chapter.xhtml", budget)
+
+
+def test_corrupt_deflate_stream_is_reported_as_unreadable():
+    stream = io.BytesIO()
+    with zipfile.ZipFile(stream, "w", zipfile.ZIP_DEFLATED) as book:
+        book.writestr("chapter.xhtml", b"<p>Hello</p>" * 50)
+    raw = bytearray(stream.getvalue())
+    # 0xFF opens a deflate block of the reserved type, which zlib refuses.
+    raw[30 + len("chapter.xhtml")] = 0xFF
+    with zipfile.ZipFile(io.BytesIO(raw)) as book:
+        with pytest.raises(ValueError, match="chapter.xhtml.*unreadable"):
+            li._read_member(book, "chapter.xhtml", li._ReadBudget(10_000, 10_000))

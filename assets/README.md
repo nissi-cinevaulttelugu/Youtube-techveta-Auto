@@ -1,0 +1,15 @@
+# Assets library
+
+Everything here is "fixed" in GitHub so future videos reuse it. Add new user-supplied
+files here (or the subfolder that fits) and update this index in the same commit.
+
+**Topic-fit rule:** for each video topic, elements/graphics/explaining visuals are selected
+from this library to match the topic and each beat's meaning, then rendered/generated with
+that topic's own data/text (see `../SKILL.md` § Voice-clone lock area / TOPIC-FIT RULE).
+No generic filler visuals.
+
+| Path | What it is | Used for |
+|---|---|---|
+| `reference-image.png` | User's exact reference image | Creator face/likeness in every video (exact, visible **inside the scene as a character** — never split/overlay; on-screen name exactly **VIJAY** — see `../SKILL.md`) |
+| `voice/` | User's approved reference voice (`reference-voice.wav` + transcript) | Voice clone for EVERY video's VO — see `voice/README.md` |
+| `motion-graphics/` | YouTube-AI-Motion-Graphics boards + EffectCraft studio | Animated boards, titles/intros/transitions rendered to clips for edits — see `motion-graphics/README.md` |

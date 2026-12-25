@@ -1,0 +1,181 @@
+{
+ "total": 101.46,
+ "lines": [
+  {
+   "line": 1,
+   "text": "Assala endhukani janalu andharu AI venaka parugeduthunnaru?",
+   "tag": "3D",
+   "still": "stills/s01_hook_3d.jpg",
+   "t0": 0.0,
+   "t1": 3.86
+  },
+  {
+   "line": 2,
+   "text": "Meeru kuda, roju ki okasari ayina AI open chesthunnaru kadha?",
+   "tag": "FACE",
+   "still": "stills/face_creator.jpg",
+   "t0": 3.86,
+   "t1": 7.85
+  },
+  {
+   "line": 3,
+   "text": "Ilanti tech topics simple ga artham chesukodaniki follow chesi pettandi.",
+   "tag": "FACE",
+   "still": "stills/face_creator.jpg",
+   "t0": 7.85,
+   "t1": 12.56
+  },
+  {
+   "line": 4,
+   "text": "Ravi ane chinna office employee ni chudandi.",
+   "tag": "3D",
+   "still": "stills/s04_office_ravi.jpg",
+   "t0": 12.91,
+   "t1": 16.005
+  },
+  {
+   "line": 5,
+   "text": "Office lo andharu AI tho panulu fast ga chesestunnaru, Ravi matram slow ga unnadu.",
+   "tag": "3D",
+   "still": "stills/s04_office_ravi.jpg",
+   "t0": 16.005,
+   "t1": 21.774
+  },
+  {
+   "line": 6,
+   "text": "Athaniki okkate bhayam — \"Nenu lagg ayipothaneemo!\"",
+   "tag": "FACE",
+   "still": "stills/face_pivot.jpg",
+   "t0": 21.774,
+   "t1": 25.362
+  },
+  {
+   "line": 7,
+   "text": "Job late ayipothundemo, verevallu munduki veltharaemo, time waste avuthundemo...",
+   "tag": "3D",
+   "still": "stills/s07_fear.jpg",
+   "t0": 25.362,
+   "t1": 30.99
+  },
+  {
+   "line": 8,
+   "text": "Numbers chudandi: 2025 lo 88% companies AI ni regular ga vaaduthunnayi.",
+   "tag": "CARD",
+   "still": "stills/s04_office_ravi.jpg",
+   "t0": 31.34,
+   "t1": 37.421
+  },
+  {
+   "line": 9,
+   "text": "ChatGPT ni prathi vaaram 800 million people vaaduthunnaru.",
+   "tag": "CARD",
+   "still": "stills/s11_phone.jpg",
+   "t0": 37.421,
+   "t1": 42.389
+  },
+  {
+   "line": 10,
+   "text": "Ante AI ippudu future kaadu... daily vadakam ayipoindi.",
+   "tag": "FACE",
+   "still": "stills/face_creator.jpg",
+   "t0": 42.389,
+   "t1": 47.1
+  },
+  {
+   "line": 11,
+   "text": "Ravi oka doubt phone lo aduguthadu.",
+   "tag": "3D",
+   "still": "stills/s11_phone.jpg",
+   "t0": 47.45,
+   "t1": 49.837
+  },
+  {
+   "line": 12,
+   "text": "Seconds lo answer, oka draft, oka idea ready ayipothundi.",
+   "tag": "3D",
+   "still": "stills/s11_phone.jpg",
+   "t0": 49.837,
+   "t1": 53.725
+  },
+  {
+   "line": 13,
+   "text": "Daanini check chesi, thana style lo marchukuni pani complete chesthadu.",
+   "tag": "3D",
+   "still": "stills/s04_office_ravi.jpg",
+   "t0": 53.725,
+   "t1": 58.567
+  },
+  {
+   "line": 14,
+   "text": "Time save, pani fast — andhuke andharu AI vaadadaniki try chesthunnaru.",
+   "tag": "FACE",
+   "still": "stills/face_creator.jpg",
+   "t0": 58.567,
+   "t1": 63.41
+  },
+  {
+   "line": 15,
+   "text": "Pakkavadu reel, pakkavadu business... meeru inka phone patukune chusthunnara?",
+   "tag": "3D",
+   "still": "stills/s15_pakkavadu.jpg",
+   "t0": 63.76,
+   "t1": 69.735
+  },
+  {
+   "line": 16,
+   "text": "Kani ikkade twist undi.",
+   "tag": "FACE",
+   "still": "stills/face_pivot.jpg",
+   "t0": 69.735,
+   "t1": 71.52
+  },
+  {
+   "line": 17,
+   "text": "America survey lo 64% people ki AI job teesestundane bhayam undi.",
+   "tag": "CARD",
+   "still": "stills/s07_fear.jpg",
+   "t0": 71.87,
+   "t1": 77.548
+  },
+  {
+   "line": 18,
+   "text": "Kani office lo daily AI vaadevallalo ee bhayam 54% matrame, asalu vaadani vallalo 70%.",
+   "tag": "CARD",
+   "still": "stills/s19_limits.jpg",
+   "t0": 77.548,
+   "t1": 85.061
+  },
+  {
+   "line": 19,
+   "text": "Daily vaadadam valle AI limits kuda clear ga artham avuthayi.",
+   "tag": "3D",
+   "still": "stills/s19_limits.jpg",
+   "t0": 85.061,
+   "t1": 90.39
+  },
+  {
+   "line": 20,
+   "text": "Bhayam tho parigetthakandi, skill ga nerchukondi.",
+   "tag": "FACE",
+   "still": "stills/face_creator.jpg",
+   "t0": 90.74,
+   "t1": 93.904
+  },
+  {
+   "line": 21,
+   "text": "Oka chinna doubt tho start cheyyandi — ade mee first step.",
+   "tag": "3D",
+   "still": "stills/s11_phone.jpg",
+   "t0": 93.904,
+   "t1": 97.65
+  },
+  {
+   "line": 22,
+   "text": "Ilaage tech ni simple ga nerchukovadaniki follow cheyyandi.",
+   "tag": "FACE",
+   "still": "stills/face_creator.jpg",
+   "t0": 97.65,
+   "t1": 101.46
+  }
+ ]
+}

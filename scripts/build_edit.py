@@ -6,7 +6,8 @@
 What it does (the "post" half of the style - everything AI video cannot draw reliably):
   1. shots -> 1080x1920 30 fps segments (cover-crop), split-screen hook layout, face-cam punch-ins
   2. one RGBA overlay pass drawn with PIL, frame by frame, piped into ffmpeg:
-       roman-Hinglish captions (2 lines, white, soft shadow, ~57% height)
+       roman-Hinglish captions (2 lines, white, soft shadow, ~57% height) OR reference-video
+       top-left phrase titles ("toptitle" overlays, ALL-CAPS, per-line colours, no bottom captions)
        glossy red 3D arrows that pop + bob, red X, red ?, map pins, neon / red-3D labels,
        red title bar (hook), photo cards + circle insets with source tag, any PNG icon, handle watermark
   3. audio: VO + low BGM (from the user's library) + SFX hits, loudness-normalised
@@ -19,9 +20,12 @@ from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 FFMPEG = "ffmpeg"
 FONT_DIRS = [os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "assets", "fonts"),
-             os.path.expanduser("~/AppData/Local/Microsoft/Windows/Fonts"), "C:/Windows/Fonts"]
+             os.path.expanduser("~/AppData/Local/Microsoft/Windows/Fonts"), "C:/Windows/Fonts",
+             "/usr/share/fonts/truetype/dejavu", "/usr/share/fonts"]
 CAP_FONTS = ["Poppins-SemiBold.ttf", "Outfit-SemiBold.ttf", "Inter-SemiBold.ttf", "arialbd.ttf"]
-BOLD_FONTS = ["Poppins-ExtraBold.ttf", "Poppins-Bold.ttf", "Montserrat-ExtraBold.ttf", "Inter-Bold.ttf", "arialbd.ttf"]
+BOLD_FONTS = ["Anton-Regular.ttf", "BebasNeue-Regular.ttf", "Oswald-Bold.ttf", "Archivo-Black.ttf",
+              "Poppins-ExtraBold.ttf", "Poppins-Bold.ttf", "Montserrat-ExtraBold.ttf", "Inter-Bold.ttf", "arialbd.ttf",
+              "DejaVuSans-Bold.ttf"]
 RED = (232, 20, 28)
 
 
@@ -160,6 +164,36 @@ def text_sprite(text, size, style="red3d", color=None, max_w=980):
         return shadowed(im, 8, (0, 8))
     d.text(o, text, font=f, fill=col + (255,))
     return shadowed(im, 6, (0, 4), 200)
+
+
+def toptitle_sprite(lines, size=64):
+    """Reference-video top-left phrase titles: stacked ALL-CAPS bold lines, each with its
+    own colour, NO bar/background, soft shadow + thin dark stroke (e.g. white line over a
+    red/yellow/green line). lines = [\"TEXT\", {\"text\": \"...\", \"color\": [r,g,b]}, ...]
+    or a single-level list of dicts. Left-aligned inside the sprite."""
+    norm = []
+    for ln in lines:
+        if isinstance(ln, str):
+            norm.append((ln, (255, 255, 255)))
+        else:
+            norm.append((ln["text"], tuple(ln.get("color", [255, 255, 255]))))
+    f = font(BOLD_FONTS, size)
+    d0 = ImageDraw.Draw(Image.new("RGBA", (1, 1)))
+    sw = max(2, size // 22)
+    widths, heights = [], []
+    for text, _c in norm:
+        bx = d0.textbbox((0, 0), text, font=f, stroke_width=sw)
+        widths.append(bx[2] - bx[0])
+        heights.append(bx[3] - bx[1])
+    pad = size // 2
+    lh = int(size * 1.12)
+    im = Image.new("RGBA", (max(widths) + pad * 2, lh * len(norm) + pad), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    for k, (text, col) in enumerate(norm):
+        bx = d0.textbbox((0, 0), text, font=f, stroke_width=sw)
+        d.text((pad - bx[0], pad // 2 + k * lh - bx[1]), text, font=f, fill=col + (255,),
+               stroke_width=sw, stroke_fill=(0, 0, 0, 200))
+    return shadowed(im, 6, (0, 4), 210)
 
 
 def pin_sprite(size, color=RED):
@@ -315,6 +349,8 @@ def make_sprite(o, root):
         im = pin_sprite(sz, col)
     elif t == "label":
         im = text_sprite(o["text"], sz, o.get("style", "red3d"), o.get("color"))
+    elif t == "toptitle":
+        im = toptitle_sprite(o["lines"], o.get("size", 64))
     elif t == "title":
         im = text_sprite(o["text"], o.get("size", 56), "title")
         if o.get("sub"):
@@ -415,7 +451,10 @@ def main():
             if al < 1:
                 im = im.copy()
                 im.putalpha(im.getchannel("A").point(lambda v, al=al: int(v * al)))
-            x = int((o["x"] + dx) * k - im.width / 2)
+            if o.get("anchor") == "left":
+                x = int((o["x"] + dx) * k)
+            else:
+                x = int((o["x"] + dx) * k - im.width / 2)
             y = int((o["y"] + dy) * k - im.height / 2)
             fr.alpha_composite(im, (x, y)) if 0 <= x and 0 <= y and x + im.width <= ow and y + im.height <= oh else fr.paste(im, (x, y), im)
         p.stdin.write(fr.tobytes())
@@ -431,13 +470,13 @@ def main():
     if a.get("vo"):
         ins += ["-i", os.path.join(root, a["vo"])]
         off = int(a.get("vo_offset", 0) * 1000)
-        fc.append(f"[{n}:a]aresample=48000,aformat=channel_layouts=stereo,adelay={off}|{off},loudnorm=I=-15:TP=-1.5:LRA=7,apad,atrim=0:{dur},asplit=2[vo][sc]")
+        fc.append(f"[{n}:a]aresample=48000,aformat=channel_layouts=stereo,adelay={off}|{off},loudnorm=I=-14:TP=-1.5:LRA=7,apad,atrim=0:{dur},asplit=2[vo][sc]")
         mix.append("[vo]")
         n += 1
     if a.get("bgm"):
         b = a["bgm"]
-        ins += ["-ss", str(b.get("start", 0)), "-i", b["file"]]
-        fc.append(f"[{n}:a]aresample=48000,aformat=channel_layouts=stereo,volume={b.get('db', -24)}dB,afade=t=in:d=0.4,"
+        ins += ["-ss", str(b.get("start", 0)), "-i", b["file"] if os.path.isabs(b["file"]) else os.path.join(root, b["file"])]
+        fc.append(f"[{n}:a]aresample=48000,aformat=channel_layouts=stereo,volume={b.get('db', -27)}dB,afade=t=in:d=0.4,"
                   f"afade=t=out:st={max(0, dur - 1.2)}:d=1.2,apad,atrim=0:{dur}[bg0]")
         if a.get("vo"):
             fc.append("[bg0][sc]sidechaincompress=threshold=0.04:ratio=3:attack=20:release=300[bg]")
@@ -459,7 +498,7 @@ def main():
         fcp = os.path.join(work, "_afc.txt")
         open(fcp, "w").write(";\n".join(fc))
         wav = os.path.join(work, "mix.wav")
-        run([FFMPEG, "-v", "error", "-y", *ins, "-/filter_complex", fcp, "-map", "[out]", "-ar", "48000", wav])
+        run([FFMPEG, "-v", "error", "-y", *ins, "-filter_complex", open(fcp, encoding="utf-8").read(), "-map", "[out]", "-ar", "48000", wav])
         run([FFMPEG, "-v", "error", "-y", "-i", vid, "-i", wav, "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k",
              "-shortest", "-movflags", "+faststart", final])
     else:

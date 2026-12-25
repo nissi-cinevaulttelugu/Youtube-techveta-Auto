@@ -1,0 +1,789 @@
+{
+ "out": "final.mp4",
+ "W": 1080,
+ "H": 1920,
+ "fps": 30,
+ "caption_y": 0.575,
+ "caption_size": 50,
+ "caption_chars": 34,
+ "shots": [
+  {
+   "layout": "split",
+   "top": "clips/hook_top.mp4",
+   "top_in": 0,
+   "bottom": "clips/hook_bottom.mp4",
+   "bottom_in": 0,
+   "dur": 3.86
+  },
+  {
+   "src": "stills/face_creator.jpg",
+   "dur": 3.99,
+   "zoom": 1.06,
+   "zoom_to": 1.16
+  },
+  {
+   "src": "stills/face_creator.jpg",
+   "dur": 5.06,
+   "zoom": 1.06,
+   "zoom_to": 1.16
+  },
+  {
+   "src": "stills/s04_office_ravi.jpg",
+   "dur": 3.095,
+   "zoom": 1.0,
+   "zoom_to": 1.07
+  },
+  {
+   "src": "stills/s04_office_ravi.jpg",
+   "dur": 5.769,
+   "zoom": 1.0,
+   "zoom_to": 1.07
+  },
+  {
+   "src": "stills/face_pivot.jpg",
+   "dur": 3.588,
+   "zoom": 1.06,
+   "zoom_to": 1.16
+  },
+  {
+   "src": "stills/s07_fear.jpg",
+   "dur": 5.978,
+   "zoom": 1.0,
+   "zoom_to": 1.07
+  },
+  {
+   "src": "stills/s04_office_ravi.jpg",
+   "dur": 6.081,
+   "zoom": 1.0,
+   "zoom_to": 1.07
+  },
+  {
+   "src": "stills/s11_phone.jpg",
+   "dur": 4.968,
+   "zoom": 1.0,
+   "zoom_to": 1.07
+  },
+  {
+   "src": "stills/face_creator.jpg",
+   "dur": 5.061,
+   "zoom": 1.06,
+   "zoom_to": 1.16
+  },
+  {
+   "src": "stills/s11_phone.jpg",
+   "dur": 2.387,
+   "zoom": 1.0,
+   "zoom_to": 1.07
+  },
+  {
+   "src": "stills/s11_phone.jpg",
+   "dur": 3.888,
+   "zoom": 1.0,
+   "zoom_to": 1.07
+  },
+  {
+   "src": "stills/s04_office_ravi.jpg",
+   "dur": 4.842,
+   "zoom": 1.0,
+   "zoom_to": 1.07
+  },
+  {
+   "src": "stills/face_creator.jpg",
+   "dur": 5.193,
+   "zoom": 1.06,
+   "zoom_to": 1.16
+  },
+  {
+   "src": "stills/s15_pakkavadu.jpg",
+   "dur": 5.975,
+   "zoom": 1.0,
+   "zoom_to": 1.07
+  },
+  {
+   "src": "stills/face_pivot.jpg",
+   "dur": 2.135,
+   "zoom": 1.06,
+   "zoom_to": 1.16
+  },
+  {
+   "src": "stills/s07_fear.jpg",
+   "dur": 5.678,
+   "zoom": 1.0,
+   "zoom_to": 1.07
+  },
+  {
+   "src": "stills/s19_limits.jpg",
+   "dur": 7.513,
+   "zoom": 1.0,
+   "zoom_to": 1.07
+  },
+  {
+   "src": "stills/s19_limits.jpg",
+   "dur": 5.679,
+   "zoom": 1.0,
+   "zoom_to": 1.07
+  },
+  {
+   "src": "stills/face_creator.jpg",
+   "dur": 3.164,
+   "zoom": 1.06,
+   "zoom_to": 1.16
+  },
+  {
+   "src": "stills/s11_phone.jpg",
+   "dur": 3.746,
+   "zoom": 1.0,
+   "zoom_to": 1.07
+  },
+  {
+   "src": "stills/face_creator.jpg",
+   "dur": 3.81,
+   "zoom": 1.06,
+   "zoom_to": 1.16
+  }
+ ],
+ "captions": [
+  {
+   "t0": 0.0,
+   "t1": 3.309,
+   "text": "Assala endhukani janalu andharu AI venaka"
+  },
+  {
+   "t0": 3.309,
+   "t1": 3.86,
+   "text": "parugeduthunnaru?"
+  },
+  {
+   "t0": 3.86,
+   "t1": 6.254,
+   "text": "Meeru kuda, roju ki okasari ayina"
+  },
+  {
+   "t0": 6.254,
+   "t1": 7.85,
+   "text": "AI open chesthunnaru kadha?"
+  },
+  {
+   "t0": 7.85,
+   "t1": 10.676,
+   "text": "Ilanti tech topics simple ga artham"
+  },
+  {
+   "t0": 10.676,
+   "t1": 12.56,
+   "text": "chesukodaniki follow chesi pettandi."
+  },
+  {
+   "t0": 12.91,
+   "t1": 15.563,
+   "text": "Ravi ane chinna office employee ni"
+  },
+  {
+   "t0": 15.563,
+   "t1": 16.005,
+   "text": "chudandi."
+  },
+  {
+   "t0": 16.005,
+   "t1": 18.477,
+   "text": "Office lo andharu AI tho panulu"
+  },
+  {
+   "t0": 18.477,
+   "t1": 20.95,
+   "text": "fast ga chesestunnaru, Ravi matram slow"
+  },
+  {
+   "t0": 20.95,
+   "t1": 21.774,
+   "text": "ga unnadu."
+  },
+  {
+   "t0": 21.774,
+   "t1": 25.362,
+   "text": "Athaniki okkate bhayam Nenu lagg ayipothaneemo!"
+  },
+  {
+   "t0": 25.362,
+   "t1": 29.114,
+   "text": "Job late ayipothundemo, verevallu munduki veltharaemo,"
+  },
+  {
+   "t0": 29.114,
+   "t1": 30.99,
+   "text": "time waste avuthundemo..."
+  },
+  {
+   "t0": 31.34,
+   "t1": 34.657,
+   "text": "Numbers chudandi: 2025 lo 88% companies"
+  },
+  {
+   "t0": 34.657,
+   "t1": 37.421,
+   "text": "AI ni regular ga vaaduthunnayi."
+  },
+  {
+   "t0": 37.421,
+   "t1": 41.147,
+   "text": "ChatGPT ni prathi vaaram 800 million"
+  },
+  {
+   "t0": 41.147,
+   "t1": 42.389,
+   "text": "people vaaduthunnaru."
+  },
+  {
+   "t0": 42.389,
+   "t1": 45.922,
+   "text": "Ante AI ippudu future kaadu... daily"
+  },
+  {
+   "t0": 45.922,
+   "t1": 47.1,
+   "text": "vadakam ayipoindi."
+  },
+  {
+   "t0": 47.45,
+   "t1": 49.837,
+   "text": "Ravi oka doubt phone lo aduguthadu."
+  },
+  {
+   "t0": 49.837,
+   "t1": 52.429,
+   "text": "Seconds lo answer, oka draft, oka"
+  },
+  {
+   "t0": 52.429,
+   "t1": 53.725,
+   "text": "idea ready ayipothundi."
+  },
+  {
+   "t0": 53.725,
+   "t1": 56.63,
+   "text": "Daanini check chesi, thana style lo"
+  },
+  {
+   "t0": 56.63,
+   "t1": 58.567,
+   "text": "marchukuni pani complete chesthadu."
+  },
+  {
+   "t0": 58.567,
+   "t1": 61.473,
+   "text": "Time save, pani fast andhuke andharu"
+  },
+  {
+   "t0": 61.473,
+   "t1": 63.41,
+   "text": "AI vaadadaniki try chesthunnaru."
+  },
+  {
+   "t0": 63.76,
+   "t1": 67.743,
+   "text": "Pakkavadu reel, pakkavadu business... meeru inka"
+  },
+  {
+   "t0": 67.743,
+   "t1": 69.735,
+   "text": "phone patukune chusthunnara?"
+  },
+  {
+   "t0": 69.735,
+   "t1": 71.52,
+   "text": "Kani ikkade twist undi."
+  },
+  {
+   "t0": 71.87,
+   "t1": 74.967,
+   "text": "America survey lo 64% people ki"
+  },
+  {
+   "t0": 74.967,
+   "t1": 77.548,
+   "text": "AI job teesestundane bhayam undi."
+  },
+  {
+   "t0": 77.548,
+   "t1": 80.768,
+   "text": "Kani office lo daily AI vaadevallalo"
+  },
+  {
+   "t0": 80.768,
+   "t1": 83.988,
+   "text": "ee bhayam 54% matrame, asalu vaadani"
+  },
+  {
+   "t0": 83.988,
+   "t1": 85.061,
+   "text": "vallalo 70%."
+  },
+  {
+   "t0": 85.061,
+   "t1": 88.258,
+   "text": "Daily vaadadam valle AI limits kuda"
+  },
+  {
+   "t0": 88.258,
+   "t1": 90.39,
+   "text": "clear ga artham avuthayi."
+  },
+  {
+   "t0": 90.74,
+   "t1": 93.904,
+   "text": "Bhayam tho parigetthakandi, skill ga nerchukondi."
+  },
+  {
+   "t0": 93.904,
+   "t1": 96.152,
+   "text": "Oka chinna doubt tho start cheyyandi"
+  },
+  {
+   "t0": 96.152,
+   "t1": 97.65,
+   "text": "ade mee first step."
+  },
+  {
+   "t0": 97.65,
+   "t1": 100.507,
+   "text": "Ilaage tech ni simple ga nerchukovadaniki"
+  },
+  {
+   "t0": 100.507,
+   "t1": 101.46,
+   "text": "follow cheyyandi."
+  }
+ ],
+ "overlays": [
+  {
+   "type": "title",
+   "text": "AI Venaka Parugu?",
+   "sub": "Endhukani Andharu?",
+   "t0": 0.0,
+   "t1": 3.86,
+   "x": 540,
+   "y": 210,
+   "size": 54,
+   "in": "cut"
+  },
+  {
+   "type": "label",
+   "text": "Ravi",
+   "style": "white3d",
+   "t0": 16.005,
+   "t1": 21.774,
+   "x": 320,
+   "y": 380,
+   "size": 76
+  },
+  {
+   "type": "question",
+   "t0": 21.774,
+   "t1": 25.362,
+   "x": 850,
+   "y": 420,
+   "size": 210
+  },
+  {
+   "type": "x",
+   "t0": 25.362,
+   "t1": 27.576,
+   "x": 250,
+   "y": 430,
+   "size": 120
+  },
+  {
+   "type": "x",
+   "t0": 27.238,
+   "t1": 29.452,
+   "x": 540,
+   "y": 430,
+   "size": 120
+  },
+  {
+   "type": "x",
+   "t0": 29.114,
+   "t1": 30.99,
+   "x": 830,
+   "y": 430,
+   "size": 120
+  },
+  {
+   "type": "card",
+   "img": "stills/s01_hook_3d.jpg",
+   "w": 520,
+   "source": "Source: McKinsey 2025",
+   "quote": "88% companies AI vaaduthunnayi",
+   "t0": 31.34,
+   "t1": 37.421,
+   "x": 540,
+   "y": 540
+  },
+  {
+   "type": "label",
+   "text": "800M",
+   "style": "red3d",
+   "t0": 37.421,
+   "t1": 42.389,
+   "x": 540,
+   "y": 500,
+   "size": 180
+  },
+  {
+   "type": "label",
+   "text": "prathi vaaram users",
+   "style": "neon",
+   "t0": 37.421,
+   "t1": 42.389,
+   "x": 540,
+   "y": 700,
+   "size": 62
+  },
+  {
+   "type": "arrow",
+   "t0": 47.45,
+   "t1": 49.837,
+   "x": 540,
+   "y": 720,
+   "size": 140,
+   "angle": 0
+  },
+  {
+   "type": "label",
+   "text": "Seconds lo Answer",
+   "style": "neon",
+   "t0": 49.837,
+   "t1": 53.725,
+   "x": 540,
+   "y": 400,
+   "size": 64
+  },
+  {
+   "type": "label",
+   "text": "Check + Edit",
+   "style": "white3d",
+   "t0": 53.725,
+   "t1": 58.567,
+   "x": 540,
+   "y": 400,
+   "size": 68
+  },
+  {
+   "type": "pin",
+   "t0": 63.76,
+   "t1": 69.735,
+   "x": 260,
+   "y": 520,
+   "size": 115
+  },
+  {
+   "type": "label",
+   "text": "Business",
+   "style": "neon",
+   "t0": 63.76,
+   "t1": 69.735,
+   "x": 790,
+   "y": 520,
+   "size": 66
+  },
+  {
+   "type": "question",
+   "t0": 69.735,
+   "t1": 71.52,
+   "x": 880,
+   "y": 360,
+   "size": 210
+  },
+  {
+   "type": "label",
+   "text": "64%",
+   "style": "red3d",
+   "t0": 71.87,
+   "t1": 77.548,
+   "x": 540,
+   "y": 430,
+   "size": 185
+  },
+  {
+   "type": "label",
+   "text": "Job Bhayam - America Survey",
+   "style": "white3d",
+   "t0": 71.87,
+   "t1": 77.548,
+   "x": 540,
+   "y": 660,
+   "size": 54
+  },
+  {
+   "type": "label",
+   "text": "54%",
+   "style": "red3d",
+   "t0": 77.548,
+   "t1": 85.061,
+   "x": 290,
+   "y": 400,
+   "size": 135
+  },
+  {
+   "type": "label",
+   "text": "70%",
+   "style": "white3d",
+   "t0": 77.548,
+   "t1": 85.061,
+   "x": 790,
+   "y": 400,
+   "size": 135
+  },
+  {
+   "type": "label",
+   "text": "Daily users vs Never users",
+   "style": "plain",
+   "t0": 77.548,
+   "t1": 85.061,
+   "x": 540,
+   "y": 1420,
+   "size": 48
+  },
+  {
+   "type": "label",
+   "text": "Skill > Bhayam",
+   "style": "neon",
+   "t0": 90.74,
+   "t1": 93.904,
+   "x": 540,
+   "y": 880,
+   "size": 78
+  },
+  {
+   "type": "label",
+   "text": "Follow Cheyyandi",
+   "style": "title",
+   "t0": 97.65,
+   "t1": 101.46,
+   "x": 540,
+   "y": 880,
+   "size": 62
+  }
+ ],
+ "audio": {
+  "vo": "vo.wav",
+  "vo_offset": 0,
+  "bgm": {
+   "file": "vo/bgm.wav",
+   "start": 0,
+   "db": -27
+  },
+  "sfx": [
+   {
+    "file": "sfx/whoosh.wav",
+    "t": 3.86,
+    "db": -18
+   },
+   {
+    "file": "sfx/whoosh.wav",
+    "t": 7.85,
+    "db": -18
+   },
+   {
+    "file": "sfx/whoosh.wav",
+    "t": 12.56,
+    "db": -18
+   },
+   {
+    "file": "sfx/pop.wav",
+    "t": 16.005,
+    "db": -9
+   },
+   {
+    "file": "sfx/whoosh.wav",
+    "t": 16.005,
+    "db": -18
+   },
+   {
+    "file": "sfx/impact.wav",
+    "t": 21.774,
+    "db": -8
+   },
+   {
+    "file": "sfx/whoosh.wav",
+    "t": 21.774,
+    "db": -18
+   },
+   {
+    "file": "sfx/pop.wav",
+    "t": 25.362,
+    "db": -9
+   },
+   {
+    "file": "sfx/whoosh.wav",
+    "t": 25.362,
+    "db": -18
+   },
+   {
+    "file": "sfx/pop.wav",
+    "t": 27.238,
+    "db": -9
+   },
+   {
+    "file": "sfx/pop.wav",
+    "t": 29.114,
+    "db": -9
+   },
+   {
+    "file": "sfx/whoosh.wav",
+    "t": 30.99,
+    "db": -18
+   },
+   {
+    "file": "sfx/pop.wav",
+    "t": 31.34,
+    "db": -9
+   },
+   {
+    "file": "sfx/cash.wav",
+    "t": 37.421,
+    "db": -10
+   },
+   {
+    "file": "sfx/pop.wav",
+    "t": 37.421,
+    "db": -9
+   },
+   {
+    "file": "sfx/whoosh.wav",
+    "t": 37.421,
+    "db": -18
+   },
+   {
+    "file": "sfx/whoosh.wav",
+    "t": 42.389,
+    "db": -18
+   },
+   {
+    "file": "sfx/whoosh.wav",
+    "t": 47.1,
+    "db": -18
+   },
+   {
+    "file": "sfx/pop.wav",
+    "t": 47.45,
+    "db": -9
+   },
+   {
+    "file": "sfx/pop.wav",
+    "t": 49.837,
+    "db": -9
+   },
+   {
+    "file": "sfx/whoosh.wav",
+    "t": 49.837,
+    "db": -18
+   },
+   {
+    "file": "sfx/pop.wav",
+    "t": 53.725,
+    "db": -9
+   },
+   {
+    "file": "sfx/whoosh.wav",
+    "t": 53.725,
+    "db": -18
+   },
+   {
+    "file": "sfx/whoosh.wav",
+    "t": 58.567,
+    "db": -18
+   },
+   {
+    "file": "sfx/whoosh.wav",
+    "t": 63.41,
+    "db": -18
+   },
+   {
+    "file": "sfx/pop.wav",
+    "t": 63.76,
+    "db": -9
+   },
+   {
+    "file": "sfx/pop.wav",
+    "t": 63.76,
+    "db": -9
+   },
+   {
+    "file": "sfx/impact.wav",
+    "t": 69.735,
+    "db": -8
+   },
+   {
+    "file": "sfx/whoosh.wav",
+    "t": 69.735,
+    "db": -18
+   },
+   {
+    "file": "sfx/whoosh.wav",
+    "t": 71.52,
+    "db": -18
+   },
+   {
+    "file": "sfx/impact.wav",
+    "t": 71.87,
+    "db": -8
+   },
+   {
+    "file": "sfx/pop.wav",
+    "t": 71.87,
+    "db": -9
+   },
+   {
+    "file": "sfx/cash.wav",
+    "t": 77.548,
+    "db": -10
+   },
+   {
+    "file": "sfx/pop.wav",
+    "t": 77.548,
+    "db": -9
+   },
+   {
+    "file": "sfx/pop.wav",
+    "t": 77.548,
+    "db": -9
+   },
+   {
+    "file": "sfx/whoosh.wav",
+    "t": 77.548,
+    "db": -18
+   },
+   {
+    "file": "sfx/whoosh.wav",
+    "t": 85.061,
+    "db": -18
+   },
+   {
+    "file": "sfx/whoosh.wav",
+    "t": 90.39,
+    "db": -18
+   },
+   {
+    "file": "sfx/pop.wav",
+    "t": 90.74,
+    "db": -9
+   },
+   {
+    "file": "sfx/whoosh.wav",
+    "t": 93.904,
+    "db": -18
+   },
+   {
+    "file": "sfx/pop.wav",
+    "t": 97.65,
+    "db": -9
+   },
+   {
+    "file": "sfx/whoosh.wav",
+    "t": 97.65,
+    "db": -18
+   }
+  ]
+ }
+}

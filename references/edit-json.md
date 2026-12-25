@@ -29,11 +29,14 @@ check, then without `--preview` for the 1080x1920 final. Tested 2026-12-04 (12 s
     {"type": "label", "text": "Hawaladar", "style": "neon", "size": 96, ...},   // styles: neon | red3d | white3d | plain | title
     {"type": "label", "text": "1 Crore", "style": "red3d", "size": 130, ...},
     {"type": "card", "img": "stills/news.jpg", "w": 620, "source": "Source: tark.india", "quote": "\"लेबर की तरह करवाते थे काम\"", ...},
-    {"type": "png", "img": "icons/bill.png", "w": 300, ...}
+    {"type": "png", "img": "icons/bill.png", "w": 300, ...},
+    // reference-video format: top-left phrase titles (see references/reference-video-format.md)
+    {"type": "toptitle", "lines": [{"text": "VIEWS RAAVATLEDU"}, {"text": "SETTINGS THAPPU?", "color": [255,43,43]}],
+     "t0": 0, "t1": 3.4, "x": 48, "y": 170, "size": 64, "anchor": "left", "in": "cut"}
   ],
   "audio": {
     "vo": "vo.wav", "vo_offset": 0,
-    "bgm": {"file": "D:/editor/CAPCUT/reel bgm/<track>.mp4", "start": 0, "db": -26},   // ducked under VO
+    "bgm": {"file": "D:/editor/CAPCUT/reel bgm/<track>.mp4", "start": 0, "db": -27},   // ducked under VO
     "sfx": [{"file": "D:/editor/CAPCUT/sfx/pop/Pop Up 01.mp3", "t": 6.1, "db": -9}]
   }
 }
@@ -41,7 +44,14 @@ check, then without `--preview` for the 1080x1920 final. Tested 2026-12-04 (12 s
 
 Every overlay: `t0`, `t1`, `x`, `y` (centre, in 1080x1920 space), optional `z` (draw order, captions are 99),
 `in` ("pop" default with back-ease, or "cut"), `pop` (s), `out` (fade s), `bob` (true for arrow/pin),
-`bob_px`, `angle`.
+`bob_px`, `angle`. `"anchor": "left"` makes `x` the LEFT EDGE instead of the centre (use for `toptitle`).
+
+`toptitle` (reference-video format): `lines` = list of strings or `{"text": ..., "color": [r,g,b]}`
+(white default), `size` ~58-72, stacked ALL-CAPS bold, no bar/background. Colours: red `[255,43,43]`
+problem, yellow `[255,196,0]` CTA, green `[43,217,107]` fix, cyan `[41,182,246]` tech term,
+pink `[255,64,160]` mistake header. Pair with `"captions": []` and no `handle` — this format has
+NO bottom captions. A single-colour phrase can also be a `label` with `"style": "plain"` + `color`,
+but prefer `toptitle` + `anchor:"left"` so titles hug the top-left corner exactly like the reference.
 
 Placement rules:
 - Arrow tip sits ~40 px above the subject's head, pointing at it; `angle` tilts it (-25..25 reads best).
