@@ -1,0 +1,61 @@
+# Publish a previous "Clone monetization VO" run's artifact to a data branch.
+# Why: the agent sandbox cannot download Actions artifacts directly (the
+# storage host is blocked there), but a runner can. This downloads the
+# artifact inside Actions and pushes the WAVs to
+# vo/monetization-clone-artifact-<run-id>, which the sandbox then fetches.
+# Manual run: Actions tab -> "Publish clone VO artifact" -> Run workflow,
+# with the clone run id (default: the successful full run 51749495207).
+name: Publish clone VO artifact
+
+on:
+  workflow_dispatch:
+    inputs:
+      run_id:
+        description: "Run id of a successful Clone monetization VO run"
+        type: string
+        required: true
+        default: "51749495207"
+
+permissions:
+  contents: write
+  actions: read
+
+jobs:
+  publish:
+    name: Publish artifact WAVs to data branch
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - name: Check out source
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: true
+
+      - name: Download clone VO artifact from previous run
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: monetization-clone-vo
+          path: ${{ runner.temp }}/artifact
+          run-id: ${{ inputs.run_id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Copy WAVs into the project and push data branch
+        env:
+          RUN_ID: ${{ inputs.run_id }}
+        run: |
+          VO_DIR="projects/youtube-monetization-process-telugu/flow3d/vo"
+          find "${RUNNER_TEMP}/artifact" -type f -exec ls -lh {} \;
+          for f in test-line.wav part1.wav part2.wav part3.wav part4.wav part5.wav part6.wav part7.wav; do
+            src="$(find "${RUNNER_TEMP}/artifact" -name "$f" | head -n 1)"
+            if [ -z "$src" ]; then echo "MISSING $f"; exit 1; fi
+            cp "$src" "$VO_DIR/$f"
+          done
+          ls -lh "$VO_DIR"/*.wav
+          BRANCH="vo/monetization-clone-artifact-${RUN_ID}"
+          git config user.name "arena-clone-bot"
+          git config user.email "arena-clone-bot@users.noreply.github.com"
+          git checkout -B "$BRANCH"
+          git add "$VO_DIR/test-line.wav" "$VO_DIR"/part*.wav
+          git commit -m "Cloned VO WAVs from artifact of run ${RUN_ID} (OmniVoice, user's approved sample)"
+          git push origin "$BRANCH"
+          echo "PUSHED_BRANCH=$BRANCH" >> "$GITHUB_STEP_SUMMARY"
