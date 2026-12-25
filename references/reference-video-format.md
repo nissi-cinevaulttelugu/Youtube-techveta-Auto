@@ -100,6 +100,13 @@ VO (Telugu TTS, one voice, numbers spelled as spoken) + quiet music bed under sp
 soft pop/whoosh on title changes and scene changes. Master **-14 LUFS** true-peak limited,
 AAC stereo. (Example measured -13.4 LUFS integrated, TP -3.6 dB.)
 
+**Voice-clone lock (2026-12-25):** the VO is the **user's own cloned voice in every video** —
+made in `voice-studio/` from `assets/voice/reference-voice.wav` (user's reference: his
+TechVeta Short `youtube.com/shorts/rUOBt0tkWj8`; full spec/status in `assets/voice/README.md`).
+Same clone profile, same fast casual Telugu creator energy ("So guys, literally nijam
+chepthunna..." style openings, short punchy lines, direct CTA). Stock TTS voices are
+emergency fallback only and must be disclosed to the user before a final render.
+
 ## 6. Build recipe (free path works; Flow path optional)
 
 1. Script (~150-170 Roman-Telugu words for ~60 s) with per-beat phrase titles + shot table

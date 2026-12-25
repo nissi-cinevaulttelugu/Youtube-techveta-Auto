@@ -168,6 +168,13 @@ line starts (`vo.segs.json`), then `python -I scripts/words.py vo.wav vo.words.j
 for word times. Local option: **`voice-studio/`** (VoiceStudio, AGPL-3.0 — see
 `voice-studio/README-ADD.md`) can generate/clone/transcribe VO locally; output WAVs drop
 into a project as `vo/part*.wav` exactly like TTS takes.
+**VOICE-CLONE LOCK (2026-12-25): every video's VO is the user's own cloned voice**, cloned in
+`voice-studio/` from `assets/voice/reference-voice.wav` (the user's designated reference is
+his TechVeta Short `youtube.com/shorts/rUOBt0tkWj8`; see `assets/voice/README.md` for the
+sample spec and status). Same clone, same energy/pacing for every video. Generic TTS voices
+(ElevenLabs "Adi", Runway "Aditya", stock library voices) are emergency fallback ONLY — if
+the clone is unavailable or fails QA, tell the user and get a sample approved before the
+final render; never silently ship a stock voice. Clone ONLY the user's own supplied sample.
 
 ### 6. Edit (`make_edit.py -> edit.json -> scripts/build_edit.py`, schema in `references/edit-json.md`)
 - `make_edit.py` writes `edit.json` from LINES (start, end, roman caption per VO line ->
@@ -213,6 +220,9 @@ this copy — the user collects ready videos there).
 - In reference-video mode the face is still ONLY from the user's reference image — never lift
   the face from `references/reference-video.mp4` frames; that video locks format/costume/poses
   only. And no bottom captions in this mode unless the user explicitly asks for them.
+- VO is the user's own cloned voice (`assets/voice/reference-voice.wav` via `voice-studio/`)
+  in EVERY video — same clone/profile each time. Stock TTS voice only as a disclosed
+  emergency fallback. Never clone anyone else's voice.
 - Other real people (news figures) appear as generic CG figures; real faces only in credited
   photo cards.
 - No invented facts, quotes or casualty numbers; tragedies are told plainly, not as entertainment.

@@ -37,5 +37,12 @@ See the upstream `README.md` here (§ Get started) and `docs/install/`:
 The channel's videos need Telugu voice-over. VoiceStudio is the user's local voice tool
 (cloning / TTS / transcription in many languages) for producing VO without leaving the
 machine — alongside the existing `scripts/` edit kit and the locked reference-video format
-in `SKILL.md`. Nothing in the video pipeline hard-depends on it yet; use it to generate
-VO WAVs and drop them into a project as `vo/part*.wav` as before.
+in `SKILL.md`.
+
+**Voice-clone lock (2026-12-25):** every video's VO is the **user's own voice cloned from
+`../assets/voice/reference-voice.wav`** (the user's designated reference sample: his TechVeta
+Short `youtube.com/shorts/rUOBt0tkWj8` — see `../assets/voice/README.md` for the spec and
+supply status). Create ONE clone profile from that file in VoiceStudio and reuse it for
+every video, keeping the same energy/pacing; generated WAVs drop into a project as
+`vo/part*.wav` as before. Stock voices are emergency fallback only — disclose to the user
+first. Clone only the user's own supplied sample, never a third party's voice.
