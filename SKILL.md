@@ -111,6 +111,14 @@ lock (yellow tee/jeans/sneakers, face exact from the reference image). Use the P
 mode (§§2-6 below) only when the user explicitly asks for that format / Flow generation.
 Everything else (facts-first, reference image, VO -14 LUFS, QA, `videos/` copy) is shared.
 
+**Input contract (user-locked): the user gives ONLY the topic + the video ratio.** Everything
+else is generated/fixed by us: script, shots, stills/clips, motion-graphics renders, and VO
+in the user's exact cloned voice. The video is built **to the given ratio**: canvas =
+9:16 `1080x1920`, 16:9 `1920x1080`, 1:1 `1080x1080`, 4:5 `1080x1350` (30 fps); stills/boards
+are generated/rendered at that ratio, title/overlay positions scale with the canvas
+(top-left title zone stays top-left), and QA/export use that canvas. If no ratio is given,
+default **9:16**. The topic-fit + zero-mismatch rules above apply at every ratio.
+
 ### 1. Topic + facts
 News/incident: get the facts from real sources (date, place, numbers, quotes) and note the
 source of each. No invented numbers. Mechanism topics ("how X works"): verify every step.
@@ -266,6 +274,8 @@ this copy — the user collects ready videos there).
 - Topic-fit: every element/graphic/explaining visual is chosen from the user's supplied
   library (`assets/`) to match the topic and that beat's meaning, and rendered/generated
   with the topic's own data — no generic filler, no stale data from another video.
+- User input is **topic + ratio only**; build the whole video to that ratio with the exact
+  cloned voice. Ratio missing → default 9:16 (1080x1920), don't block on asking.
 - Other real people (news figures) appear as generic CG figures; real faces only in credited
   photo cards.
 - No invented facts, quotes or casualty numbers; tragedies are told plainly, not as entertainment.

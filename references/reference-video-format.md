@@ -11,6 +11,13 @@ upscaled to **1080x1920 @ 30 fps**), H.264 yuv420p, AAC stereo 44.1 kHz, integra
 **-13.4 LUFS** (we normalise masters to **-14 LUFS**, TP -1.5, same as before). Narration runs
 wall-to-wall (no silence > 0.25 s except the last 0.3 s) over a very quiet bed.
 
+**Ratio (user-supplied per video):** the user gives only topic + ratio. This format grammar
+(top-left titles, in-scene character, topic-fit boards/objects, corner badges, cloned VO)
+is built at the given canvas — 9:16 `1080x1920` (default/example above), 16:9 `1920x1080`,
+1:1 `1080x1080`, 4:5 `1080x1350` @ 30 fps. Stills/boards are generated/rendered at the
+target ratio and overlay coordinates scale with the canvas (title zone stays top-left,
+character stays in-scene); export and QA use the delivered canvas.
+
 ## 1. Script formula (~60 s listicle short, Roman-Telugu + English tech words)
 
 1. **Hook problem (0-7 s)** — worried creator at a desk; two-line title: problem in white,
