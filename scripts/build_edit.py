@@ -425,7 +425,7 @@ def main():
     vid = os.path.join(work, "video.mp4")
     p = subprocess.Popen([FFMPEG, "-v", "error", "-y", "-i", base,
                           "-f", "rawvideo", "-pix_fmt", "rgba", "-s", f"{ow}x{oh}", "-r", str(fps), "-i", "-",
-                          "-filter_complex", f"[0:v]scale={ow}:{oh}[b];[b][1:v]overlay=0:0:shortest=1,format=yuv420p[v]",
+                          "-filter_complex", f"[0:v]scale={ow}:{oh},tpad=stop_mode=clone:stop_duration=2[b];[b][1:v]overlay=0:0:shortest=1,format=yuv420p[v]",
                           "-map", "[v]", "-c:v", "libx264", "-crf", "17" if not preview else "24", "-preset", "medium" if not preview else "ultrafast", vid],
                          stdin=subprocess.PIPE)
     cache = {}
