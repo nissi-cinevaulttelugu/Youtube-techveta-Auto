@@ -175,7 +175,19 @@ QA-passed, prepared mono/normalised 14.6 s + transcript in `assets/voice/`; neve
 a re-record, replace only on a new user-supplied sample; generation commands/status in
 `assets/voice/README.md` —
 clone profile name `TechVeta`, models run on the user's machine, generated WAVs come back
-into the project as `vo/part*.wav`). Same clone, same energy/pacing for every video.
+into the project as `vo/part*.wav`).
+**TOPIC-FIT RULE (2026-12-25): for every topic, elements/graphics/explaining visuals are
+selected and generated to fit that topic, from everything the user has supplied.** Before
+the shot list, map each beat to its source in priority order: (1) creator character from the
+exact reference image + costume lock; (2) approved cloned voice for all VO; (3)
+`assets/motion-graphics/` elements matched to the beat's meaning (data/numbers → chart &
+slope boards, comparison → matrix/versus, sequence → timeline/steps boards, myth-vs-fact,
+checklist, recap...) rendered with THIS topic's real data/text, synced to the VO words;
+(4) reference-video sets/titles/badges for stage/object beats; (5) newly generated stills
+only for beats the library does not cover, in the same locked style. No generic filler
+visuals and no reused board showing another topic's data — the explaining visual must mean
+exactly what the VO line says (zero-mismatch applies to visuals too). Check `assets/README.md`
+before every project; new user files are indexed there and enter this priority pool. Same clone, same energy/pacing for every video.
 **ZERO-MISMATCH QA (user-locked): voice must match exactly everywhere — mistakes/errors
 must not ship.** ONE clone profile (`TechVeta`) + same engine/settings for every
 line/video, never mixed with stock voices; one test line approved by the user before the
@@ -239,6 +251,9 @@ this copy — the user collects ready videos there).
   line approved first, every line pronunciation/consistency-checked, failures regenerated —
   a mismatched line never ships). Stock TTS voice only as a disclosed
   emergency fallback. Never clone anyone else's voice.
+- Topic-fit: every element/graphic/explaining visual is chosen from the user's supplied
+  library (`assets/`) to match the topic and that beat's meaning, and rendered/generated
+  with the topic's own data — no generic filler, no stale data from another video.
 - Other real people (news figures) appear as generic CG figures; real faces only in credited
   photo cards.
 - No invented facts, quotes or casualty numbers; tragedies are told plainly, not as entertainment.

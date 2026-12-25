@@ -3,6 +3,11 @@
 Everything here is "fixed" in GitHub so future videos reuse it. Add new user-supplied
 files here (or the subfolder that fits) and update this index in the same commit.
 
+**Topic-fit rule:** for each video topic, elements/graphics/explaining visuals are selected
+from this library to match the topic and each beat's meaning, then rendered/generated with
+that topic's own data/text (see `../SKILL.md` § Voice-clone lock area / TOPIC-FIT RULE).
+No generic filler visuals.
+
 | Path | What it is | Used for |
 |---|---|---|
 | `reference-image.png` | User's exact reference image | Creator face/likeness in every video (exact, visible — see `../SKILL.md`) |

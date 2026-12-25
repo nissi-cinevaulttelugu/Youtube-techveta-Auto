@@ -115,6 +115,10 @@ Voice phrases must also sit under their own visual beats/titles (no line-vs-scen
 
 1. Script (~150-170 Roman-Telugu words for ~60 s) with per-beat phrase titles + shot table
    (`shots.md`): beat, VO line, seconds, still, set (A/B/C), pose/object, title lines+colour.
+   Topic-fit first: map every beat to the user's supplied library (`assets/` — character,
+   cloned voice, motion-graphics boards/EffectCraft renders matched to the beat's meaning
+   and filled with this topic's data) before generating anything new; explaining visuals must
+   mean exactly what the VO line says.
 2. Stills: creator sheet (reference-image face + yellow-tee costume) → stage plate →
    one still per beat (reference image as ingredient wherever the creator appears).
    Spell-check any baked UI text; re-roll failures only.
