@@ -60,6 +60,30 @@ Upload the generated WAV(s) back (Drive/workspace); they drop into the project a
 `vo/part*.wav` / `vo.wav` and the video is finished with that voice. This approved sample
 is final — do not request a re-record; only a new user-supplied sample replaces it.
 
+## Zero-mismatch voice QA (locked 2026-12-25)
+
+User's rule: **voice ekkada miss match avvakoodadhu — mistakes/errors raakoodadhu, exact ga
+ravali.** Enforced on every video:
+
+1. **One clone profile only** (`TechVeta`, from the approved `reference-voice.wav`), same
+   engine + settings for every line and every video. Never re-create the profile mid-project,
+   never mix in stock voices, never change pitch/speed settings between lines.
+2. **Test line first:** generate ONE line as a timbre/energy audition; the user approves it
+   before the full VO batch is generated.
+3. **Per-line QA before edit (listen/check every generated line):** every word of the approved
+   script spoken exactly — no swallowed/repeated/mumbled words, no wrong pronunciation of
+   Telugu words, English tech terms or numbers, no clicks/metallic/pitch-jump artifacts,
+   loudness and energy consistent with the reference and neighbouring lines. Any failed line
+   is regenerated with the same profile/settings and re-checked. A mismatched line never
+   ships — fix it, don't work around it in the edit.
+4. **Text discipline:** the approved `script.txt` is the single source of truth for VO —
+   numbers spelled as spoken, English words in Latin, punctuation placed for pauses. No
+   ad-libs or wording changes during generation.
+5. **Sync:** VO line timings drive the shot/title plan; each VO phrase must sit under its
+   own visual beat/title. Wrong line under wrong scene = error → re-time/re-render.
+6. **Master check:** listen-through of the final mix, -14 LUFS, no clipping; log any failed
+   + regenerated lines in the project notes.
+
 ## Voice style to preserve (from the reference Short)
 
 - Telugu-first, Roman/Telugu-script friendly, English tech words mixed in ("subscription",

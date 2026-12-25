@@ -106,6 +106,10 @@ TechVeta Short `youtube.com/shorts/rUOBt0tkWj8`; full spec/status in `assets/voi
 Same clone profile, same fast casual Telugu creator energy ("So guys, literally nijam
 chepthunna..." style openings, short punchy lines, direct CTA). Stock TTS voices are
 emergency fallback only and must be disclosed to the user before a final render.
+**Zero-mismatch QA (locked):** one test line approved first; every VO line checked for exact
+words/pronunciation (Telugu, English tech terms, numbers), consistent loudness/energy and no
+artifacts; failed lines regenerated with the same profile — a mismatched line never ships.
+Voice phrases must also sit under their own visual beats/titles (no line-vs-scene mismatch).
 
 ## 6. Build recipe (free path works; Flow path optional)
 

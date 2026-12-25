@@ -175,7 +175,14 @@ QA-passed, prepared mono/normalised 14.6 s + transcript in `assets/voice/`; neve
 a re-record, replace only on a new user-supplied sample; generation commands/status in
 `assets/voice/README.md` —
 clone profile name `TechVeta`, models run on the user's machine, generated WAVs come back
-into the project as `vo/part*.wav`). Same clone, same energy/pacing for every video. Generic TTS voices
+into the project as `vo/part*.wav`). Same clone, same energy/pacing for every video.
+**ZERO-MISMATCH QA (user-locked): voice must match exactly everywhere — mistakes/errors
+must not ship.** ONE clone profile (`TechVeta`) + same engine/settings for every
+line/video, never mixed with stock voices; one test line approved by the user before the
+full VO batch; every generated line checked (exact words, Telugu/English/number
+pronunciation, no swallowed/mumbled words or artifacts, consistent loudness+energy) and
+failed lines regenerated with the same profile. Full rules: `assets/voice/README.md`
+§ Zero-mismatch voice QA. Generic TTS voices
 (ElevenLabs "Adi", Runway "Aditya", stock library voices) are emergency fallback ONLY — if
 the clone is unavailable or fails QA, tell the user and get a sample approved before the
 final render; never silently ship a stock voice. Clone ONLY the user's own supplied sample.
@@ -225,7 +232,9 @@ this copy — the user collects ready videos there).
   the face from `references/reference-video.mp4` frames; that video locks format/costume/poses
   only. And no bottom captions in this mode unless the user explicitly asks for them.
 - VO is the user's own cloned voice (`assets/voice/reference-voice.wav` via `voice-studio/`)
-  in EVERY video — same clone/profile each time. Stock TTS voice only as a disclosed
+  in EVERY video — same clone/profile each time, exact match with zero-mismatch QA (test
+  line approved first, every line pronunciation/consistency-checked, failures regenerated —
+  a mismatched line never ships). Stock TTS voice only as a disclosed
   emergency fallback. Never clone anyone else's voice.
 - Other real people (news figures) appear as generic CG figures; real faces only in credited
   photo cards.
