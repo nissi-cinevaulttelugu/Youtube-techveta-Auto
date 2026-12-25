@@ -32,8 +32,9 @@ from omnivoice.utils.dtype import tts_dtype_name  # noqa: E402
 PART_OF_LINE = [0,0,0, 1,1,1, 2,2,2, 3,3,3,3, 4,4,4,4,4, 5,5,5,5, 6,6,6]
 
 def wav_dur(p):
-    with wave.open(str(p)) as w:
-        return w.getnframes() / w.getframerate()
+    import soundfile as sf
+    info = sf.info(str(p))
+    return info.frames / info.samplerate
 
 def main():
     mode = sys.argv[1] if len(sys.argv) > 1 else "test"
@@ -67,7 +68,7 @@ def main():
             denoise=True,
             postprocess_output=True,
         )
-        save_audio(str(out), audios[0], model.sampling_rate)
+        save_audio(str(out), audios[0], model.sampling_rate, bits_per_sample=16)
         print(f"{out.name}: {wav_dur(out):.2f}s audio, generated in {time.time()-start:.0f}s", flush=True)
 
     gen(texts[0], ROOT / "vo" / "test-line.wav", seed=1001)

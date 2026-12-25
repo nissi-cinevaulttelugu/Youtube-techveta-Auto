@@ -53,14 +53,18 @@ jobs:
           PYTHONPATH: ${{ github.workspace }}/voice-studio
           OMNIVOICE_CPU_DTYPE: bfloat16
           MODE: ${{ inputs.mode }}
-        run: python projects/youtube-monetization-process-telugu/flow3d/clone_vo.py "$MODE"
+        run: |
+          set -o pipefail
+          python projects/youtube-monetization-process-telugu/flow3d/clone_vo.py "$MODE" 2>&1 | tee "${RUNNER_TEMP}/clone-vo.log"
 
       - name: Upload cloned VO artifact
+        if: always()
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: monetization-clone-vo
           path: |
             projects/youtube-monetization-process-telugu/flow3d/vo/test-line.wav
             projects/youtube-monetization-process-telugu/flow3d/vo/part*.wav
-          if-no-files-found: error
+            ${{ runner.temp }}/clone-vo.log
+          if-no-files-found: warn
           retention-days: 14
