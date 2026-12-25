@@ -264,7 +264,10 @@ this copy — the user collects ready videos there). Then upload the final to th
 Drive ratio folders (Shorts for 9:16, Long videos for 16:9 — ids in `videos/README.md`)
 together with its SEO file `<slug>-seo.txt`: Shorts SEO = title options, description,
 tags/hashtags; Long SEO = title options, description, tags + **chapter timestamps** taken
-from the project's `timings.json` line starts. Verify both files landed in the Drive folder.
+from the project's `timings.json` line starts — plus a ratio-matched **thumbnail**
+(`<slug>-thumbnail.jpg`, 1920x1080 Long / 1080x1920 Shorts, Vijay's face visible with big
+title text) made from the project's stills. Video + SEO + thumbnail travel together.
+Verify all three files landed in the Drive folder.
 
 ## Guardrails
 - Creator appears ONLY from the user's exact reference image, visible on screen **inside the

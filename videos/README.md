@@ -9,7 +9,9 @@ All videos generated in this workspace go in this `videos/` folder.
 
 SEO files live here too as `<topic-slug>-seo.txt` (Shorts SEO: titles,
 description, tags/hashtags; Long SEO: titles, description, tags + chapter
-timestamps from the project's `timings.json`).
+timestamps from the project's `timings.json`), and thumbnails as
+`<topic-slug>-thumbnail.jpg` (ratio-matched poster: 1920x1080 for Long,
+1080x1920 for Shorts, Vijay visible with the video's title text).
 
 Rule for future videos: every newly generated final video is added to this
 folder as `<topic-slug>-final.mp4`, in addition to its project folder copy.
@@ -21,10 +23,11 @@ Every finished video is ALSO uploaded to the user's Google Drive folder
 by ratio, together with its SEO file:
 
 - **9:16 Shorts → `Shorts/`** (id `1YfsFMeSXBB0XXS0FoHxafpKwxZDuKtFN`):
-  `<slug>-final.mp4` + `<slug>-seo.txt` (Shorts SEO).
+  `<slug>-final.mp4` + `<slug>-seo.txt` (Shorts SEO) + `<slug>-thumbnail.jpg`.
 - **16:9 Long → `Long videos/`** (id `1CndlVCPm0-n4Wq5-m7DsnkiS3aZ4bJgO`):
-  `<slug>-final.mp4` + `<slug>-seo.txt` (Long SEO with chapter timestamps).
+  `<slug>-final.mp4` + `<slug>-seo.txt` (Long SEO with chapter timestamps) +
+  `<slug>-thumbnail.jpg`.
 
-Uploaded 2026-12-25: `youtube-monetization-process-telugu-final.mp4` + SEO to
-Long videos; `ai-venaka-parugu-final.mp4` + SEO to Shorts (verified in both
-folders).
+Uploaded 2026-12-25: `youtube-monetization-process-telugu-final.mp4` + SEO +
+thumbnail to Long videos; `ai-venaka-parugu-final.mp4` + SEO + thumbnail to
+Shorts (verified — video, SEO and thumbnail together in each folder).
