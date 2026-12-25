@@ -1,7 +1,7 @@
 # Script — YouTube Monetization Process (proper ga Telugu lo)
 Ratio: **16:9 (1920x1080)** · Format: reference-video grammar adapted to 16:9 (top-left titles, in-scene Vijay, topic-fit boards)
 Voice: user's approved clone ("TechVeta") — see `vo/script.txt` for clone-ready text (numbers spelled out)
-Status: **DRAFT — approval pending**
+Status: **APPROVED by user 2026-12-25** ("Ok" — proceed to visuals + clone test line)
 
 > Format per line: [VISUAL] Title line(s) — VO line
 > Titles are ALL-CAPS Roman, top-left; line 2 accent colour noted.
