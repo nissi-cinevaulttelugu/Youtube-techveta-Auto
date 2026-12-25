@@ -436,7 +436,7 @@ def main():
         n += 1
     if a.get("bgm"):
         b = a["bgm"]
-        ins += ["-ss", str(b.get("start", 0)), "-i", b["file"]]
+        ins += ["-ss", str(b.get("start", 0)), "-i", b["file"] if os.path.isabs(b["file"]) else os.path.join(root, b["file"])]
         fc.append(f"[{n}:a]aresample=48000,aformat=channel_layouts=stereo,volume={b.get('db', -27)}dB,afade=t=in:d=0.4,"
                   f"afade=t=out:st={max(0, dur - 1.2)}:d=1.2,apad,atrim=0:{dur}[bg0]")
         if a.get("vo"):
@@ -459,7 +459,7 @@ def main():
         fcp = os.path.join(work, "_afc.txt")
         open(fcp, "w").write(";\n".join(fc))
         wav = os.path.join(work, "mix.wav")
-        run([FFMPEG, "-v", "error", "-y", *ins, "-/filter_complex", fcp, "-map", "[out]", "-ar", "48000", wav])
+        run([FFMPEG, "-v", "error", "-y", *ins, "-filter_complex", open(fcp, encoding="utf-8").read(), "-map", "[out]", "-ar", "48000", wav])
         run([FFMPEG, "-v", "error", "-y", "-i", vid, "-i", wav, "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k",
              "-shortest", "-movflags", "+faststart", final])
     else:
