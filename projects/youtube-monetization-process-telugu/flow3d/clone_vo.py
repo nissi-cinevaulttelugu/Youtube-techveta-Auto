@@ -1,23 +1,28 @@
-"""Generate the cloned VO with OmniVoice (bundled in voice-studio/).
+"""Generate the cloned VO with OmniVoice (bundled in voice-studio/) — v2 natural.
+
+User feedback on v1 (part-wise, speed=1.0, num_step=16, bfloat16): too fast,
+words cut/choppy, not human-like. Example style target: the user's reference
+Short narration (natural creator pace, smooth sentences).
+
+v2 fixes:
+- PER-LINE generation (vo/line01.wav..line25.wav): no internal text chunking,
+  so no mid-sentence cuts/crossfade artifacts; line timings become exact.
+- speed=0.85 (natural pace ≈ example Short, vs v1 ~167 wpm rush).
+- num_step=24 + float32 (workflow env OMNIVOICE_CPU_DTYPE=float32) for clean,
+  human-sounding vocals instead of the rushed bfloat16 pass.
+- Same clone prompt/settings for every line (language=te, guidance=2.0).
 
 Clone source is ONLY the user's approved sample:
   assets/voice/reference-voice.wav + assets/voice/reference-voice.txt
 Target text is vo/script-te.txt — the approved vo/script.txt lines
-transliterated to Telugu script so the multilingual clone model
-pronounces them correctly (same words, same order, same grouping as
-make_edit.py: part1=lines1-3, part2=4-6, part3=7-9, part4=10-13,
-part5=14-18, part6=19-22, part7=23-25).
+transliterated to Telugu script (same words/order).
 
 Usage (from repo root, PYTHONPATH must include voice-studio):
-  python clone_vo.py test   # line 1 only -> vo/test-line.wav
-  python clone_vo.py full   # test line + vo/part1.wav..part7.wav
-
-One clone prompt + identical settings (num_step=16, guidance=2.0,
-speed=1.0, language=te) for every line. Runs on CPU in GitHub Actions
-(.github/workflows/clone-monetization-vo.yml); outputs are uploaded
-as the run artifact and downloaded back into vo/.
+  python clone_vo.py test   # line 1 only -> vo/line01.wav + vo/test-line.wav
+  python clone_vo.py full   # all 25 lines -> vo/line01.wav..line25.wav
+Runs on CPU in GitHub Actions (.github/workflows/clone-monetization-vo.yml).
 """
-import sys, time, wave
+import shutil, sys, time
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
@@ -29,7 +34,8 @@ from omnivoice.models.omnivoice import OmniVoice  # noqa: E402
 from omnivoice.utils.audio import save_audio  # noqa: E402
 from omnivoice.utils.dtype import tts_dtype_name  # noqa: E402
 
-PART_OF_LINE = [0,0,0, 1,1,1, 2,2,2, 3,3,3,3, 4,4,4,4,4, 5,5,5,5, 6,6,6]
+SPEED = 0.85
+NUM_STEP = 24
 
 def wav_dur(p):
     import soundfile as sf
@@ -62,20 +68,20 @@ def main():
             language="te",
             voice_clone_prompt=prompt,
             seed=seed,
-            num_step=16,
+            num_step=NUM_STEP,
             guidance_scale=2.0,
-            speed=1.0,
+            speed=SPEED,
             denoise=True,
             postprocess_output=True,
         )
         save_audio(str(out), audios[0], model.sampling_rate, bits_per_sample=16)
         print(f"{out.name}: {wav_dur(out):.2f}s audio, generated in {time.time()-start:.0f}s", flush=True)
 
-    gen(texts[0], ROOT / "vo" / "test-line.wav", seed=1001)
+    gen(texts[0], ROOT / "vo" / "line01.wav", seed=2001)
+    shutil.copyfile(ROOT / "vo" / "line01.wav", ROOT / "vo" / "test-line.wav")
     if mode == "full":
-        for part in range(7):
-            part_text = " ".join(texts[i] for i, p in enumerate(PART_OF_LINE) if p == part)
-            gen(part_text, ROOT / "vo" / f"part{part+1}.wav", seed=1001 + part)
+        for i in range(1, 25):
+            gen(texts[i], ROOT / "vo" / f"line{i+1:02d}.wav", seed=2001 + i)
     print("DONE", flush=True)
 
 if __name__ == "__main__":
