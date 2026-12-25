@@ -10,9 +10,17 @@ as the final VO without telling the user first.
   `https://youtube.com/shorts/rUOBt0tkWj8` ("Jio Hotstar Subscription every month just 1₹
   Rupees #shorts", 15 s, Telugu). Transcript heard in it: *"So guys, literally nijam
   chepthunna. So Jio Hotstar prati nela oka rupayiki..."* — fast, casual creator energy.
-- **Status:** audio file **not yet received**. The sandbox cannot download YouTube audio
-  (network restricted), so the user must supply the actual audio file (upload to the
-  workspace / Drive, same way as the reference image and reference video).
+- **Status: RECEIVED (2026-12-25).** The user uploaded the Short's audio to Drive
+  (`Jio Hotstar Subscription..._shorts.m4a`, Drive id `1v8S1YnO-6A_rvntbFDanNwTe9kfcfvDV`,
+  250,331 bytes). Measured: 15.42 s, AAC 44.1 kHz stereo, very quiet (integrated
+  **-29.3 LUFS**, peak -15.5 dB, clean speech pauses, no music intro/outro).
+- **Clone-ready files in this folder:**
+  - `reference-voice.wav` — prepared from the original: head/tail trimmed (speech
+    0.61-14.87 s), downmixed mono 44.1 kHz, loudness-normalised to ≈ -16 LUFS
+    (TP -1.5). 14.6 s. Use THIS file as the cloning reference.
+  - `reference-voice-original.m4a` — untouched upload, kept as-is.
+  - `reference-voice.txt` — exact transcript of the sample (Telugu script), for the
+    `--ref-text` argument of the clone command.
 
 ## What to supply (best clone quality)
 
@@ -21,6 +29,29 @@ as the final VO without telling the user first.
    MP3 is fine too.
 2. **Acceptable:** the Short's voice track trimmed music-free (15 s works, clone will be
    weaker than from 30-60 s clean audio; re-supply a longer sample later improves it).
+
+## Generate the clone VO (VoiceStudio, on the user's machine)
+
+The clone models download/run locally in the installed VoiceStudio app — generation
+cannot run in the agent sandbox (no GPU/model network there). Two commands, once the
+app is installed (`voice-studio/README-ADD.md`):
+
+```bash
+# 1) Create the ONE reusable clone profile from the prepared sample:
+voicestudio voices clone --name TechVeta --language Telugu \
+  --audio assets/voice/reference-voice.wav \
+  --ref-text "$(cat assets/voice/reference-voice.txt)"
+
+# 2) Per video: speak the approved script lines with that voice:
+voicestudio speak --voice TechVeta --language Telugu \
+  --text-file <project>/vo/script.txt -o <project>/vo/vo.wav
+```
+
+App UI equivalent: Voice cloning → add reference recording (`reference-voice.wav`,
+transcript from `reference-voice.txt`) → name it `TechVeta` → generate per line.
+Upload the generated WAV(s) back (Drive/workspace); they drop into the project as
+`vo/part*.wav` / `vo.wav` and the video is finished with that voice. If the 15 s clone
+sounds thin, re-record a clean 30-60 s sample (see below) and re-run step 1.
 
 ## Voice style to preserve (from the reference Short)
 
