@@ -57,6 +57,14 @@ Generator: **Google Flow** (user's choice, 4 Dec 2026). Higgsfield only if they 
 - It must be **visible on screen**: in every `[FACE]` segment and the hook inset the creator is
   clearly seen. Using the image only as a hidden ingredient while the creator is absent or changed
   is a QA failure — fix/re-roll it.
+- **In-scene only — NO split/overlay (user-locked 2026-12-25):** never place the reference
+  image on top of the video — no split-screen, picture-in-picture or circle inset of the
+  creator. The creator appears **inside the scene as a character** (stage/desk sets,
+  full-body or desk shots generated from the reference image), acting the beat, exactly like
+  the reference video. The PDF mode's split-screen hook is superseded by this rule.
+- **Name lock — VIJAY:** the creator's name is **VIJAY**. Whenever he explains or refers to
+  himself in a video (VO script, on-screen titles, shot lists), use exactly "VIJAY". Never
+  rename the presenter/creator or give him an invented everyman name.
 - Match the supplied image exactly — face, hair, beard/moustache, skin tone and outfit as shown —
   unless the user supplies a new reference image or outfit for that project. A new supplied image
   replaces the old one everywhere.
@@ -202,8 +210,10 @@ final render; never silently ship a stock voice. Clone ONLY the user's own suppl
 ### 6. Edit (`make_edit.py -> edit.json -> scripts/build_edit.py`, schema in `references/edit-json.md`)
 - `make_edit.py` writes `edit.json` from LINES (start, end, roman caption per VO line ->
   3-8 word caption chunks) and SHOTS (each clip trimmed to its VO window, `speed` 0.8-1.2 to fit).
-- Hook = `layout: split` (top 3D/real clip + red title bar + circle inset, bottom creator
-  from the reference image) for the first 2-3 s.
+- Hook = in-scene character opening (creator as a character inside the first scene,
+  generated from the reference image) for the first 2-3 s. **Never `layout: split` with the
+  creator pasted over/under the clip** — user-locked no-split rule; the kit's split layout
+  remains only for non-creator clip pairs if ever needed.
 - Overlays on word times with an SFX pop on every overlay: arrow on the naming word, X per
   "na ...", neon label on a defined term, red3d number (+ cash-register SFX) on amounts,
   huge red ? (+ impact hit) on a rhetorical question, pin on place names, card for real proof
@@ -241,8 +251,10 @@ in bottom corners; no generator watermark/sparkle. Then copy the master to the w
 this copy — the user collects ready videos there).
 
 ## Guardrails
-- Creator appears ONLY from the user's exact reference image, visible on screen — if no image
+- Creator appears ONLY from the user's exact reference image, visible on screen **inside the
+  scene as a character** — never split-screen/PiP/overlay on top of the video — if no image
   is supplied, ask for it first. Never substitute another person/avatar for the creator.
+  His name in every video (VO, titles, scripts) is exactly **VIJAY**.
 - In reference-video mode the face is still ONLY from the user's reference image — never lift
   the face from `references/reference-video.mp4` frames; that video locks format/costume/poses
   only. And no bottom captions in this mode unless the user explicitly asks for them.

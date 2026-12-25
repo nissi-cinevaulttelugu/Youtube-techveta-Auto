@@ -50,6 +50,11 @@ On-screen titles observed (every 3 s, in order): `VIEWS RAAVATLEDU`, `SETTINGS T
 - Signature costume (from the reference video, used for every generated character shot):
   **mustard-yellow crew-neck t-shirt, blue jeans, brown sneakers**. Full-body front + 3/4
   character sheet wearing this costume, face from the reference image.
+- **In-scene only — NO split/overlay (user-locked 2026-12-25):** the creator is a character
+  INSIDE the scene (stage/desk sets, acting the beat). Never split-screen, picture-in-picture
+  or a pasted-on inset of the reference image over the video.
+- **Name lock — VIJAY:** the creator's name is **VIJAY**. In VO script and on-screen titles
+  he is named exactly "VIJAY" whenever he explains/refers to himself. No other presenter name.
 - Poses: one simple gesture per beat — head-scratch (confused), thumbs-up (correct/fix),
   pointing at the object or camera (CTA), hand-on-cheek worried at the desk (hook).
   Full-body, centre-frame on the stage set; no lip-sync needed (VO plays over).

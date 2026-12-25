@@ -10,6 +10,6 @@ No generic filler visuals.
 
 | Path | What it is | Used for |
 |---|---|---|
-| `reference-image.png` | User's exact reference image | Creator face/likeness in every video (exact, visible — see `../SKILL.md`) |
+| `reference-image.png` | User's exact reference image | Creator face/likeness in every video (exact, visible **inside the scene as a character** — never split/overlay; on-screen name exactly **VIJAY** — see `../SKILL.md`) |
 | `voice/` | User's approved reference voice (`reference-voice.wav` + transcript) | Voice clone for EVERY video's VO — see `voice/README.md` |
 | `motion-graphics/` | YouTube-AI-Motion-Graphics boards + EffectCraft studio | Animated boards, titles/intros/transitions rendered to clips for edits — see `motion-graphics/README.md` |
