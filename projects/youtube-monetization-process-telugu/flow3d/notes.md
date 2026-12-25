@@ -23,3 +23,8 @@
   `d3ac18d497a559c4f49141d9ed5ec671`. Copy in `videos/` (same md5).
 - Frame QA: hook desk, matrix/checklist/timeline/numbers boards, warning beat
   spot-checked from the rendered preview — titles readable, boards synced.
+- v3.1 noise fix (2026-12-25): audio rebuilt with `fix_audio.py` (rumble-cut
+  highpass + head/tail hiss silenced at identical timings, static-gain VO,
+  measured loudnorm -14.0 LUFS / TP -1.3). New final md5
+  `94bcd96d1f0cb356f2e61dfecf7ed65c`; Drive video replaced (id
+  `11xqDTaEyYJzkQj_uwy_27bUARbVA93Zu`). Video stream unchanged.

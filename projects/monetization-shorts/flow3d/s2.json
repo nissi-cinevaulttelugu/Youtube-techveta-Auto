@@ -1,0 +1,380 @@
+{
+ "out": "youtube-monetization-1000-subs-final.mp4",
+ "W": 1080,
+ "H": 1920,
+ "fps": 30,
+ "captions": [],
+ "shots": [
+  {
+   "src": "stills/v_stage_point.jpg",
+   "dur": 8.07,
+   "zoom": 1.0,
+   "zoom_to": 1.1,
+   "fx": 0.38,
+   "fy": 0.42
+  },
+  {
+   "src": "stills/v_stage_point.jpg",
+   "dur": 8.19,
+   "zoom": 1.0,
+   "zoom_to": 1.1,
+   "fx": 0.38,
+   "fy": 0.42
+  },
+  {
+   "src": "stills/face_pivot.jpg",
+   "dur": 3.71,
+   "zoom": 1.0,
+   "zoom_to": 1.1,
+   "fx": 0.38,
+   "fy": 0.42
+  },
+  {
+   "src": "stills/v_desk_point.jpg",
+   "dur": 4.75,
+   "zoom": 1.0,
+   "zoom_to": 1.1,
+   "fx": 0.38,
+   "fy": 0.42
+  },
+  {
+   "src": "stills/v_desk_point.jpg",
+   "dur": 4.72,
+   "zoom": 1.0,
+   "zoom_to": 1.1,
+   "fx": 0.38,
+   "fy": 0.42
+  }
+ ],
+ "overlays": [
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "AD REVENUE KAVALI?",
+     "color": [
+      255,
+      196,
+      0
+     ]
+    },
+    {
+     "text": "1000 SUBS + 4000 HRS",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    }
+   ],
+   "t0": 0.0,
+   "t1": 8.07,
+   "x": 42,
+   "y": 104,
+   "size": 52,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "counter",
+   "to": 1000,
+   "label": "SUBSCRIBERS",
+   "suffix": "",
+   "color": [
+    255,
+    196,
+    0
+   ],
+   "size": 88,
+   "x": 770,
+   "y": 760,
+   "delay": 0.0,
+   "count_dur": 1.2,
+   "in": "fade",
+   "t0": 0.2,
+   "t1": 8.07
+  },
+  {
+   "type": "bar",
+   "pct": 100,
+   "label": "WATCH HOURS",
+   "color": [
+    255,
+    196,
+    0
+   ],
+   "w": 480,
+   "x": 700,
+   "y": 1060,
+   "delay": 0.0,
+   "count_dur": 1.4,
+   "size": 40,
+   "in": "fade",
+   "value_mode": "fixed_always",
+   "fixed_text": "4,000 HRS",
+   "t0": 1.5,
+   "t1": 8.07
+  },
+  {
+   "type": "counter",
+   "to": 10,
+   "label": "MILLION SHORTS VIEWS",
+   "suffix": "M",
+   "color": [
+    255,
+    196,
+    0
+   ],
+   "size": 88,
+   "x": 770,
+   "y": 1360,
+   "delay": 0.0,
+   "count_dur": 1.2,
+   "in": "fade",
+   "t0": 3.0,
+   "t1": 8.07
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "WATCH HOURS RULE",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    }
+   ],
+   "t0": 8.07,
+   "t1": 16.26,
+   "x": 42,
+   "y": 104,
+   "size": 52,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "bar",
+   "pct": 100,
+   "label": "LONG-FORM WATCH HOURS",
+   "color": [
+    43,
+    217,
+    107
+   ],
+   "w": 480,
+   "x": 700,
+   "y": 760,
+   "delay": 0.0,
+   "count_dur": 1.4,
+   "size": 40,
+   "in": "fade",
+   "value_mode": "fixed_always",
+   "fixed_text": "COUNTS",
+   "t0": 8.27,
+   "t1": 16.26
+  },
+  {
+   "type": "x",
+   "size": 130,
+   "x": 630,
+   "y": 1100,
+   "in": "pop",
+   "t0": 9.67,
+   "t1": 16.26
+  },
+  {
+   "type": "pill",
+   "text": "SHORTS FEED = 0 HRS",
+   "x": 800,
+   "y": 1100,
+   "size": 42,
+   "bg": [
+    220,
+    38,
+    38
+   ],
+   "in": "pop",
+   "t0": 9.67,
+   "t1": 16.26
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "2-STEP ON CHEYYANDI",
+     "color": [
+      43,
+      217,
+      107
+     ]
+    }
+   ],
+   "t0": 16.26,
+   "t1": 19.97,
+   "x": 42,
+   "y": 104,
+   "size": 52,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "pill",
+   "text": "2-STEP VERIFICATION ON",
+   "x": 540,
+   "y": 1520,
+   "size": 46,
+   "bg": [
+    22,
+    163,
+    74
+   ],
+   "in": "pop",
+   "t0": 16.56,
+   "t1": 19.97
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "FULL VIDEO KAVALI?",
+     "color": [
+      255,
+      196,
+      0
+     ]
+    }
+   ],
+   "t0": 19.97,
+   "t1": 24.72,
+   "x": 42,
+   "y": 104,
+   "size": 52,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "pill",
+   "text": "LINK ANI COMMENT CHEYYANDI",
+   "x": 540,
+   "y": 1560,
+   "size": 44,
+   "bg": [
+    220,
+    38,
+    38
+   ],
+   "in": "pop",
+   "t0": 20.27,
+   "t1": 24.72
+  },
+  {
+   "type": "arrow",
+   "size": 110,
+   "x": 880,
+   "y": 1380,
+   "angle": 25,
+   "in": "pop",
+   "bob": true,
+   "t0": 20.87,
+   "t1": 24.72
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "FULL VIDEO KAVALI?",
+     "color": [
+      255,
+      196,
+      0
+     ]
+    }
+   ],
+   "t0": 24.72,
+   "t1": 29.44,
+   "x": 42,
+   "y": 104,
+   "size": 52,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "pill",
+   "text": "PIN COMMENT LO LINK UNDI",
+   "x": 540,
+   "y": 1560,
+   "size": 44,
+   "bg": [
+    2,
+    132,
+    199
+   ],
+   "in": "pop",
+   "t0": 25.02,
+   "t1": 29.44
+  }
+ ],
+ "audio": {
+  "vo": "vo/vo_s2.wav",
+  "vo_offset": 0,
+  "sfx": [
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/cinematic-hits/cinematic-slam-big.wav",
+    "t": 0.0,
+    "db": -14
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/data/data-countup-medium.wav",
+    "t": 0.2,
+    "db": -14
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/data/data-countup-short.wav",
+    "t": 1.5,
+    "db": -14
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/data/data-countup-medium.wav",
+    "t": 3.0,
+    "db": -14
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/data/data-countup-medium.wav",
+    "t": 8.27,
+    "db": -14
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/notifications/notification-error-clear.wav",
+    "t": 9.67,
+    "db": -13
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/notifications/notification-success-clear.wav",
+    "t": 16.26,
+    "db": -13
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/notifications/notification-success-ding-ding.wav",
+    "t": 16.56,
+    "db": -13
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/whooshes/whoosh-fast-medium.wav",
+    "t": 19.97,
+    "db": -15
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/pops/pop-large-in.wav",
+    "t": 20.27,
+    "db": -12
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/interface/click-button-medium.wav",
+    "t": 25.02,
+    "db": -14
+   }
+  ]
+ }
+}

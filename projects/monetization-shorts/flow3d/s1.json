@@ -1,0 +1,383 @@
+{
+ "out": "youtube-monetization-500-subs-final.mp4",
+ "W": 1080,
+ "H": 1920,
+ "fps": 30,
+ "captions": [],
+ "shots": [
+  {
+   "src": "stills/v_desk_point.jpg",
+   "dur": 4.07,
+   "zoom": 1.0,
+   "zoom_to": 1.1,
+   "fx": 0.38,
+   "fy": 0.42
+  },
+  {
+   "src": "stills/v_stage_point.jpg",
+   "dur": 11.99,
+   "zoom": 1.0,
+   "zoom_to": 1.1,
+   "fx": 0.38,
+   "fy": 0.42
+  },
+  {
+   "src": "stills/face_creator.jpg",
+   "dur": 6.83,
+   "zoom": 1.0,
+   "zoom_to": 1.1,
+   "fx": 0.38,
+   "fy": 0.42
+  },
+  {
+   "src": "stills/v_desk_point.jpg",
+   "dur": 4.75,
+   "zoom": 1.0,
+   "zoom_to": 1.1,
+   "fx": 0.38,
+   "fy": 0.42
+  },
+  {
+   "src": "stills/v_desk_point.jpg",
+   "dur": 4.72,
+   "zoom": 1.0,
+   "zoom_to": 1.1,
+   "fx": 0.38,
+   "fy": 0.42
+  }
+ ],
+ "overlays": [
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "STEP 1: ELIGIBILITY",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "RENDU LEVELS",
+     "color": [
+      41,
+      182,
+      246
+     ]
+    }
+   ],
+   "t0": 0.0,
+   "t1": 4.07,
+   "x": 42,
+   "y": 104,
+   "size": 52,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "pill",
+   "text": "LEVEL 1 + LEVEL 2",
+   "x": 540,
+   "y": 1620,
+   "size": 44,
+   "bg": [
+    2,
+    132,
+    199
+   ],
+   "in": "pop",
+   "t0": 0.6,
+   "t1": 4.07
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "LEVEL 1: EXPANDED",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "500 SUBS • 3,000 HRS",
+     "color": [
+      43,
+      217,
+      107
+     ]
+    }
+   ],
+   "t0": 4.07,
+   "t1": 16.06,
+   "x": 42,
+   "y": 104,
+   "size": 52,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "counter",
+   "to": 500,
+   "label": "SUBSCRIBERS",
+   "suffix": "",
+   "color": [
+    255,
+    255,
+    255
+   ],
+   "size": 88,
+   "x": 770,
+   "y": 760,
+   "delay": 0.0,
+   "count_dur": 1.2,
+   "in": "fade",
+   "t0": 4.27,
+   "t1": 16.06
+  },
+  {
+   "type": "bar",
+   "pct": 100,
+   "label": "WATCH HOURS",
+   "color": [
+    43,
+    217,
+    107
+   ],
+   "w": 480,
+   "x": 700,
+   "y": 1060,
+   "delay": 0.0,
+   "count_dur": 1.4,
+   "size": 40,
+   "in": "fade",
+   "value_mode": "fixed_always",
+   "fixed_text": "3,000 HRS",
+   "t0": 5.57,
+   "t1": 16.06
+  },
+  {
+   "type": "counter",
+   "to": 3,
+   "label": "MILLION SHORTS VIEWS",
+   "suffix": "M",
+   "color": [
+    255,
+    255,
+    255
+   ],
+   "size": 88,
+   "x": 770,
+   "y": 1360,
+   "delay": 0.0,
+   "count_dur": 1.2,
+   "in": "fade",
+   "t0": 7.07,
+   "t1": 16.06
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "FAN FUNDING START",
+     "color": [
+      43,
+      217,
+      107
+     ]
+    }
+   ],
+   "t0": 16.06,
+   "t1": 22.89,
+   "x": 42,
+   "y": 104,
+   "size": 52,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "pill",
+   "text": "MEMBERSHIPS",
+   "x": 540,
+   "y": 1500,
+   "size": 48,
+   "bg": [
+    22,
+    163,
+    74
+   ],
+   "in": "pop",
+   "t0": 16.36,
+   "t1": 22.89
+  },
+  {
+   "type": "pill",
+   "text": "SUPER THANKS",
+   "x": 540,
+   "y": 1640,
+   "size": 48,
+   "bg": [
+    245,
+    158,
+    11
+   ],
+   "in": "pop",
+   "fg": [
+    26,
+    26,
+    26
+   ],
+   "t0": 17.16,
+   "t1": 22.89
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "FULL VIDEO KAVALI?",
+     "color": [
+      255,
+      196,
+      0
+     ]
+    }
+   ],
+   "t0": 22.89,
+   "t1": 27.64,
+   "x": 42,
+   "y": 104,
+   "size": 52,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "pill",
+   "text": "LINK ANI COMMENT CHEYYANDI",
+   "x": 540,
+   "y": 1560,
+   "size": 44,
+   "bg": [
+    220,
+    38,
+    38
+   ],
+   "in": "pop",
+   "t0": 23.19,
+   "t1": 27.64
+  },
+  {
+   "type": "arrow",
+   "size": 110,
+   "x": 880,
+   "y": 1380,
+   "angle": 25,
+   "in": "pop",
+   "bob": true,
+   "t0": 23.79,
+   "t1": 27.64
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "FULL VIDEO KAVALI?",
+     "color": [
+      255,
+      196,
+      0
+     ]
+    }
+   ],
+   "t0": 27.64,
+   "t1": 32.36,
+   "x": 42,
+   "y": 104,
+   "size": 52,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "pill",
+   "text": "PIN COMMENT LO LINK UNDI",
+   "x": 540,
+   "y": 1560,
+   "size": 44,
+   "bg": [
+    2,
+    132,
+    199
+   ],
+   "in": "pop",
+   "t0": 27.94,
+   "t1": 32.36
+  }
+ ],
+ "audio": {
+  "vo": "vo/vo_s1.wav",
+  "vo_offset": 0,
+  "sfx": [
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/pops/pop-large-in.wav",
+    "t": 0.0,
+    "db": -12
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/pops/pop-medium-in.wav",
+    "t": 0.6,
+    "db": -13
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/data/data-number-land.wav",
+    "t": 4.07,
+    "db": -12
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/data/data-countup-medium.wav",
+    "t": 4.27,
+    "db": -14
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/data/data-countup-short.wav",
+    "t": 5.57,
+    "db": -14
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/data/data-countup-medium.wav",
+    "t": 7.07,
+    "db": -14
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/notifications/notification-success-chime.wav",
+    "t": 16.06,
+    "db": -13
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/pops/pop-medium-in.wav",
+    "t": 16.36,
+    "db": -13
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/notifications/notification-success-ding-ding.wav",
+    "t": 17.16,
+    "db": -14
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/whooshes/whoosh-fast-medium.wav",
+    "t": 22.89,
+    "db": -15
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/pops/pop-large-in.wav",
+    "t": 23.19,
+    "db": -12
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/interface/click-button-medium.wav",
+    "t": 27.94,
+    "db": -14
+   }
+  ]
+ }
+}
