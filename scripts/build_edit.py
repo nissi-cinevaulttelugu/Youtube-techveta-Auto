@@ -431,13 +431,13 @@ def main():
     if a.get("vo"):
         ins += ["-i", os.path.join(root, a["vo"])]
         off = int(a.get("vo_offset", 0) * 1000)
-        fc.append(f"[{n}:a]aresample=48000,aformat=channel_layouts=stereo,adelay={off}|{off},loudnorm=I=-15:TP=-1.5:LRA=7,apad,atrim=0:{dur},asplit=2[vo][sc]")
+        fc.append(f"[{n}:a]aresample=48000,aformat=channel_layouts=stereo,adelay={off}|{off},loudnorm=I=-14:TP=-1.5:LRA=7,apad,atrim=0:{dur},asplit=2[vo][sc]")
         mix.append("[vo]")
         n += 1
     if a.get("bgm"):
         b = a["bgm"]
         ins += ["-ss", str(b.get("start", 0)), "-i", b["file"]]
-        fc.append(f"[{n}:a]aresample=48000,aformat=channel_layouts=stereo,volume={b.get('db', -24)}dB,afade=t=in:d=0.4,"
+        fc.append(f"[{n}:a]aresample=48000,aformat=channel_layouts=stereo,volume={b.get('db', -27)}dB,afade=t=in:d=0.4,"
                   f"afade=t=out:st={max(0, dur - 1.2)}:d=1.2,apad,atrim=0:{dur}[bg0]")
         if a.get("vo"):
             fc.append("[bg0][sc]sidechaincompress=threshold=0.04:ratio=3:attack=20:release=300[bg]")

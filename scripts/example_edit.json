@@ -29,7 +29,7 @@
   ],
   "audio": {
     "vo": "vo.wav",
-    "bgm": {"file": "D:/editor/CAPCUT/reel bgm/Death note- Himitsu.mp4", "start": 0, "db": -26},
+    "bgm": {"file": "D:/editor/CAPCUT/reel bgm/Death note- Himitsu.mp4", "start": 0, "db": -27},
     "sfx": [
       {"file": "D:/editor/CAPCUT/sfx/Woosh/17 Simple_Whoosh.wav", "t": 4.45, "db": -10},
       {"file": "D:/editor/CAPCUT/sfx/pop/Pop Up 01.mp3", "t": 4.6, "db": -9},

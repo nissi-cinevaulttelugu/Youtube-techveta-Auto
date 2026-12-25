@@ -33,7 +33,7 @@ check, then without `--preview` for the 1080x1920 final. Tested 2026-12-04 (12 s
   ],
   "audio": {
     "vo": "vo.wav", "vo_offset": 0,
-    "bgm": {"file": "D:/editor/CAPCUT/reel bgm/<track>.mp4", "start": 0, "db": -26},   // ducked under VO
+    "bgm": {"file": "D:/editor/CAPCUT/reel bgm/<track>.mp4", "start": 0, "db": -27},   // ducked under VO
     "sfx": [{"file": "D:/editor/CAPCUT/sfx/pop/Pop Up 01.mp3", "t": 6.1, "db": -9}]
   }
 }
