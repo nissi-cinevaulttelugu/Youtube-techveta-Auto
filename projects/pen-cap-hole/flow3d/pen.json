@@ -1,0 +1,336 @@
+{
+ "out": "pen-cap-hole-render.mp4",
+ "W": 1080,
+ "H": 1920,
+ "fps": 30,
+ "captions": [],
+ "shots": [
+  {
+   "src": "stills/v_s1_pen_show.jpg",
+   "dur": 3.998,
+   "zoom": 1.0,
+   "zoom_to": 1.1,
+   "fx": 0.5,
+   "fy": 0.42
+  },
+  {
+   "src": "stills/macro_cap.jpg",
+   "dur": 3.272,
+   "zoom": 1.0,
+   "zoom_to": 1.1,
+   "fx": 0.5,
+   "fy": 0.5
+  },
+  {
+   "src": "stills/macro_cap.jpg",
+   "dur": 1.75,
+   "zoom": 1.0,
+   "zoom_to": 1.1,
+   "fx": 0.5,
+   "fy": 0.5
+  },
+  {
+   "src": "stills/v_s2_explain.jpg",
+   "dur": 3.938,
+   "zoom": 1.0,
+   "zoom_to": 1.1,
+   "fx": 0.5,
+   "fy": 0.42
+  },
+  {
+   "src": "stills/cutaway_air.jpg",
+   "dur": 3.062,
+   "zoom": 1.0,
+   "zoom_to": 1.1,
+   "fx": 0.5,
+   "fy": 0.5
+  },
+  {
+   "src": "stills/cutaway_air.jpg",
+   "dur": 4.172,
+   "zoom": 1.0,
+   "zoom_to": 1.1,
+   "fx": 0.5,
+   "fy": 0.45
+  },
+  {
+   "src": "stills/v_s3_safety.jpg",
+   "dur": 6.258,
+   "zoom": 1.0,
+   "zoom_to": 1.1,
+   "fx": 0.5,
+   "fy": 0.42
+  },
+  {
+   "src": "stills/v_s4_smile.jpg",
+   "dur": 4.3,
+   "zoom": 1.0,
+   "zoom_to": 1.1,
+   "fx": 0.5,
+   "fy": 0.42
+  },
+  {
+   "src": "stills/macro_cap.jpg",
+   "dur": 1.892,
+   "zoom": 1.0,
+   "zoom_to": 1.1,
+   "fx": 0.5,
+   "fy": 0.5
+  },
+  {
+   "src": "stills/endcard.jpg",
+   "dur": 2.408,
+   "zoom": 1.0,
+   "zoom_to": 1.1,
+   "fx": 0.5,
+   "fy": 0.5
+  }
+ ],
+ "overlays": [
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "PEN CAP PAINA",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "CHINNA RENDHRAM ENDHUKU?",
+     "color": [
+      255,
+      196,
+      0
+     ]
+    }
+   ],
+   "t0": 0.0,
+   "t1": 7.27,
+   "x": 42,
+   "y": 104,
+   "size": 52,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "pill",
+   "text": "EPPUDAINA AALOCHINCHARA?",
+   "x": 540,
+   "y": 1560,
+   "size": 42,
+   "bg": [
+    245,
+    158,
+    11
+   ],
+   "in": "pop",
+   "fg": [
+    26,
+    26,
+    26
+   ],
+   "t0": 3.806,
+   "t1": 7.27
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "GAALI VELLADANIKI",
+     "color": [
+      255,
+      196,
+      0
+     ]
+    },
+    {
+     "text": "EE CHINNA HOLE HELP",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    }
+   ],
+   "t0": 7.27,
+   "t1": 16.02,
+   "x": 42,
+   "y": 104,
+   "size": 52,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "pill",
+   "text": "AIR VELLADANIKI HELP",
+   "x": 540,
+   "y": 1560,
+   "size": 44,
+   "bg": [
+    22,
+    163,
+    74
+   ],
+   "in": "pop",
+   "t0": 12.982,
+   "t1": 16.02
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "PILLALAKI SAFETY!",
+     "color": [
+      255,
+      196,
+      0
+     ]
+    },
+    {
+     "text": "SPECIAL DESIGN ANDHUKE",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    }
+   ],
+   "t0": 16.02,
+   "t1": 26.45,
+   "x": 42,
+   "y": 104,
+   "size": 52,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "pill",
+   "text": "CHINNA PILLALAKI PROTECTION",
+   "x": 540,
+   "y": 1620,
+   "size": 42,
+   "bg": [
+    2,
+    132,
+    199
+   ],
+   "in": "pop",
+   "t0": 21.262,
+   "t1": 26.45
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "ANDHAM KADHU... SAFETY!",
+     "color": [
+      43,
+      217,
+      107
+     ]
+    }
+   ],
+   "t0": 26.45,
+   "t1": 35.05,
+   "x": 42,
+   "y": 104,
+   "size": 52,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "pill",
+   "text": "FOLLOW CHEYYANDI",
+   "x": 540,
+   "y": 1560,
+   "size": 44,
+   "bg": [
+    2,
+    132,
+    199
+   ],
+   "in": "pop",
+   "t0": 27.482,
+   "t1": 35.05
+  }
+ ],
+ "audio": {
+  "vo": "vo/vo_pen.wav",
+  "vo_offset": 0,
+  "sfx": [
+   {
+    "file": "vo/bed.wav",
+    "t": 0.0,
+    "db": -32
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/pops/pop-large-in.wav",
+    "t": 0.0,
+    "db": -12
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/tones/tone-ding-mid.wav",
+    "t": 3.806,
+    "db": -14
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/whooshes/whoosh-fast-medium.wav",
+    "t": 7.27,
+    "db": -15
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/pops/pop-medium-in.wav",
+    "t": 8.95,
+    "db": -13
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/whooshes/whoosh-fast-medium.wav",
+    "t": 12.73,
+    "db": -15
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/pops/pop-medium-in.wav",
+    "t": 12.982,
+    "db": -13
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/pops/pop-large-in.wav",
+    "t": 16.02,
+    "db": -12
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/whooshes/whoosh-fast-medium.wav",
+    "t": 20.052,
+    "db": -15
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/interface/click-button-medium.wav",
+    "t": 21.262,
+    "db": -14
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/pops/pop-large-in.wav",
+    "t": 26.45,
+    "db": -12
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/pops/pop-medium-in.wav",
+    "t": 27.482,
+    "db": -13
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/logo-stings/sting-airy-long.wav",
+    "t": 32.642,
+    "db": -15
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/notifications/notification-success-ding-ding.wav",
+    "t": 32.814,
+    "db": -15
+   }
+  ]
+ }
+}
