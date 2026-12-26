@@ -26,12 +26,8 @@ reference format. Script below follows the source transcript beat for beat.
 | 11 | So idhi khachithanga enable chesukondi... friends tho share cheyyandi. | VIJAY explaining. Pill: FRIENDS KI SHARE CHEYYANDI |
 | 12 | Ilanti information kosam mana account ni follow avandi. | VIJAY pointing at camera. Pill: FOLLOW CHEYYANDI |
 
-## v2 (lip-sync, from the original video file)
-- Source analysis (user Drive file `1FAmKnIPvZkuMgCHMxUt_mq67prdYpeA1`, 45 s):
-  presenter segments alternate with phone close-ups and 2 graphic inserts
-  (shield graphic ~2 s; hacker WARNING ALERT graphic ~19-21 s).
-- Frontal talking segments (1,3,6,10,11,12 + 2 looking-down) lip-synced with
-  Wav2Lip GAN CPU (Actions 51896929274 test, 51897258882 full) from the same
-  cloned line wavs; graphic inserts generated to match the original's.
-- Edit: make_short_v2.py (14 shots). Final md5 `08152f31ee89993944280743ef57d633`,
-  -14.0 LUFS/TP -1.4. Drive v2 video `15boRjwzy2Hv5oHt6QR9xQ7Nq-67bB8W7`.
+## v3 correction (2026-12-26)
+User rejected the v2 lip-sync version. Lip-sync removed entirely:
+v1 restored as the final (md5 `c7a6516600c61c56c7a6037dad6393a5`),
+Wav2Lip clips/workflows and the assets/lip-sync library deleted
+from the repo. Do not re-add lip-sync to this pipeline.

@@ -3,8 +3,7 @@
 User-supplied tool, "fixed" in the repo (2026-12-25) for the character-replacement
 workflow: take an existing video (e.g. a reference Short), replace its main person
 with the user's character (`../reference-image.png` likeness, in-scene as VIJAY),
-keeping camera, cuts, motion and soundtrack — then lip-sync + cloned VO on top
-(see `../lip-sync/`).
+keeping camera, cuts, motion and soundtrack — then the cloned VO is dubbed on top.
 
 ## `openjutsu-main/` — OpenJutsu (character & object swap for video)
 
@@ -41,13 +40,13 @@ keeping camera, cuts, motion and soundtrack — then lip-sync + cloned VO on top
   OPENJUTSU_PASSWORD), `npm run build`, then `npm run start` (loopback) or
   `npm run start:mobile` (phone access). Windows: `start_openjutsu.bat`.
 
-## Pipeline fit (character-replace + lip-sync workflow)
+## Pipeline fit (character-replace workflow)
 
 1. User gives a source video link/file (e.g. a Short to redo).
 2. Character photo = in-scene VIJAY still from `../reference-image.png` likeness.
 3. OpenJutsu swap on the GPU machine -> replaced-character video (motion,
    cuts and soundtrack preserved).
-4. Dub with the cloned `TechVeta` VO for that script (not a stock voice),
-   then lip-sync the character's mouth to the VO (`../lip-sync/`, 302.AI
-   Talking Photo) and finish with `scripts/build_edit.py` (titles, elements,
-   SFX, -14 LUFS) like every other video.
+4. Dub with the cloned `TechVeta` VO for that script (not a stock voice)
+   and finish with `scripts/build_edit.py` (titles, elements, SFX,
+   -14 LUFS) like every other video. (Lip-sync was tried and removed
+   2026-12-26 at the user's request — do not re-add.)
