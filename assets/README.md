@@ -14,3 +14,4 @@ No generic filler visuals.
 | `voice/` | User's approved reference voice (`reference-voice.wav` + transcript) | Voice clone for EVERY video's VO — see `voice/README.md` |
 | `motion-graphics/` | YouTube-AI-Motion-Graphics boards + EffectCraft studio | Animated boards, titles/intros/transitions rendered to clips for edits — see `motion-graphics/README.md` |
 | `sfx/sfx-kit/` | SFX Kit — 320 CC0 WAV sound effects + metadata | Element-matched sound effects per beat (transitions, pops, hits, money, warnings...) — see `sfx/README.md` |
+| `lip-sync/` | 302.AI AI Talking Photo — lip sync web app (photo + audio -> speaking video) | Talking-head clips: creator still + cloned VO line -> lip-synced shot for `scripts/build_edit.py` — see `lip-sync/README.md` |
