@@ -10,6 +10,7 @@ All videos generated in this workspace go in this `videos/` folder.
 | `youtube-monetization-1000-subs-final.mp4` | 1000 Subs Ki Ad Revenue (9:16 Short, cloned VO, full-video CTA) | `projects/monetization-shorts/flow3d/youtube-monetization-1000-subs-final.mp4` (same copy) |
 | `youtube-monetization-earnings-payment-final.mp4` | Meeke 55% — Earnings + Payment (9:16 Short, cloned VO, full-video CTA) | `projects/monetization-shorts/flow3d/youtube-monetization-earnings-payment-final.mp4` (same copy) |
 | `whatsapp-scam-alert-final.mp4` | WhatsApp Scam Alert Setting ON (9:16 Short remake of youtube.com/shorts/f-Euj2PIK5E — VIJAY in-scene stills + phone mocks, cloned VO, 1:12, md5 `c7a6516600c61c56c7a6037dad6393a5`, -14.0 LUFS) | `projects/whatsapp-scam-alert/flow3d/whatsapp-scam-alert-final.mp4` (same copy) |
+| `pen-cap-hole-final.mp4` | Pen cap paina chinna rendhram endhuku untundhi? (9:16 Short, user exact script 4 scenes, cloned VO, 0:35, md5 `479e6f369b49525f8261dbb5d08750fa`, -14.1 LUFS) | `projects/pen-cap-hole/flow3d/pen-cap-hole-final.mp4` (same copy) |
 
 SEO files live here too as `<topic-slug>-seo.txt` (Shorts SEO: titles,
 description, tags/hashtags; Long SEO: titles, description, tags + chapter
@@ -80,3 +81,14 @@ assets/lip-sync library deleted; docs updated to match). Video restored to
 v1 in GitHub and Drive (md5 `c7a6516600c61c56c7a6037dad6393a5`): Drive v2
 video `15boRjwzy2Hv5oHt6QR9xQ7Nq-67bB8W7` trashed, restored v1 uploaded as
 `1g-nXSlbiKmi82l_CObFga759TuEoLtJP` (26,209,787 B). SEO/thumbnail unchanged.
+
+Pen cap hole Short (2026-12-26): user-supplied exact script (4 Telugu
+dialogues used verbatim, Telugu script) built in the same format — VIJAY
+in-scene stills (reference-image likeness, same costume all scenes) + macro
+pen-cap hole shot + 3D airflow cutaway + TechVeta subscribe end card,
+soft shimmer music bed under the voice, element SFX. VO cloned with the
+TechVeta profile (Actions run 51912749894, seeds 5001+i), noise-cleaned,
+two-pass loudnorm -14.1 LUFS/TP -1.5, 0:35 (natural pace per script rule 12).
+No lip-sync (removed at user's instruction). Drive Shorts trio: video
+`1j8oLRfE4g6ZKVBvFu4OVqItMEbtVpp6Q` (14,775,812 B), SEO
+`1VSly4Vjg_9CZ81j3XzXpsZ41AwnTJveT`, thumb `1qYjz3xu2FLTReUsJ6FSuN6iubGXVXFhn`.
