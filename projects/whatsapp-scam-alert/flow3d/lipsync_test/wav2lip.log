@@ -1,0 +1,18 @@
+Using cpu for inference.
+Number of frames available for inference: 1
+Traceback (most recent call last):
+  File "/home/runner/work/_temp/w2l/inference.py", line 280, in <module>
+    main()
+  File "/home/runner/work/_temp/w2l/inference.py", line 225, in main
+    mel = audio.melspectrogram(wav)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/_temp/w2l/audio.py", line 47, in melspectrogram
+    S = _amp_to_db(_linear_to_mel(np.abs(D))) - hp.ref_level_db
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/_temp/w2l/audio.py", line 95, in _linear_to_mel
+    _mel_basis = _build_mel_basis()
+                 ^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/_temp/w2l/audio.py", line 100, in _build_mel_basis
+    return librosa.filters.mel(hp.sample_rate, hp.n_fft, n_mels=hp.num_mels,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: mel() takes 0 positional arguments but 2 positional arguments (and 3 keyword-only arguments) were given
