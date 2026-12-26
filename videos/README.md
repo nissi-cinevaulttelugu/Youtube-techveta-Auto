@@ -9,7 +9,7 @@ All videos generated in this workspace go in this `videos/` folder.
 | `youtube-monetization-500-subs-final.mp4` | 500 Subs = Money Start? Level 1 (9:16 Short, cloned VO, full-video CTA) | `projects/monetization-shorts/flow3d/youtube-monetization-500-subs-final.mp4` (same copy) |
 | `youtube-monetization-1000-subs-final.mp4` | 1000 Subs Ki Ad Revenue (9:16 Short, cloned VO, full-video CTA) | `projects/monetization-shorts/flow3d/youtube-monetization-1000-subs-final.mp4` (same copy) |
 | `youtube-monetization-earnings-payment-final.mp4` | Meeke 55% — Earnings + Payment (9:16 Short, cloned VO, full-video CTA) | `projects/monetization-shorts/flow3d/youtube-monetization-earnings-payment-final.mp4` (same copy) |
-| `whatsapp-scam-alert-final.mp4` | WhatsApp Scam Alert Setting ON (9:16 Short remake of youtube.com/shorts/f-Euj2PIK5E — VIJAY in-scene stills + phone mocks, cloned VO, 1:12, md5 `c7a6516600c61c56c7a6037dad6393a5`, -14.0 LUFS) | `projects/whatsapp-scam-alert/flow3d/whatsapp-scam-alert-final.mp4` (same copy) |
+| `whatsapp-scam-alert-final.mp4` | WhatsApp Scam Alert Setting ON (9:16 Short remake of youtube.com/shorts/f-Euj2PIK5E — VIJAY lip-sync talking clips + phone mocks + graphic inserts, cloned VO, 1:12, md5 `08152f31ee89993944280743ef57d633` (v2 lip-sync), -14.0 LUFS) | `projects/whatsapp-scam-alert/flow3d/whatsapp-scam-alert-final.mp4` (same copy) |
 
 SEO files live here too as `<topic-slug>-seo.txt` (Shorts SEO: titles,
 description, tags/hashtags; Long SEO: titles, description, tags + chapter
@@ -63,3 +63,13 @@ need a GPU / 302.AI API key respectively, so the character appears as in-scene
 stills (lip-sync-ready). Drive Shorts trio: video `1MKsJU0TZVnx7U2D24f2SKOROofrFR6he`
 (26,209,787 B), SEO `1qox6aNkoA-K3dwIbRaGiiqF4Mx-GwMrV`, thumb
 `1VRbOqneFV2t9IZXFUkPN1gUcdvvtwcH3`.
+
+v2 lip-sync (2026-12-26): user supplied the original video file (Drive
+`1FAmKnIPvZkuMgCHMxUt_mq67prdYpeA1`, 45 s 2160x3840). Its shot structure
+(presenter <-> phone close-ups <-> graphic inserts) is mirrored in the edit.
+Frontal VIJAY segments lip-synced to the cloned VO with Wav2Lip GAN on CPU
+(Actions test 51896929274 + full 51897258882; clips in `lipsync_test/seg01.mp4`,
+`lipsync_full/seg02,03,06,10,11,12.mp4`), shield + hacker graphic inserts at
+the original's insert points. v2 replaces v1 in Drive Shorts (old video
+`1MKsJU0TZVnx7U2D24f2SKOROofrFR6he` trashed; new
+`15boRjwzy2Hv5oHt6QR9xQ7Nq-67bB8W7`, 17,561,352 B); SEO/thumbnail unchanged.

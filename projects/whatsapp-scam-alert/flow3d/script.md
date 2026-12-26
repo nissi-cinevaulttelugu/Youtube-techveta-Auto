@@ -25,3 +25,13 @@ reference format. Script below follows the source transcript beat for beat.
 | 10 | ...WhatsApp meemmalni alert chestundi. | VIJAY confident thumbs-up. Title: WHATSAPP ALERT CHESTUNDI |
 | 11 | So idhi khachithanga enable chesukondi... friends tho share cheyyandi. | VIJAY explaining. Pill: FRIENDS KI SHARE CHEYYANDI |
 | 12 | Ilanti information kosam mana account ni follow avandi. | VIJAY pointing at camera. Pill: FOLLOW CHEYYANDI |
+
+## v2 (lip-sync, from the original video file)
+- Source analysis (user Drive file `1FAmKnIPvZkuMgCHMxUt_mq67prdYpeA1`, 45 s):
+  presenter segments alternate with phone close-ups and 2 graphic inserts
+  (shield graphic ~2 s; hacker WARNING ALERT graphic ~19-21 s).
+- Frontal talking segments (1,3,6,10,11,12 + 2 looking-down) lip-synced with
+  Wav2Lip GAN CPU (Actions 51896929274 test, 51897258882 full) from the same
+  cloned line wavs; graphic inserts generated to match the original's.
+- Edit: make_short_v2.py (14 shots). Final md5 `08152f31ee89993944280743ef57d633`,
+  -14.0 LUFS/TP -1.4. Drive v2 video `15boRjwzy2Hv5oHt6QR9xQ7Nq-67bB8W7`.
