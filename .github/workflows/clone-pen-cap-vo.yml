@@ -64,7 +64,7 @@ jobs:
         run: |
           if [ "$MODE" != "full" ]; then echo "test mode: skipping data-branch push"; exit 0; fi
           VO_DIR="projects/pen-cap-hole/flow3d/vo"
-          BRANCH="vo/whatsapp-scam-clone-${GITHUB_RUN_ID}"
+          BRANCH="vo/pen-cap-clone-${GITHUB_RUN_ID}"
           git config user.name "arena-clone-bot"
           git config user.email "arena-clone-bot@users.noreply.github.com"
           git checkout -B "$BRANCH"
