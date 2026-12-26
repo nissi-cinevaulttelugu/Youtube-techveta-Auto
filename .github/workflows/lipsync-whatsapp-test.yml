@@ -71,6 +71,12 @@ jobs:
           pip install cmake dlib 2>&1 | tail -3 || true
           python -c "import dlib; print('dlib compiled ok')" 2>&1 | tail -2 || true
 
+- name: Patch Wav2Lip audio.py for modern librosa
+        run: |
+          cd "${RUNNER_TEMP}/w2l"
+          sed -i "s/librosa.filters.mel(hp.sample_rate, hp.n_fft,/librosa.filters.mel(sr=hp.sample_rate, n_fft=hp.n_fft,/" audio.py
+          grep -n "filters.mel" audio.py || true
+
       - name: Run Wav2Lip test (seg01)
         id: infer
         continue-on-error: true
