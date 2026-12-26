@@ -1,6 +1,6 @@
 # Lip-sync TEST for the WhatsApp scam alert Short: Wav2Lip (CPU) on one
-# VIJAY still (v_hook_phone.jpg) + cloned line01 audio. If the test clip
-# looks right, a full run lip-syncs the frontal segments.
+# VIJAY still (v_hook_phone.jpg) + cloned line01 audio. Pushes the clip AND
+# the run log to a data branch (always) so failures are debuggable from git.
 # Manual run: Actions tab -> "Lip sync WhatsApp test (Wav2Lip)" -> Run workflow.
 name: Lip sync WhatsApp test (Wav2Lip)
 
@@ -36,7 +36,7 @@ jobs:
       - name: Install system audio tools
         run: |
           sudo apt-get update -qq
-          sudo apt-get install -y -qq ffmpeg libsndfile1 wget
+          sudo apt-get install -y -qq ffmpeg libsndfile1 wget cmake
 
       - name: Install CPU torch
         run: |
@@ -45,20 +45,37 @@ jobs:
 
       - name: Install Wav2Lip deps
         run: |
-          python -m pip install opencv-python-headless librosa scipy tqdm "numpy<2" soundfile
+          python -m pip install opencv-python-headless librosa scipy tqdm "numpy<2" soundfile scikit-image
 
-      - name: Clone Wav2Lip + checkpoint
+      - name: Clone Wav2Lip + checkpoint + import probe
         run: |
-          set -e
+          set -x
           git clone --depth 1 https://github.com/Rudrabha/Wav2Lip.git "${RUNNER_TEMP}/w2l"
           mkdir -p "${RUNNER_TEMP}/w2l/checkpoints"
           wget -q "https://huggingface.co/spaces/wav2lip/wav2lip/resolve/main/checkpoints/wav2lip_gan.pth" -O "${RUNNER_TEMP}/w2l/checkpoints/wav2lip_gan.pth" || \
           wget -q "https://huggingface.co/ruslanmv/avatar-renderer/resolve/main/wav2lip/wav2lip_gan.pth" -O "${RUNNER_TEMP}/w2l/checkpoints/wav2lip_gan.pth"
           ls -lh "${RUNNER_TEMP}/w2l/checkpoints/"
-          ls "${RUNNER_TEMP}/w2l/face_detection/detection/sfd/" | head -5
           test -s "${RUNNER_TEMP}/w2l/checkpoints/wav2lip_gan.pth" && echo checkpoint-ok
+          cd "${RUNNER_TEMP}/w2l"
+          python -c "import inference" 2>&1 | head -20 || true
+          python -c "from face_detection import FaceAlignment; print('face_alignment import ok')" 2>&1 | head -20 || true
+
+      - name: Self-heal dlib if needed
+        run: |
+          cd "${RUNNER_TEMP}/w2l"
+          if python -c "import dlib" 2>/dev/null; then echo "dlib present"; exit 0; fi
+          echo "dlib missing -> trying dlib-bin"
+          pip install dlib-bin 2>&1 | tail -2 || true
+          python -c "import dlib; print('dlib-bin ok')" 2>/dev/null && exit 0 || true
+          echo "dlib-bin failed -> compiling dlib (slow)"
+          pip install cmake dlib 2>&1 | tail -3 || true
+          python -c "import dlib; print('dlib compiled ok')" 2>&1 | tail -2 || true
 
       - name: Run Wav2Lip test (seg01)
+        id: infer
+        continue-on-error: true
+        env:
+          TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD: "1"
         run: |
           set -o pipefail
           cd "${RUNNER_TEMP}/w2l"
@@ -68,23 +85,29 @@ jobs:
             --audio "${GITHUB_WORKSPACE}/projects/whatsapp-scam-alert/flow3d/vo/line01.wav" \
             --outfile "${RUNNER_TEMP}/seg01.mp4" \
             --pads 0 20 0 0 --nosmooth --resize_factor 1 2>&1 | tee "${RUNNER_TEMP}/wav2lip.log"
-          ls -lh "${RUNNER_TEMP}/seg01.mp4"
-          ffprobe -v error -show_entries format=duration -of csv=p=0 "${RUNNER_TEMP}/seg01.mp4" || true
+          ls -lh "${RUNNER_TEMP}/seg01.mp4" || true
 
-      - name: Push test clip to a data branch
-        if: success()
+      - name: Push clip + log to data branch (always)
+        if: always()
         run: |
           BRANCH="lipsync/whatsapp-test-${GITHUB_RUN_ID}"
           DEST="projects/whatsapp-scam-alert/flow3d/lipsync_test"
           mkdir -p "$DEST"
-          cp "${RUNNER_TEMP}/seg01.mp4" "$DEST/seg01.mp4"
+          [ -f "${RUNNER_TEMP}/seg01.mp4" ] && cp "${RUNNER_TEMP}/seg01.mp4" "$DEST/seg01.mp4" || echo "no seg01.mp4 produced"
+          [ -f "${RUNNER_TEMP}/wav2lip.log" ] && tail -400 "${RUNNER_TEMP}/wav2lip.log" > "$DEST/wav2lip.log" || echo "no log" > "$DEST/wav2lip.log"
           git config user.name "arena-lipsync-bot"
           git config user.email "arena-lipsync-bot@users.noreply.github.com"
           git checkout -B "$BRANCH"
-          git add "$DEST/seg01.mp4"
-          git commit -m "Wav2Lip lip-sync test seg01 (run ${GITHUB_RUN_ID})"
-          git push origin "$BRANCH"
+          git add "$DEST"
+          git commit -m "Wav2Lip lip-sync test seg01 clip+log (run ${GITHUB_RUN_ID})" || echo "nothing to commit"
+          git push origin "$BRANCH" || true
           echo "PUSHED_BRANCH=$BRANCH" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Fail if inference failed
+        if: steps.infer.outcome != 'success'
+        run: |
+          echo "Wav2Lip inference failed — see pushed wav2lip.log on branch lipsync/whatsapp-test-${GITHUB_RUN_ID}"
+          exit 1
 
       - name: Upload test clip artifact
         if: always()
