@@ -1,0 +1,98 @@
+# Lip-sync TEST for the WhatsApp scam alert Short: Wav2Lip (CPU) on one
+# VIJAY still (v_hook_phone.jpg) + cloned line01 audio. If the test clip
+# looks right, a full run lip-syncs the frontal segments.
+# Manual run: Actions tab -> "Lip sync WhatsApp test (Wav2Lip)" -> Run workflow.
+name: Lip sync WhatsApp test (Wav2Lip)
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "test = seg01 only"
+        type: choice
+        options: [test]
+        default: test
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  lipsync-test:
+    name: Wav2Lip test seg01 (CPU)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 300
+    steps:
+      - name: Check out source
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: true
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install system audio tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg libsndfile1 wget
+
+      - name: Install CPU torch
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+
+      - name: Install Wav2Lip deps
+        run: |
+          python -m pip install opencv-python-headless librosa scipy tqdm "numpy<2" soundfile
+
+      - name: Clone Wav2Lip + checkpoint
+        run: |
+          set -e
+          git clone --depth 1 https://github.com/Rudrabha/Wav2Lip.git "${RUNNER_TEMP}/w2l"
+          mkdir -p "${RUNNER_TEMP}/w2l/checkpoints"
+          wget -q "https://huggingface.co/spaces/wav2lip/wav2lip/resolve/main/checkpoints/wav2lip_gan.pth" -O "${RUNNER_TEMP}/w2l/checkpoints/wav2lip_gan.pth" || \
+          wget -q "https://huggingface.co/ruslanmv/avatar-renderer/resolve/main/wav2lip/wav2lip_gan.pth" -O "${RUNNER_TEMP}/w2l/checkpoints/wav2lip_gan.pth"
+          ls -lh "${RUNNER_TEMP}/w2l/checkpoints/"
+          ls "${RUNNER_TEMP}/w2l/face_detection/detection/sfd/" | head -5
+          test -s "${RUNNER_TEMP}/w2l/checkpoints/wav2lip_gan.pth" && echo checkpoint-ok
+
+      - name: Run Wav2Lip test (seg01)
+        run: |
+          set -o pipefail
+          cd "${RUNNER_TEMP}/w2l"
+          python inference.py \
+            --checkpoint_path checkpoints/wav2lip_gan.pth \
+            --face "${GITHUB_WORKSPACE}/projects/whatsapp-scam-alert/flow3d/stills/v_hook_phone.jpg" \
+            --audio "${GITHUB_WORKSPACE}/projects/whatsapp-scam-alert/flow3d/vo/line01.wav" \
+            --outfile "${RUNNER_TEMP}/seg01.mp4" \
+            --pads 0 20 0 0 --nosmooth --resize_factor 1 2>&1 | tee "${RUNNER_TEMP}/wav2lip.log"
+          ls -lh "${RUNNER_TEMP}/seg01.mp4"
+          ffprobe -v error -show_entries format=duration -of csv=p=0 "${RUNNER_TEMP}/seg01.mp4" || true
+
+      - name: Push test clip to a data branch
+        if: success()
+        run: |
+          BRANCH="lipsync/whatsapp-test-${GITHUB_RUN_ID}"
+          DEST="projects/whatsapp-scam-alert/flow3d/lipsync_test"
+          mkdir -p "$DEST"
+          cp "${RUNNER_TEMP}/seg01.mp4" "$DEST/seg01.mp4"
+          git config user.name "arena-lipsync-bot"
+          git config user.email "arena-lipsync-bot@users.noreply.github.com"
+          git checkout -B "$BRANCH"
+          git add "$DEST/seg01.mp4"
+          git commit -m "Wav2Lip lip-sync test seg01 (run ${GITHUB_RUN_ID})"
+          git push origin "$BRANCH"
+          echo "PUSHED_BRANCH=$BRANCH" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Upload test clip artifact
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: whatsapp-lipsync-test
+          path: |
+            ${{ runner.temp }}/seg01.mp4
+            ${{ runner.temp }}/wav2lip.log
+          if-no-files-found: warn
+          retention-days: 14
