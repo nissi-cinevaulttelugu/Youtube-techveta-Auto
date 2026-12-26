@@ -9,6 +9,7 @@ All videos generated in this workspace go in this `videos/` folder.
 | `youtube-monetization-500-subs-final.mp4` | 500 Subs = Money Start? Level 1 (9:16 Short, cloned VO, full-video CTA) | `projects/monetization-shorts/flow3d/youtube-monetization-500-subs-final.mp4` (same copy) |
 | `youtube-monetization-1000-subs-final.mp4` | 1000 Subs Ki Ad Revenue (9:16 Short, cloned VO, full-video CTA) | `projects/monetization-shorts/flow3d/youtube-monetization-1000-subs-final.mp4` (same copy) |
 | `youtube-monetization-earnings-payment-final.mp4` | Meeke 55% — Earnings + Payment (9:16 Short, cloned VO, full-video CTA) | `projects/monetization-shorts/flow3d/youtube-monetization-earnings-payment-final.mp4` (same copy) |
+| `whatsapp-scam-alert-final.mp4` | WhatsApp Scam Alert Setting ON (9:16 Short remake of youtube.com/shorts/f-Euj2PIK5E — VIJAY in-scene stills + phone mocks, cloned VO, 1:12, md5 `c7a6516600c61c56c7a6037dad6393a5`, -14.0 LUFS) | `projects/whatsapp-scam-alert/flow3d/whatsapp-scam-alert-final.mp4` (same copy) |
 
 SEO files live here too as `<topic-slug>-seo.txt` (Shorts SEO: titles,
 description, tags/hashtags; Long SEO: titles, description, tags + chapter
@@ -50,3 +51,15 @@ Three monetization Shorts in the same format (9:16, cloned VO reusing the
 long video's per-line recordings + 2 freshly cloned CTA lines, animated
 elements + matched SFX, ends with "LINK ani comment cheyyandi" CTA) added
 to Drive Shorts with SEO + thumbnails; Long folder trio verified.
+
+WhatsApp scam alert Short remake (2026-12-26): user-supplied reference Short
+(youtube.com/shorts/f-Euj2PIK5E, ~45 s) remade in the same format — VIJAY in-scene
+stills (reference-image likeness, mustard tee) + topic-fit phone mocks (Settings >
+Account > Scam Alert ON, scam-warning chat, Continue/Stop), 12 lines cloned with
+the TechVeta profile (Actions run 51887427914, seeds 4001+i), noise-cleaned VO,
+two-pass loudnorm -14.0 LUFS / TP -1.4, 1:12. Same-format note: the source file
+cannot be downloaded in the sandbox and the OpenJutsu swap / 302 lip-sync tools
+need a GPU / 302.AI API key respectively, so the character appears as in-scene
+stills (lip-sync-ready). Drive Shorts trio: video `1MKsJU0TZVnx7U2D24f2SKOROofrFR6he`
+(26,209,787 B), SEO `1qox6aNkoA-K3dwIbRaGiiqF4Mx-GwMrV`, thumb
+`1VRbOqneFV2t9IZXFUkPN1gUcdvvtwcH3`.
