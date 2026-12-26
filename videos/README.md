@@ -9,7 +9,7 @@ All videos generated in this workspace go in this `videos/` folder.
 | `youtube-monetization-500-subs-final.mp4` | 500 Subs = Money Start? Level 1 (9:16 Short, cloned VO, full-video CTA) | `projects/monetization-shorts/flow3d/youtube-monetization-500-subs-final.mp4` (same copy) |
 | `youtube-monetization-1000-subs-final.mp4` | 1000 Subs Ki Ad Revenue (9:16 Short, cloned VO, full-video CTA) | `projects/monetization-shorts/flow3d/youtube-monetization-1000-subs-final.mp4` (same copy) |
 | `youtube-monetization-earnings-payment-final.mp4` | Meeke 55% — Earnings + Payment (9:16 Short, cloned VO, full-video CTA) | `projects/monetization-shorts/flow3d/youtube-monetization-earnings-payment-final.mp4` (same copy) |
-| `whatsapp-scam-alert-final.mp4` | WhatsApp Scam Alert Setting ON (9:16 Short remake of youtube.com/shorts/f-Euj2PIK5E — VIJAY lip-sync talking clips + phone mocks + graphic inserts, cloned VO, 1:12, md5 `08152f31ee89993944280743ef57d633` (v2 lip-sync), -14.0 LUFS) | `projects/whatsapp-scam-alert/flow3d/whatsapp-scam-alert-final.mp4` (same copy) |
+| `whatsapp-scam-alert-final.mp4` | WhatsApp Scam Alert Setting ON (9:16 Short remake of youtube.com/shorts/f-Euj2PIK5E — VIJAY in-scene stills + phone mocks, cloned VO, 1:12, md5 `c7a6516600c61c56c7a6037dad6393a5`, -14.0 LUFS) | `projects/whatsapp-scam-alert/flow3d/whatsapp-scam-alert-final.mp4` (same copy) |
 
 SEO files live here too as `<topic-slug>-seo.txt` (Shorts SEO: titles,
 description, tags/hashtags; Long SEO: titles, description, tags + chapter
@@ -73,3 +73,10 @@ Frontal VIJAY segments lip-synced to the cloned VO with Wav2Lip GAN on CPU
 the original's insert points. v2 replaces v1 in Drive Shorts (old video
 `1MKsJU0TZVnx7U2D24f2SKOROofrFR6he` trashed; new
 `15boRjwzy2Hv5oHt6QR9xQ7Nq-67bB8W7`, 17,561,352 B); SEO/thumbnail unchanged.
+
+v3 correction (2026-12-26): user rejected the lip-sync version — lip-sync
+removed entirely from GitHub (Wav2Lip clips, workflows, v2 edit spec and the
+assets/lip-sync library deleted; docs updated to match). Video restored to
+v1 in GitHub and Drive (md5 `c7a6516600c61c56c7a6037dad6393a5`): Drive v2
+video `15boRjwzy2Hv5oHt6QR9xQ7Nq-67bB8W7` trashed, restored v1 uploaded as
+`1g-nXSlbiKmi82l_CObFga759TuEoLtJP` (26,209,787 B). SEO/thumbnail unchanged.
