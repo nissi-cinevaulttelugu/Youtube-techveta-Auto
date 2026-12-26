@@ -11,6 +11,7 @@ No generic filler visuals.
 | Path | What it is | Used for |
 |---|---|---|
 | `reference-image.png` | User's exact reference image | Creator face/likeness in every video (exact, visible **inside the scene as a character** — never split/overlay; on-screen name exactly **VIJAY** — see `../SKILL.md`) |
+| `character-image.png` | User-supplied character sheet (1213x1297) — front/side/back views, full-body, 5 expressions (Normal/Happy/Surprised/Serious/Thinking), 5 poses (Explaining/Pointing/OK Sign/Thumbs Up/Stop-Hold); character: Presenter, 20s-30s, 5'8", medium build, fair-medium skin, black short hair, trimmed beard, navy blazer + black tee + dark jeans + white sneakers | Additional character image: likeness/expression/gesture source for stills, character swap (`openjutsu/`) and lip-sync (`lip-sync/`) inputs. `reference-image.png` stays the primary exact likeness |
 | `voice/` | User's approved reference voice (`reference-voice.wav` + transcript) | Voice clone for EVERY video's VO — see `voice/README.md` |
 | `motion-graphics/` | YouTube-AI-Motion-Graphics boards + EffectCraft studio | Animated boards, titles/intros/transitions rendered to clips for edits — see `motion-graphics/README.md` |
 | `sfx/sfx-kit/` | SFX Kit — 320 CC0 WAV sound effects + metadata | Element-matched sound effects per beat (transitions, pops, hits, money, warnings...) — see `sfx/README.md` |
