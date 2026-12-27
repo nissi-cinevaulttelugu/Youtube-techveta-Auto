@@ -1,0 +1,6 @@
+s1_line04: best=try2 pen=0.1 OK rms=-15.7 gap=0.04
+long_line56: best=try3 pen=0.2 OK rms=-15.4 gap=0.36
+long_extra14: best=try3 pen=0.0 OK rms=-15.9 gap=0.26
+long_line19: best=try3 pen=0.2 OK rms=-15.4 gap=0.12
+s3_line05: best=try1 pen=0.0 OK rms=-15.9 gap=0.12
+control_line01: best=try3 pen=0.2 OK rms=-15.4 gap=0.26
