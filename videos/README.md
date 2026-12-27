@@ -92,3 +92,20 @@ two-pass loudnorm -14.1 LUFS/TP -1.5, 0:35 (natural pace per script rule 12).
 No lip-sync (removed at user's instruction). Drive Shorts trio: video
 `1j8oLRfE4g6ZKVBvFu4OVqItMEbtVpp6Q` (14,775,812 B), SEO
 `1VSly4Vjg_9CZ81j3XzXpsZ41AwnTJveT`, thumb `1qYjz3xu2FLTReUsJ6FSuN6iubGXVXFhn`.
+
+Monetization 2027 package (2026-12-27): 1 Long (16:9, 7:23, 1920x1080) + 3 Shorts
+(9:16, 61.9s/61.9s/59.8s). Long = 104 cloned TechVeta lines (56 base run
+52040516740 + 48 extras batches 52070229539/52070232544 interleaved per
+vo/seq.json), two-pass loudnorm -14.0 LUFS. Shorts = 17 lines each (base run
+52040519712 + extras run 52049966429), -14 LUFS. Facts verified vs YouTube
+Help (Feb 1 2027: new applicants 1000 subs + 8000 watch hours / 20M Shorts
+views; existing YPP safe, terms accept by Jan 31 2027; pending applications
+officially unclear - video says apply early). Drive Long trio: video
+`1f9Nix8DlR2vZuBMVNxoQKh03b9GFeow7`, SEO `1qAjf4X7d1dnXtjUGobyVcYOw9vJvLnbP`,
+thumb `1toWWWCAbQS8ovyCqaGkjeFQnMqkHz_ev`. Drive Shorts trios: s1 video
+`1ZuiU13KEvsN_N22pry1Jm4ZBWK5VRNEX` SEO `162i5C-T2hWcg9lK8xzYbnWBPsTS5IxnS`
+thumb `10rHufeaH-bIUBjHQJDAaELudWAWSJHCq`; s2 video
+`190A0RAS8XJ3K0ckRkj8dp_QGh6gHQwWN` SEO `1ibdh8ZinXorrc17aSFinv2K1NIwm9Coq`
+thumb `1MfyIYRX_lAn2LjN_GWzavTKgmg_r8KoX`; s3 video
+`1IclByo4R2SkLXceqnfaRII3OO_9SiFux` SEO `1h4Ba3lJG2dnFAwnvQpjsuP1bQtstuL9S`
+thumb `1jJpPRL4QRvtK7AtZWij8z2W7aXZz2IPC`.

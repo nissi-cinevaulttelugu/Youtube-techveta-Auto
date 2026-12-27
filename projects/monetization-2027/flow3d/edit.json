@@ -1,0 +1,4654 @@
+{
+ "out": "final.mp4",
+ "W": 1920,
+ "H": 1080,
+ "fps": 30,
+ "captions": [],
+ "shots": [
+  {
+   "src": "stills16/v_worried.jpg",
+   "dur": 5.11,
+   "zoom": 1.0,
+   "zoom_to": 1.1,
+   "fx": 0.62,
+   "fy": 0.42
+  },
+  {
+   "src": "stills16/v_worried.jpg",
+   "dur": 5.19,
+   "zoom": 1.0,
+   "zoom_to": 1.12,
+   "fx": 0.62,
+   "fy": 0.42
+  },
+  {
+   "src": "stills16/v_worried.jpg",
+   "dur": 5.39,
+   "zoom": 1.0,
+   "zoom_to": 1.16,
+   "fx": 0.62,
+   "fy": 0.42
+  },
+  {
+   "src": "stills16/v_worried.jpg",
+   "dur": 5.63,
+   "zoom": 1.0,
+   "zoom_to": 1.16,
+   "fx": 0.62,
+   "fy": 0.42
+  },
+  {
+   "src": "stills16/v_shocked.jpg",
+   "dur": 3.79,
+   "zoom": 1.0,
+   "zoom_to": 1.1,
+   "fx": 0.62,
+   "fy": 0.42
+  },
+  {
+   "src": "stills16/v_scratch.jpg",
+   "dur": 5.39,
+   "zoom": 1.0,
+   "zoom_to": 1.1,
+   "fx": 0.62,
+   "fy": 0.42
+  },
+  {
+   "src": "stills16/v_scratch.jpg",
+   "dur": 4.87,
+   "zoom": 1.0,
+   "zoom_to": 1.14,
+   "fx": 0.62,
+   "fy": 0.42
+  },
+  {
+   "src": "stills/s04_stage_point.jpg",
+   "dur": 3.47,
+   "zoom": 1.0,
+   "zoom_to": 1.12,
+   "fx": 0.62,
+   "fy": 0.42
+  },
+  {
+   "src": "stills16/v_explain.jpg",
+   "dur": 5.07,
+   "zoom": 1.0,
+   "zoom_to": 1.1,
+   "fx": 0.62,
+   "fy": 0.42
+  },
+  {
+   "src": "stills16/v_explain.jpg",
+   "dur": 4.79,
+   "zoom": 1.0,
+   "zoom_to": 1.14,
+   "fx": 0.62,
+   "fy": 0.42
+  },
+  {
+   "src": "boards/board_rules.jpg",
+   "dur": 2.71,
+   "zoom": 1.0,
+   "zoom_to": 1.02
+  },
+  {
+   "src": "boards/board_rules.jpg",
+   "dur": 5.11,
+   "zoom": 1.0,
+   "zoom_to": 1.02
+  },
+  {
+   "src": "boards/board_rules.jpg",
+   "dur": 6.31,
+   "zoom": 1.0,
+   "zoom_to": 1.06
+  },
+  {
+   "src": "boards/board_rules.jpg",
+   "dur": 3.51,
+   "zoom": 1.0,
+   "zoom_to": 1.03
+  },
+  {
+   "src": "boards/board_rules.jpg",
+   "dur": 5.91,
+   "zoom": 1.0,
+   "zoom_to": 1.07
+  },
+  {
+   "src": "stills16/v_shocked.jpg",
+   "dur": 3.31,
+   "zoom": 1.0,
+   "zoom_to": 1.12,
+   "fx": 0.62,
+   "fy": 0.42
+  },
+  {
+   "src": "stills16/v_shocked.jpg",
+   "dur": 5.71,
+   "zoom": 1.0,
+   "zoom_to": 1.16,
+   "fx": 0.62,
+   "fy": 0.42
+  },
+  {
+   "src": "boards/board_rules.jpg",
+   "dur": 4.91,
+   "zoom": 1.0,
+   "zoom_to": 1.02
+  },
+  {
+   "src": "stills/s02_stage_neutral.jpg",
+   "dur": 3.15,
+   "zoom": 1.0,
+   "zoom_to": 1.12,
+   "fx": 0.62,
+   "fy": 0.42
+  },
+  {
+   "src": "stills/s02_stage_neutral.jpg",
+   "dur": 4.79,
+   "zoom": 1.0,
+   "zoom_to": 1.16,
+   "fx": 0.62,
+   "fy": 0.42
+  },
+  {
+   "src": "stills16/v_thumbsup.jpg",
+   "dur": 3.43,
+   "zoom": 1.0,
+   "zoom_to": 1.1,
+   "fx": 0.62,
+   "fy": 0.42
+  },
+  {
+   "src": "stills16/v_explain.jpg",
+   "dur": 4.83,
+   "zoom": 1.0,
+   "zoom_to": 1.1,
+   "fx": 0.62,
+   "fy": 0.42
+  },
+  {
+   "src": "stills16/v_explain.jpg",
+   "dur": 5.67,
+   "zoom": 1.0,
+   "zoom_to": 1.14,
+   "fx": 0.62,
+   "fy": 0.42
+  },
+  {
+   "src": "boards/board_gap.jpg",
+   "dur": 2.75,
+   "zoom": 1.0,
+   "zoom_to": 1.02
+  },
+  {
+   "src": "boards/board_gap.jpg",
+   "dur": 4.03,
+   "zoom": 1.0,
+   "zoom_to": 1.06
+  },
+  {
+   "src": "boards/board_gap.jpg",
+   "dur": 4.07,
+   "zoom": 1.0,
+   "zoom_to": 1.02
+  },
+  {
+   "src": "boards/board_gap.jpg",
+   "dur": 4.87,
+   "zoom": 1.0,
+   "zoom_to": 1.06
+  },
+  {
+   "src": "boards/board_gap.jpg",
+   "dur": 5.51,
+   "zoom": 1.0,
+   "zoom_to": 1.03
+  },
+  {
+   "src": "boards/board_numbers.jpg",
+   "dur": 4.39,
+   "zoom": 1.0,
+   "zoom_to": 1.02
+  },
+  {
+   "src": "boards/board_numbers.jpg",
+   "dur": 4.91,
+   "zoom": 1.0,
+   "zoom_to": 1.06
+  },
+  {
+   "src": "boards/board_numbers.jpg",
+   "dur": 4.87,
+   "zoom": 1.0,
+   "zoom_to": 1.02
+  },
+  {
+   "src": "boards/board_numbers.jpg",
+   "dur": 6.51,
+   "zoom": 1.0,
+   "zoom_to": 1.06
+  },
+  {
+   "src": "boards/board_numbers.jpg",
+   "dur": 5.19,
+   "zoom": 1.0,
+   "zoom_to": 1.03
+  },
+  {
+   "src": "boards/board_numbers.jpg",
+   "dur": 4.99,
+   "zoom": 1.0,
+   "zoom_to": 1.07
+  },
+  {
+   "src": "stills16/v_shocked.jpg",
+   "dur": 4.95,
+   "zoom": 1.0,
+   "zoom_to": 1.12,
+   "fx": 0.62,
+   "fy": 0.42
+  },
+  {
+   "src": "stills16/v_shocked.jpg",
+   "dur": 3.59,
+   "zoom": 1.0,
+   "zoom_to": 1.16,
+   "fx": 0.62,
+   "fy": 0.42
+  },
+  {
+   "src": "stills16/v_scratch.jpg",
+   "dur": 3.67,
+   "zoom": 1.0,
+   "zoom_to": 1.1,
+   "fx": 0.62,
+   "fy": 0.42
+  },
+  {
+   "src": "stills16/v_scratch.jpg",
+   "dur": 4.31,
+   "zoom": 1.0,
+   "zoom_to": 1.14,
+   "fx": 0.62,
+   "fy": 0.42
+  },
+  {
+   "src": "stills/s01_desk_point.jpg",
+   "dur": 2.63,
+   "zoom": 1.0,
+   "zoom_to": 1.12,
+   "fx": 0.62,
+   "fy": 0.42
+  },
+  {
+   "src": "stills/s01_desk_point.jpg",
+   "dur": 4.79,
+   "zoom": 1.0,
+   "zoom_to": 1.16,
+   "fx": 0.62,
+   "fy": 0.42
+  },
+  {
+   "src": "stills16/v_explain.jpg",
+   "dur": 4.59,
+   "zoom": 1.0,
+   "zoom_to": 1.1,
+   "fx": 0.62,
+   "fy": 0.42
+  },
+  {
+   "src": "stills16/v_explain.jpg",
+   "dur": 4.87,
+   "zoom": 1.0,
+   "zoom_to": 1.14,
+   "fx": 0.62,
+   "fy": 0.42
+  },
+  {
+   "src": "stills/s01_desk_point.jpg",
+   "dur": 4.03,
+   "zoom": 1.0,
+   "zoom_to": 1.12,
+   "fx": 0.62,
+   "fy": 0.42
+  },
+  {
+   "src": "stills/s01_desk_point.jpg",
+   "dur": 4.31,
+   "zoom": 1.0,
+   "zoom_to": 1.16,
+   "fx": 0.62,
+   "fy": 0.42
+  },
+  {
+   "src": "stills/s04_stage_point.jpg",
+   "dur": 3.35,
+   "zoom": 1.0,
+   "zoom_to": 1.12,
+   "fx": 0.62,
+   "fy": 0.42
+  },
+  {
+   "src": "stills/s04_stage_point.jpg",
+   "dur": 3.87,
+   "zoom": 1.0,
+   "zoom_to": 1.16,
+   "fx": 0.62,
+   "fy": 0.42
+  },
+  {
+   "src": "stills16/v_thumbsup.jpg",
+   "dur": 4.15,
+   "zoom": 1.0,
+   "zoom_to": 1.1,
+   "fx": 0.62,
+   "fy": 0.42
+  },
+  {
+   "src": "stills16/v_thumbsup.jpg",
+   "dur": 4.75,
+   "zoom": 1.0,
+   "zoom_to": 1.14,
+   "fx": 0.62,
+   "fy": 0.42
+  },
+  {
+   "src": "stills16/v_shocked.jpg",
+   "dur": 3.79,
+   "zoom": 1.0,
+   "zoom_to": 1.12,
+   "fx": 0.62,
+   "fy": 0.42
+  },
+  {
+   "src": "stills16/v_shocked.jpg",
+   "dur": 5.67,
+   "zoom": 1.0,
+   "zoom_to": 1.16,
+   "fx": 0.62,
+   "fy": 0.42
+  },
+  {
+   "src": "boards/board_playlist.jpg",
+   "dur": 3.19,
+   "zoom": 1.0,
+   "zoom_to": 1.02
+  },
+  {
+   "src": "boards/board_playlist.jpg",
+   "dur": 4.55,
+   "zoom": 1.0,
+   "zoom_to": 1.06
+  },
+  {
+   "src": "boards/board_playlist.jpg",
+   "dur": 3.75,
+   "zoom": 1.0,
+   "zoom_to": 1.02
+  },
+  {
+   "src": "boards/board_playlist.jpg",
+   "dur": 4.03,
+   "zoom": 1.0,
+   "zoom_to": 1.06
+  },
+  {
+   "src": "boards/board_playlist.jpg",
+   "dur": 4.31,
+   "zoom": 1.0,
+   "zoom_to": 1.03
+  },
+  {
+   "src": "boards/board_playlist.jpg",
+   "dur": 5.71,
+   "zoom": 1.0,
+   "zoom_to": 1.07
+  },
+  {
+   "src": "boards/board_playlist.jpg",
+   "dur": 4.35,
+   "zoom": 1.0,
+   "zoom_to": 1.03
+  },
+  {
+   "src": "boards/board_playlist.jpg",
+   "dur": 4.99,
+   "zoom": 1.0,
+   "zoom_to": 1.07
+  },
+  {
+   "src": "stills16/v_point.jpg",
+   "dur": 3.07,
+   "zoom": 1.0,
+   "zoom_to": 1.12,
+   "fx": 0.62,
+   "fy": 0.42
+  },
+  {
+   "src": "stills16/v_point.jpg",
+   "dur": 4.71,
+   "zoom": 1.0,
+   "zoom_to": 1.16,
+   "fx": 0.62,
+   "fy": 0.42
+  },
+  {
+   "src": "boards/board_live.jpg",
+   "dur": 2.75,
+   "zoom": 1.0,
+   "zoom_to": 1.02
+  },
+  {
+   "src": "boards/board_live.jpg",
+   "dur": 3.91,
+   "zoom": 1.0,
+   "zoom_to": 1.06
+  },
+  {
+   "src": "boards/board_live.jpg",
+   "dur": 3.87,
+   "zoom": 1.0,
+   "zoom_to": 1.02
+  },
+  {
+   "src": "boards/board_live.jpg",
+   "dur": 5.59,
+   "zoom": 1.0,
+   "zoom_to": 1.06
+  },
+  {
+   "src": "boards/board_live.jpg",
+   "dur": 3.19,
+   "zoom": 1.0,
+   "zoom_to": 1.03
+  },
+  {
+   "src": "boards/board_live.jpg",
+   "dur": 4.07,
+   "zoom": 1.0,
+   "zoom_to": 1.07
+  },
+  {
+   "src": "stills16/v_explain.jpg",
+   "dur": 4.71,
+   "zoom": 1.0,
+   "zoom_to": 1.1,
+   "fx": 0.62,
+   "fy": 0.42
+  },
+  {
+   "src": "stills16/v_explain.jpg",
+   "dur": 4.99,
+   "zoom": 1.0,
+   "zoom_to": 1.14,
+   "fx": 0.62,
+   "fy": 0.42
+  },
+  {
+   "src": "boards/board_analytics.jpg",
+   "dur": 3.19,
+   "zoom": 1.0,
+   "zoom_to": 1.02
+  },
+  {
+   "src": "boards/board_analytics.jpg",
+   "dur": 3.91,
+   "zoom": 1.0,
+   "zoom_to": 1.06
+  },
+  {
+   "src": "boards/board_analytics.jpg",
+   "dur": 3.15,
+   "zoom": 1.0,
+   "zoom_to": 1.02
+  },
+  {
+   "src": "boards/board_analytics.jpg",
+   "dur": 4.23,
+   "zoom": 1.0,
+   "zoom_to": 1.06
+  },
+  {
+   "src": "boards/board_analytics.jpg",
+   "dur": 3.59,
+   "zoom": 1.0,
+   "zoom_to": 1.03
+  },
+  {
+   "src": "boards/board_analytics.jpg",
+   "dur": 4.95,
+   "zoom": 1.0,
+   "zoom_to": 1.07
+  },
+  {
+   "src": "boards/board_analytics.jpg",
+   "dur": 3.35,
+   "zoom": 1.0,
+   "zoom_to": 1.03
+  },
+  {
+   "src": "boards/board_analytics.jpg",
+   "dur": 4.59,
+   "zoom": 1.0,
+   "zoom_to": 1.07
+  },
+  {
+   "src": "stills16/v_point.jpg",
+   "dur": 4.15,
+   "zoom": 1.0,
+   "zoom_to": 1.12,
+   "fx": 0.62,
+   "fy": 0.42
+  },
+  {
+   "src": "stills16/v_point.jpg",
+   "dur": 4.71,
+   "zoom": 1.0,
+   "zoom_to": 1.16,
+   "fx": 0.62,
+   "fy": 0.42
+  },
+  {
+   "src": "stills/s01_desk_point.jpg",
+   "dur": 4.03,
+   "zoom": 1.0,
+   "zoom_to": 1.12,
+   "fx": 0.62,
+   "fy": 0.42
+  },
+  {
+   "src": "stills/s01_desk_point.jpg",
+   "dur": 4.91,
+   "zoom": 1.0,
+   "zoom_to": 1.16,
+   "fx": 0.62,
+   "fy": 0.42
+  },
+  {
+   "src": "boards/board_mistakes.jpg",
+   "dur": 2.59,
+   "zoom": 1.0,
+   "zoom_to": 1.02
+  },
+  {
+   "src": "boards/board_mistakes.jpg",
+   "dur": 3.75,
+   "zoom": 1.0,
+   "zoom_to": 1.06
+  },
+  {
+   "src": "boards/board_mistakes.jpg",
+   "dur": 3.51,
+   "zoom": 1.0,
+   "zoom_to": 1.02
+  },
+  {
+   "src": "boards/board_mistakes.jpg",
+   "dur": 5.19,
+   "zoom": 1.0,
+   "zoom_to": 1.06
+  },
+  {
+   "src": "boards/board_mistakes.jpg",
+   "dur": 2.83,
+   "zoom": 1.0,
+   "zoom_to": 1.03
+  },
+  {
+   "src": "boards/board_mistakes.jpg",
+   "dur": 4.03,
+   "zoom": 1.0,
+   "zoom_to": 1.07
+  },
+  {
+   "src": "boards/board_mistakes.jpg",
+   "dur": 3.19,
+   "zoom": 1.0,
+   "zoom_to": 1.03
+  },
+  {
+   "src": "boards/board_mistakes.jpg",
+   "dur": 4.27,
+   "zoom": 1.0,
+   "zoom_to": 1.07
+  },
+  {
+   "src": "stills16/v_worried.jpg",
+   "dur": 3.71,
+   "zoom": 1.0,
+   "zoom_to": 1.12,
+   "fx": 0.62,
+   "fy": 0.42
+  },
+  {
+   "src": "stills16/v_worried.jpg",
+   "dur": 3.63,
+   "zoom": 1.0,
+   "zoom_to": 1.16,
+   "fx": 0.62,
+   "fy": 0.42
+  },
+  {
+   "src": "boards/board_apply.jpg",
+   "dur": 3.63,
+   "zoom": 1.0,
+   "zoom_to": 1.02
+  },
+  {
+   "src": "boards/board_apply.jpg",
+   "dur": 4.15,
+   "zoom": 1.0,
+   "zoom_to": 1.06
+  },
+  {
+   "src": "boards/board_apply.jpg",
+   "dur": 3.15,
+   "zoom": 1.0,
+   "zoom_to": 1.02
+  },
+  {
+   "src": "boards/board_apply.jpg",
+   "dur": 5.31,
+   "zoom": 1.0,
+   "zoom_to": 1.06
+  },
+  {
+   "src": "boards/board_apply.jpg",
+   "dur": 3.91,
+   "zoom": 1.0,
+   "zoom_to": 1.03
+  },
+  {
+   "src": "boards/board_apply.jpg",
+   "dur": 3.43,
+   "zoom": 1.0,
+   "zoom_to": 1.07
+  },
+  {
+   "src": "boards/board_apply.jpg",
+   "dur": 3.07,
+   "zoom": 1.0,
+   "zoom_to": 1.03
+  },
+  {
+   "src": "boards/board_apply.jpg",
+   "dur": 4.19,
+   "zoom": 1.0,
+   "zoom_to": 1.07
+  },
+  {
+   "src": "stills16/v_scratch.jpg",
+   "dur": 4.83,
+   "zoom": 1.0,
+   "zoom_to": 1.1,
+   "fx": 0.62,
+   "fy": 0.42
+  },
+  {
+   "src": "stills16/v_scratch.jpg",
+   "dur": 4.59,
+   "zoom": 1.0,
+   "zoom_to": 1.14,
+   "fx": 0.62,
+   "fy": 0.42
+  },
+  {
+   "src": "stills16/v_thumbsup.jpg",
+   "dur": 2.83,
+   "zoom": 1.0,
+   "zoom_to": 1.1,
+   "fx": 0.62,
+   "fy": 0.42
+  },
+  {
+   "src": "stills16/v_thumbsup.jpg",
+   "dur": 3.75,
+   "zoom": 1.0,
+   "zoom_to": 1.14,
+   "fx": 0.62,
+   "fy": 0.42
+  },
+  {
+   "src": "stills16/v_point.jpg",
+   "dur": 3.19,
+   "zoom": 1.0,
+   "zoom_to": 1.12,
+   "fx": 0.62,
+   "fy": 0.42
+  },
+  {
+   "src": "stills16/v_point.jpg",
+   "dur": 4.44,
+   "zoom": 1.0,
+   "zoom_to": 1.12,
+   "fx": 0.62,
+   "fy": 0.42
+  }
+ ],
+ "overlays": [
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "FEB 1, 2027 NUNDI",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "8000 WATCH HOURS!",
+     "color": [
+      255,
+      43,
+      43
+     ]
+    }
+   ],
+   "t0": 0.0,
+   "t1": 5.11,
+   "x": 56,
+   "y": 108,
+   "size": 58,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "question",
+   "size": 170,
+   "x": 1700,
+   "y": 320,
+   "in": "pop",
+   "bob": true,
+   "t0": 0.3,
+   "t1": 5.11
+  },
+  {
+   "type": "counter",
+   "to": 8000,
+   "label": "WATCH HOURS",
+   "suffix": "",
+   "color": [
+    255,
+    43,
+    43
+   ],
+   "size": 104,
+   "x": 1420,
+   "y": 560,
+   "delay": 0.0,
+   "count_dur": 1.3,
+   "in": "fade",
+   "t0": 0.9,
+   "t1": 5.11
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "KOTTHA VALLAKI",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "4000 KAADU... 8000!",
+     "color": [
+      255,
+      43,
+      43
+     ]
+    }
+   ],
+   "t0": 5.11,
+   "t1": 10.3,
+   "x": 56,
+   "y": 108,
+   "size": 58,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "pill",
+   "text": "4000 → 8000 DOUBLE!",
+   "x": 1420,
+   "y": 430,
+   "size": 52,
+   "bg": [
+    220,
+    38,
+    38
+   ],
+   "in": "pop",
+   "t0": 5.41,
+   "t1": 10.3
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "FEB 1 TARVATHA",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "TARGET INKA PEDDHA!",
+     "color": [
+      255,
+      140,
+      0
+     ]
+    }
+   ],
+   "t0": 10.3,
+   "t1": 15.69,
+   "x": 56,
+   "y": 108,
+   "size": 58,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "ALERT GA UNDANDI",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "CHANCE MISS AVVADDU!",
+     "color": [
+      255,
+      43,
+      43
+     ]
+    }
+   ],
+   "t0": 15.69,
+   "t1": 21.32,
+   "x": 56,
+   "y": 108,
+   "size": 58,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "1000 SUBSCRIBERS",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "COMPULSORY!",
+     "color": [
+      255,
+      196,
+      0
+     ]
+    }
+   ],
+   "t0": 21.32,
+   "t1": 25.11,
+   "x": 56,
+   "y": 108,
+   "size": 58,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "counter",
+   "to": 1000,
+   "label": "SUBSCRIBERS",
+   "suffix": "",
+   "color": [
+    255,
+    196,
+    0
+   ],
+   "size": 100,
+   "x": 1420,
+   "y": 430,
+   "delay": 0.0,
+   "count_dur": 1.3,
+   "in": "fade",
+   "t0": 21.62,
+   "t1": 25.11
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "KAANI OKKA TWIST...",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "JAN 31 LOPU APPLY!",
+     "color": [
+      41,
+      182,
+      246
+     ]
+    }
+   ],
+   "t0": 25.11,
+   "t1": 30.5,
+   "x": 56,
+   "y": 108,
+   "size": 58,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "pill",
+   "text": "TWIST!",
+   "x": 1420,
+   "y": 430,
+   "size": 56,
+   "bg": [
+    2,
+    132,
+    199
+   ],
+   "in": "pop",
+   "t0": 25.41,
+   "t1": 30.5
+  },
+  {
+   "type": "pill",
+   "text": "JAN 31 LOPU APPLY = OLD RULE",
+   "x": 1420,
+   "y": 600,
+   "size": 44,
+   "bg": [
+    245,
+    158,
+    11
+   ],
+   "in": "pop",
+   "fg": [
+    26,
+    26,
+    26
+   ],
+   "t0": 26.21,
+   "t1": 30.5
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "SMART DECISION",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "RACE KADHU!",
+     "color": [
+      41,
+      182,
+      246
+     ]
+    }
+   ],
+   "t0": 30.5,
+   "t1": 35.37,
+   "x": 56,
+   "y": 108,
+   "size": 58,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "35 DAYS",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "GOLDEN CHANCE!",
+     "color": [
+      255,
+      196,
+      0
+     ]
+    }
+   ],
+   "t0": 35.37,
+   "t1": 38.84,
+   "x": 56,
+   "y": 108,
+   "size": 58,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "counter",
+   "to": 35,
+   "label": "DAYS LEFT",
+   "suffix": "",
+   "color": [
+    255,
+    196,
+    0
+   ],
+   "size": 100,
+   "x": 1420,
+   "y": 430,
+   "delay": 0.0,
+   "count_dur": 1.3,
+   "in": "fade",
+   "t0": 35.67,
+   "t1": 38.84
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "EE VIDEO LO",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "GAP LEKKA + DAILY PLAN",
+     "color": [
+      255,
+      196,
+      0
+     ]
+    }
+   ],
+   "t0": 38.84,
+   "t1": 43.91,
+   "x": 56,
+   "y": 108,
+   "size": 58,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "checklist",
+   "items": [
+    "GAP LEKKA",
+    "DAILY PLAN",
+    "APPLY STEPS"
+   ],
+   "x": 1420,
+   "y": 560,
+   "w": 800,
+   "size": 44,
+   "delay": 0.0,
+   "stagger": 0.6,
+   "in": "fade",
+   "t0": 39.04,
+   "t1": 43.91
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "LAST LO",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "DAILY PLAN TABLE!",
+     "color": [
+      255,
+      196,
+      0
+     ]
+    }
+   ],
+   "t0": 43.91,
+   "t1": 48.7,
+   "x": 56,
+   "y": 108,
+   "size": 58,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "IPPUDU RULE",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "CURRENT RULE",
+     "color": [
+      41,
+      182,
+      246
+     ]
+    }
+   ],
+   "t0": 48.7,
+   "t1": 51.41,
+   "x": 56,
+   "y": 108,
+   "size": 58,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "IPPUDU KAVALI",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "1000 + 4000 HRS",
+     "color": [
+      43,
+      217,
+      107
+     ]
+    }
+   ],
+   "t0": 51.41,
+   "t1": 56.52,
+   "x": 56,
+   "y": 108,
+   "size": 58,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "4000 HOURS ANTE",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "240000 MINUTES!",
+     "color": [
+      41,
+      182,
+      246
+     ]
+    }
+   ],
+   "t0": 56.52,
+   "t1": 62.83,
+   "x": 56,
+   "y": 108,
+   "size": 58,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "LEDA OPTION",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "10M SHORTS VIEWS",
+     "color": [
+      43,
+      217,
+      107
+     ]
+    }
+   ],
+   "t0": 62.83,
+   "t1": 66.34,
+   "x": 56,
+   "y": 108,
+   "size": 58,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "SHORTS PATH",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "VERE UNDI!",
+     "color": [
+      41,
+      182,
+      246
+     ]
+    }
+   ],
+   "t0": 66.34,
+   "t1": 72.25,
+   "x": 56,
+   "y": 108,
+   "size": 58,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "FEB 1 NUNDI",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "DOUBLE RULE!",
+     "color": [
+      255,
+      140,
+      0
+     ]
+    }
+   ],
+   "t0": 72.25,
+   "t1": 75.56,
+   "x": 56,
+   "y": 108,
+   "size": 58,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "x",
+   "size": 170,
+   "x": 1290,
+   "y": 430,
+   "in": "pop",
+   "t0": 72.55,
+   "t1": 75.56
+  },
+  {
+   "type": "pill",
+   "text": "DOUBLE!",
+   "x": 1560,
+   "y": 430,
+   "size": 56,
+   "bg": [
+    220,
+    38,
+    38
+   ],
+   "in": "pop",
+   "t0": 72.55,
+   "t1": 75.56
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "DOUBLE PLAN",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "KAVALI IPPUDE!",
+     "color": [
+      255,
+      140,
+      0
+     ]
+    }
+   ],
+   "t0": 75.56,
+   "t1": 81.27,
+   "x": 56,
+   "y": 108,
+   "size": 58,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "KOTTHA RULE",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "8000 HRS / 20M VIEWS",
+     "color": [
+      255,
+      43,
+      43
+     ]
+    }
+   ],
+   "t0": 81.27,
+   "t1": 86.18,
+   "x": 56,
+   "y": 108,
+   "size": 58,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "SUBSCRIBERS MATHRAM",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "1000 EH — MARALEDU",
+     "color": [
+      255,
+      196,
+      0
+     ]
+    }
+   ],
+   "t0": 86.18,
+   "t1": 89.33,
+   "x": 56,
+   "y": 108,
+   "size": 58,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "SUBS PERIGINA",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "HOURS LEKUNTE NO!",
+     "color": [
+      255,
+      43,
+      43
+     ]
+    }
+   ],
+   "t0": 89.33,
+   "t1": 94.12,
+   "x": 56,
+   "y": 108,
+   "size": 58,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "ALREADY YPP?",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "STATUS SAFE!",
+     "color": [
+      43,
+      217,
+      107
+     ]
+    }
+   ],
+   "t0": 94.12,
+   "t1": 97.55,
+   "x": 56,
+   "y": 108,
+   "size": 58,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "pill",
+   "text": "YPP STATUS SAFE",
+   "x": 1420,
+   "y": 430,
+   "size": 52,
+   "bg": [
+    22,
+    163,
+    74
+   ],
+   "in": "pop",
+   "t0": 94.42,
+   "t1": 97.55
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "KANI GURTHU",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "JAN 31 LOPU TERMS ACCEPT",
+     "color": [
+      255,
+      140,
+      0
+     ]
+    }
+   ],
+   "t0": 97.55,
+   "t1": 102.38,
+   "x": 56,
+   "y": 108,
+   "size": 58,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "TERMS MARCHIPOTHE",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "EARNINGS PAUSE!",
+     "color": [
+      255,
+      140,
+      0
+     ]
+    }
+   ],
+   "t0": 102.38,
+   "t1": 108.05,
+   "x": 56,
+   "y": 108,
+   "size": 58,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "GAP LEKKA",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "MEE GAP ENTHA?",
+     "color": [
+      255,
+      196,
+      0
+     ]
+    }
+   ],
+   "t0": 108.05,
+   "t1": 110.8,
+   "x": 56,
+   "y": 108,
+   "size": 58,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "LEKKA TELIYAKA",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "TIME WASTE!",
+     "color": [
+      255,
+      43,
+      43
+     ]
+    }
+   ],
+   "t0": 110.8,
+   "t1": 114.83,
+   "x": 56,
+   "y": 108,
+   "size": 58,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "FORMULA",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "4000 − CURRENT HOURS",
+     "color": [
+      41,
+      182,
+      246
+     ]
+    }
+   ],
+   "t0": 114.83,
+   "t1": 118.9,
+   "x": 56,
+   "y": 108,
+   "size": 58,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "EARN TAB LO",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "EXACT HOURS!",
+     "color": [
+      43,
+      217,
+      107
+     ]
+    }
+   ],
+   "t0": 118.9,
+   "t1": 123.77,
+   "x": 56,
+   "y": 108,
+   "size": 58,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "MIGILINA ROJULU",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "35 DAYS MATRA ME",
+     "color": [
+      255,
+      196,
+      0
+     ]
+    }
+   ],
+   "t0": 123.77,
+   "t1": 129.28,
+   "x": 56,
+   "y": 108,
+   "size": 58,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "EXAMPLE",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "3000 UNTE → GAP 1000",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    }
+   ],
+   "t0": 129.28,
+   "t1": 133.67,
+   "x": 56,
+   "y": 108,
+   "size": 58,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "counter",
+   "to": 1000,
+   "label": "GAP HOURS",
+   "suffix": "",
+   "color": [
+    255,
+    255,
+    255
+   ],
+   "size": 100,
+   "x": 1420,
+   "y": 430,
+   "delay": 0.0,
+   "count_dur": 1.3,
+   "in": "fade",
+   "t0": 129.58,
+   "t1": 133.67
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "2000 UNTE",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "GAP 2000 — 57/DAY",
+     "color": [
+      255,
+      196,
+      0
+     ]
+    }
+   ],
+   "t0": 133.67,
+   "t1": 138.58,
+   "x": 56,
+   "y": 108,
+   "size": 58,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "PER DAY",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "29 HOURS / DAY",
+     "color": [
+      43,
+      217,
+      107
+     ]
+    }
+   ],
+   "t0": 138.58,
+   "t1": 143.45,
+   "x": 56,
+   "y": 108,
+   "size": 58,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "counter",
+   "to": 29,
+   "label": "HOURS / DAY",
+   "suffix": "",
+   "color": [
+    43,
+    217,
+    107
+   ],
+   "size": 100,
+   "x": 1420,
+   "y": 430,
+   "delay": 0.0,
+   "count_dur": 1.3,
+   "in": "fade",
+   "t0": 138.88,
+   "t1": 143.45
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "174 VIEWERS",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "10 MIN CHUSTHE!",
+     "color": [
+      43,
+      217,
+      107
+     ]
+    }
+   ],
+   "t0": 143.45,
+   "t1": 149.96,
+   "x": 56,
+   "y": 108,
+   "size": 58,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "EXAMPLE 2",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "14 HOURS / DAY",
+     "color": [
+      41,
+      182,
+      246
+     ]
+    }
+   ],
+   "t0": 149.96,
+   "t1": 155.15,
+   "x": 56,
+   "y": 108,
+   "size": 58,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "counter",
+   "to": 14,
+   "label": "HOURS / DAY",
+   "suffix": "",
+   "color": [
+    41,
+    182,
+    246
+   ],
+   "size": 100,
+   "x": 1420,
+   "y": 430,
+   "delay": 0.0,
+   "count_dur": 1.3,
+   "in": "fade",
+   "t0": 150.26,
+   "t1": 155.15
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "CHINNA GAP",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "10–15 HRS TARGET",
+     "color": [
+      41,
+      182,
+      246
+     ]
+    }
+   ],
+   "t0": 155.15,
+   "t1": 160.14,
+   "x": 56,
+   "y": 108,
+   "size": 58,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "ZERO NUNDI?",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "114 HRS/DAY — KASHTAM!",
+     "color": [
+      255,
+      43,
+      43
+     ]
+    }
+   ],
+   "t0": 160.14,
+   "t1": 165.09,
+   "x": 56,
+   "y": 108,
+   "size": 58,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "counter",
+   "to": 114,
+   "label": "HOURS / DAY!",
+   "suffix": "",
+   "color": [
+    255,
+    43,
+    43
+   ],
+   "size": 104,
+   "x": 1420,
+   "y": 430,
+   "delay": 0.0,
+   "count_dur": 1.3,
+   "in": "fade",
+   "t0": 160.44,
+   "t1": 165.09
+  },
+  {
+   "type": "pill",
+   "text": "REALITY CHECK",
+   "x": 1420,
+   "y": 650,
+   "size": 52,
+   "bg": [
+    220,
+    38,
+    38
+   ],
+   "in": "pop",
+   "t0": 161.74,
+   "t1": 165.09
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "IPPUDU PLAN",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "VEYYANDI!",
+     "color": [
+      43,
+      217,
+      107
+     ]
+    }
+   ],
+   "t0": 165.09,
+   "t1": 168.68,
+   "x": 56,
+   "y": 108,
+   "size": 58,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "NIJAM",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "GUARANTEE LEDU",
+     "color": [
+      255,
+      140,
+      0
+     ]
+    }
+   ],
+   "t0": 168.68,
+   "t1": 172.35,
+   "x": 56,
+   "y": 108,
+   "size": 58,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "HOPE THO WAIT",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "TIME WASTE!",
+     "color": [
+      255,
+      140,
+      0
+     ]
+    }
+   ],
+   "t0": 172.35,
+   "t1": 176.66,
+   "x": 56,
+   "y": 108,
+   "size": 58,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "PLAN STEP 1",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "USEFUL LONG VIDEOS",
+     "color": [
+      43,
+      217,
+      107
+     ]
+    }
+   ],
+   "t0": 176.66,
+   "t1": 179.29,
+   "x": 56,
+   "y": 108,
+   "size": 58,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "QUALITY FIRST",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "QUANTITY TARVATHA",
+     "color": [
+      43,
+      217,
+      107
+     ]
+    }
+   ],
+   "t0": 179.29,
+   "t1": 184.08,
+   "x": 56,
+   "y": 108,
+   "size": 58,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "8–20 MINUTES",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "LONG VIDEOS CHEYYANDI",
+     "color": [
+      43,
+      217,
+      107
+     ]
+    }
+   ],
+   "t0": 184.08,
+   "t1": 188.67,
+   "x": 56,
+   "y": 108,
+   "size": 58,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "pill",
+   "text": "8–20 MIN VIDEOS",
+   "x": 1420,
+   "y": 430,
+   "size": 52,
+   "bg": [
+    22,
+    163,
+    74
+   ],
+   "in": "pop",
+   "t0": 184.38,
+   "t1": 188.67
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "VALUE UNTE",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "FULL GA CHUSTHARU",
+     "color": [
+      43,
+      217,
+      107
+     ]
+    }
+   ],
+   "t0": 188.67,
+   "t1": 193.54,
+   "x": 56,
+   "y": 108,
+   "size": 58,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "TOPIC KI",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "PROBLEM → SOLUTION",
+     "color": [
+      41,
+      182,
+      246
+     ]
+    }
+   ],
+   "t0": 193.54,
+   "t1": 197.57,
+   "x": 56,
+   "y": 108,
+   "size": 58,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "SEARCH TRAFFIC",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "FREE GA VASTUNDI",
+     "color": [
+      41,
+      182,
+      246
+     ]
+    }
+   ],
+   "t0": 197.57,
+   "t1": 201.88,
+   "x": 56,
+   "y": 108,
+   "size": 58,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "TITLE + THUMBNAIL",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "SOLUTION KANIPINCHALI",
+     "color": [
+      255,
+      196,
+      0
+     ]
+    }
+   ],
+   "t0": 201.88,
+   "t1": 205.23,
+   "x": 56,
+   "y": 108,
+   "size": 58,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "TITLE LO NUMBER",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "CLICK RATE PERUGUTHUNDI",
+     "color": [
+      255,
+      196,
+      0
+     ]
+    }
+   ],
+   "t0": 205.23,
+   "t1": 209.1,
+   "x": 56,
+   "y": 108,
+   "size": 58,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "VIEWER UNTATAM",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "WATCH TIME PERUGUTHUNDI",
+     "color": [
+      43,
+      217,
+      107
+     ]
+    }
+   ],
+   "t0": 209.1,
+   "t1": 213.25,
+   "x": 56,
+   "y": 108,
+   "size": 58,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "bar",
+   "pct": 80,
+   "label": "WATCH TIME PERUGUTHUNDI",
+   "color": [
+    43,
+    217,
+    107
+   ],
+   "w": 760,
+   "x": 1420,
+   "y": 500,
+   "delay": 0.0,
+   "count_dur": 1.6,
+   "size": 46,
+   "in": "fade",
+   "t0": 209.4,
+   "t1": 213.25
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "VIEWER HAPPY",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "NEXT VIDEO SECRET",
+     "color": [
+      43,
+      217,
+      107
+     ]
+    }
+   ],
+   "t0": 213.25,
+   "t1": 218.0,
+   "x": 56,
+   "y": 108,
+   "size": 58,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "GURTHU PETTUKONDI",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "SHORTS = 0 HOURS",
+     "color": [
+      255,
+      43,
+      43
+     ]
+    }
+   ],
+   "t0": 218.0,
+   "t1": 221.79,
+   "x": 56,
+   "y": 108,
+   "size": 58,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "x",
+   "size": 180,
+   "x": 1290,
+   "y": 500,
+   "in": "pop",
+   "t0": 218.3,
+   "t1": 221.79
+  },
+  {
+   "type": "pill",
+   "text": "SHORTS FEED = 0 HRS",
+   "x": 1540,
+   "y": 500,
+   "size": 46,
+   "bg": [
+    220,
+    38,
+    38
+   ],
+   "in": "pop",
+   "t0": 218.3,
+   "t1": 221.79
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "SHORTS = SUBS",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "HOURS = LONG!",
+     "color": [
+      41,
+      182,
+      246
+     ]
+    }
+   ],
+   "t0": 221.79,
+   "t1": 227.46,
+   "x": 56,
+   "y": 108,
+   "size": 58,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "STEP 2",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "PLAYLISTS CREATE CHEYYANDI",
+     "color": [
+      41,
+      182,
+      246
+     ]
+    }
+   ],
+   "t0": 227.46,
+   "t1": 230.65,
+   "x": 56,
+   "y": 108,
+   "size": 58,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "CHANNEL AUTHORITY",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "PLAYLIST THO!",
+     "color": [
+      41,
+      182,
+      246
+     ]
+    }
+   ],
+   "t0": 230.65,
+   "t1": 235.2,
+   "x": 56,
+   "y": 108,
+   "size": 58,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "OKA TOPIC",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "OKKA PLAYLIST LO",
+     "color": [
+      41,
+      182,
+      246
+     ]
+    }
+   ],
+   "t0": 235.2,
+   "t1": 238.95,
+   "x": 56,
+   "y": 108,
+   "size": 58,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "BINGE WATCH",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "ORDER GA PETTANDI",
+     "color": [
+      41,
+      182,
+      246
+     ]
+    }
+   ],
+   "t0": 238.95,
+   "t1": 242.98,
+   "x": 56,
+   "y": 108,
+   "size": 58,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "END SCREEN",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "NEXT VIDEO PETTANDI",
+     "color": [
+      41,
+      182,
+      246
+     ]
+    }
+   ],
+   "t0": 242.98,
+   "t1": 247.29,
+   "x": 56,
+   "y": 108,
+   "size": 58,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "arrow",
+   "size": 120,
+   "x": 1420,
+   "y": 430,
+   "angle": 30,
+   "in": "pop",
+   "bob": true,
+   "t0": 243.28,
+   "t1": 247.29
+  },
+  {
+   "type": "pill",
+   "text": "NEXT VIDEO CLICK",
+   "x": 1420,
+   "y": 620,
+   "size": 52,
+   "bg": [
+    2,
+    132,
+    199
+   ],
+   "in": "pop",
+   "t0": 243.88,
+   "t1": 247.29
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "LAST 20 SECONDS",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "END SCREEN!",
+     "color": [
+      255,
+      196,
+      0
+     ]
+    }
+   ],
+   "t0": 247.29,
+   "t1": 253.0,
+   "x": 56,
+   "y": 108,
+   "size": 58,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "2–3 VIDEOS",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "TIME PERUGUTHUNDI",
+     "color": [
+      43,
+      217,
+      107
+     ]
+    }
+   ],
+   "t0": 253.0,
+   "t1": 257.35,
+   "x": 56,
+   "y": 108,
+   "size": 58,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "30 MIN SESSION",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "EASY GA!",
+     "color": [
+      43,
+      217,
+      107
+     ]
+    }
+   ],
+   "t0": 257.35,
+   "t1": 262.34,
+   "x": 56,
+   "y": 108,
+   "size": 58,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "CHANNEL HOME",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "PLAYLIST PIN CHEYYANDI",
+     "color": [
+      255,
+      196,
+      0
+     ]
+    }
+   ],
+   "t0": 262.34,
+   "t1": 265.41,
+   "x": 56,
+   "y": 108,
+   "size": 58,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "HOME LO MUNDU",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "PLAYLIST PETTANDI",
+     "color": [
+      255,
+      196,
+      0
+     ]
+    }
+   ],
+   "t0": 265.41,
+   "t1": 270.12,
+   "x": 56,
+   "y": 108,
+   "size": 58,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "STEP 3",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "WEEKLY LIVE",
+     "color": [
+      41,
+      182,
+      246
+     ]
+    }
+   ],
+   "t0": 270.12,
+   "t1": 272.87,
+   "x": 56,
+   "y": 108,
+   "size": 58,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "pill",
+   "text": "WEEKLY LIVE",
+   "x": 1420,
+   "y": 430,
+   "size": 56,
+   "bg": [
+    220,
+    38,
+    38
+   ],
+   "in": "pop",
+   "t0": 270.42,
+   "t1": 272.87
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "COMMUNITY POST",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "LIVE ANNOUNCE!",
+     "color": [
+      41,
+      182,
+      246
+     ]
+    }
+   ],
+   "t0": 272.87,
+   "t1": 276.78,
+   "x": 56,
+   "y": 108,
+   "size": 58,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "PUBLIC LIVE",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "COUNT AVUTHAYI",
+     "color": [
+      43,
+      217,
+      107
+     ]
+    }
+   ],
+   "t0": 276.78,
+   "t1": 280.65,
+   "x": 56,
+   "y": 108,
+   "size": 58,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "LIVE = FAST TIME",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "PERUGUTHUNDI!",
+     "color": [
+      43,
+      217,
+      107
+     ]
+    }
+   ],
+   "t0": 280.65,
+   "t1": 286.24,
+   "x": 56,
+   "y": 108,
+   "size": 58,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "REPLAY",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "PUBLIC GA UNCHANDI",
+     "color": [
+      43,
+      217,
+      107
+     ]
+    }
+   ],
+   "t0": 286.24,
+   "t1": 289.43,
+   "x": 56,
+   "y": 108,
+   "size": 58,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "REPLAY TITLE",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "SEARCH HELP!",
+     "color": [
+      41,
+      182,
+      246
+     ]
+    }
+   ],
+   "t0": 289.43,
+   "t1": 293.5,
+   "x": 56,
+   "y": 108,
+   "size": 58,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "LIVE LO",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "QUESTIONS = RETENTION",
+     "color": [
+      255,
+      196,
+      0
+     ]
+    }
+   ],
+   "t0": 293.5,
+   "t1": 298.21,
+   "x": 56,
+   "y": 108,
+   "size": 58,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "WEEKLY HABIT",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "GROWTH FAST!",
+     "color": [
+      43,
+      217,
+      107
+     ]
+    }
+   ],
+   "t0": 298.21,
+   "t1": 303.2,
+   "x": 56,
+   "y": 108,
+   "size": 58,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "STEP 4",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "STUDIO ANALYTICS",
+     "color": [
+      41,
+      182,
+      246
+     ]
+    }
+   ],
+   "t0": 303.2,
+   "t1": 306.39,
+   "x": 56,
+   "y": 108,
+   "size": 58,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "bar",
+   "pct": 60,
+   "label": "CTR — CLICKS",
+   "color": [
+    41,
+    182,
+    246
+   ],
+   "w": 760,
+   "x": 1420,
+   "y": 420,
+   "delay": 0.0,
+   "count_dur": 1.5,
+   "size": 46,
+   "in": "fade",
+   "t0": 303.5,
+   "t1": 306.39
+  },
+  {
+   "type": "bar",
+   "pct": 85,
+   "label": "RETENTION",
+   "color": [
+    43,
+    217,
+    107
+   ],
+   "w": 760,
+   "x": 1420,
+   "y": 650,
+   "delay": 0.0,
+   "count_dur": 1.5,
+   "size": 46,
+   "in": "fade",
+   "t0": 305.0,
+   "t1": 306.39
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "GUESS THO NO",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "ANALYTICS CHUDANDI",
+     "color": [
+      41,
+      182,
+      246
+     ]
+    }
+   ],
+   "t0": 306.39,
+   "t1": 310.3,
+   "x": 56,
+   "y": 108,
+   "size": 58,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "CTR",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "CLICKS CHUDANDI",
+     "color": [
+      41,
+      182,
+      246
+     ]
+    }
+   ],
+   "t0": 310.3,
+   "t1": 313.45,
+   "x": 56,
+   "y": 108,
+   "size": 58,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "CTR PERIGITHE",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "REACH PERUGUTHUNDI",
+     "color": [
+      41,
+      182,
+      246
+     ]
+    }
+   ],
+   "t0": 313.45,
+   "t1": 317.68,
+   "x": 56,
+   "y": 108,
+   "size": 58,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "RETENTION",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "EKUVA SEPU CHUSTHARU",
+     "color": [
+      43,
+      217,
+      107
+     ]
+    }
+   ],
+   "t0": 317.68,
+   "t1": 321.27,
+   "x": 56,
+   "y": 108,
+   "size": 58,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "RETENTION GRAPH",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "DROP POINT TELUSU!",
+     "color": [
+      43,
+      217,
+      107
+     ]
+    }
+   ],
+   "t0": 321.27,
+   "t1": 326.22,
+   "x": 56,
+   "y": 108,
+   "size": 58,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "CLICKS RAKAPOTHE",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "TITLE / THUMBNAIL MARCHANDI",
+     "color": [
+      255,
+      140,
+      0
+     ]
+    }
+   ],
+   "t0": 326.22,
+   "t1": 329.57,
+   "x": 56,
+   "y": 108,
+   "size": 58,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "FACE EXPRESSION",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "CLEAR GA UNDALI",
+     "color": [
+      255,
+      196,
+      0
+     ]
+    }
+   ],
+   "t0": 329.57,
+   "t1": 334.16,
+   "x": 56,
+   "y": 108,
+   "size": 58,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "HOOK STRONG",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "START LONE CHEYYANDI",
+     "color": [
+      255,
+      196,
+      0
+     ]
+    }
+   ],
+   "t0": 334.16,
+   "t1": 338.31,
+   "x": 56,
+   "y": 108,
+   "size": 58,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "FIRST 30 SEC",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "SOLUTION HINT!",
+     "color": [
+      255,
+      196,
+      0
+     ]
+    }
+   ],
+   "t0": 338.31,
+   "t1": 343.02,
+   "x": 56,
+   "y": 108,
+   "size": 58,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "SHORTS → LONG",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "RELATED LINK PETTANDI",
+     "color": [
+      43,
+      217,
+      107
+     ]
+    }
+   ],
+   "t0": 343.02,
+   "t1": 347.05,
+   "x": 56,
+   "y": 108,
+   "size": 58,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "arrow",
+   "size": 120,
+   "x": 1420,
+   "y": 430,
+   "angle": 25,
+   "in": "pop",
+   "bob": true,
+   "t0": 343.32,
+   "t1": 347.05
+  },
+  {
+   "type": "pill",
+   "text": "RELATED VIDEO LINK",
+   "x": 1420,
+   "y": 620,
+   "size": 48,
+   "bg": [
+    22,
+    163,
+    74
+   ],
+   "in": "pop",
+   "t0": 343.92,
+   "t1": 347.05
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "SESSION TIME",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "PERUGUTHUNDI!",
+     "color": [
+      43,
+      217,
+      107
+     ]
+    }
+   ],
+   "t0": 347.05,
+   "t1": 351.96,
+   "x": 56,
+   "y": 108,
+   "size": 58,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "MISTAKES",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "THAPPULU CHUDDAM",
+     "color": [
+      255,
+      43,
+      43
+     ]
+    }
+   ],
+   "t0": 351.96,
+   "t1": 354.55,
+   "x": 56,
+   "y": 108,
+   "size": 58,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "x",
+   "size": 180,
+   "x": 1420,
+   "y": 430,
+   "in": "pop",
+   "t0": 352.26,
+   "t1": 354.55
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "THAPPULU AVOID",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "REVIEW EASY!",
+     "color": [
+      43,
+      217,
+      107
+     ]
+    }
+   ],
+   "t0": 354.55,
+   "t1": 358.3,
+   "x": 56,
+   "y": 108,
+   "size": 58,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "SUB4SUB",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "CHEYYAKANDI!",
+     "color": [
+      255,
+      43,
+      43
+     ]
+    }
+   ],
+   "t0": 358.3,
+   "t1": 361.81,
+   "x": 56,
+   "y": 108,
+   "size": 58,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "FAKE SUBS",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "TRUST POGOTHUNDI!",
+     "color": [
+      255,
+      43,
+      43
+     ]
+    }
+   ],
+   "t0": 361.81,
+   "t1": 367.0,
+   "x": 56,
+   "y": 108,
+   "size": 58,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "HOURS KONADAM",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "CHAALA RISK!",
+     "color": [
+      255,
+      43,
+      43
+     ]
+    }
+   ],
+   "t0": 367.0,
+   "t1": 369.83,
+   "x": 56,
+   "y": 108,
+   "size": 58,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "BAN RISK",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "HOURS KONAKANDI!",
+     "color": [
+      255,
+      43,
+      43
+     ]
+    }
+   ],
+   "t0": 369.83,
+   "t1": 373.86,
+   "x": 56,
+   "y": 108,
+   "size": 58,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "OWN VIDEO LOOP",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "PENCHAVADDU!",
+     "color": [
+      255,
+      43,
+      43
+     ]
+    }
+   ],
+   "t0": 373.86,
+   "t1": 377.05,
+   "x": 56,
+   "y": 108,
+   "size": 58,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "LOOP DETECT",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "AVUTHUNDI!",
+     "color": [
+      255,
+      43,
+      43
+     ]
+    }
+   ],
+   "t0": 377.05,
+   "t1": 381.32,
+   "x": 56,
+   "y": 108,
+   "size": 58,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "VIOLATIONS",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "REJECT AVUTHUNDI",
+     "color": [
+      255,
+      43,
+      43
+     ]
+    }
+   ],
+   "t0": 381.32,
+   "t1": 385.03,
+   "x": 56,
+   "y": 108,
+   "size": 58,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "pill",
+   "text": "REJECT RISK!",
+   "x": 1420,
+   "y": 430,
+   "size": 56,
+   "bg": [
+    220,
+    38,
+    38
+   ],
+   "in": "pop",
+   "t0": 381.62,
+   "t1": 385.03
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "RULES FOLLOW",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "CHANNEL SAFE!",
+     "color": [
+      43,
+      217,
+      107
+     ]
+    }
+   ],
+   "t0": 385.03,
+   "t1": 388.66,
+   "x": 56,
+   "y": 108,
+   "size": 58,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "APPLY STEPS",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "EARN TAB KI VELLANDI",
+     "color": [
+      43,
+      217,
+      107
+     ]
+    }
+   ],
+   "t0": 388.66,
+   "t1": 392.29,
+   "x": 56,
+   "y": 108,
+   "size": 58,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "checklist",
+   "items": [
+    "EARN TAB",
+    "TERMS ACCEPT",
+    "ADSENSE CHECK"
+   ],
+   "x": 1420,
+   "y": 560,
+   "w": 800,
+   "size": 44,
+   "delay": 0.0,
+   "stagger": 0.6,
+   "in": "fade",
+   "t0": 388.86,
+   "t1": 392.29
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "STRIKES CHECK",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "APPLY MUNDHU!",
+     "color": [
+      41,
+      182,
+      246
+     ]
+    }
+   ],
+   "t0": 392.29,
+   "t1": 396.44,
+   "x": 56,
+   "y": 108,
+   "size": 58,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "WAIT CHEYYAKANDI",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "JAN 31 VARAKU KADHU",
+     "color": [
+      255,
+      140,
+      0
+     ]
+    }
+   ],
+   "t0": 396.44,
+   "t1": 399.59,
+   "x": 56,
+   "y": 108,
+   "size": 58,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "LAST MINUTE",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "GLITCH RISK!",
+     "color": [
+      255,
+      140,
+      0
+     ]
+    }
+   ],
+   "t0": 399.59,
+   "t1": 404.9,
+   "x": 56,
+   "y": 108,
+   "size": 58,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "TERMS + ADSENSE",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "CHECK CHEYYANDI",
+     "color": [
+      41,
+      182,
+      246
+     ]
+    }
+   ],
+   "t0": 404.9,
+   "t1": 408.81,
+   "x": 56,
+   "y": 108,
+   "size": 58,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "ADSENSE ID",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "READY GA UNCHANDI",
+     "color": [
+      41,
+      182,
+      246
+     ]
+    }
+   ],
+   "t0": 408.81,
+   "t1": 412.24,
+   "x": 56,
+   "y": 108,
+   "size": 58,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "REVIEW",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "~1 MONTH PADUTHUNDI",
+     "color": [
+      255,
+      196,
+      0
+     ]
+    }
+   ],
+   "t0": 412.24,
+   "t1": 415.31,
+   "x": 56,
+   "y": 108,
+   "size": 58,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "counter",
+   "to": 30,
+   "label": "DAYS REVIEW ~",
+   "suffix": " DAYS",
+   "color": [
+    255,
+    196,
+    0
+   ],
+   "size": 96,
+   "x": 1420,
+   "y": 430,
+   "delay": 0.0,
+   "count_dur": 1.3,
+   "in": "fade",
+   "t0": 412.54,
+   "t1": 415.31
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "REVIEW TIME LO",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "VIDEOS AAPAKANDI",
+     "color": [
+      255,
+      196,
+      0
+     ]
+    }
+   ],
+   "t0": 415.31,
+   "t1": 419.5,
+   "x": 56,
+   "y": 108,
+   "size": 58,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "PENDING APPLICATIONS?",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "OFFICIAL GA CLEAR LEDU",
+     "color": [
+      255,
+      140,
+      0
+     ]
+    }
+   ],
+   "t0": 419.5,
+   "t1": 424.33,
+   "x": 56,
+   "y": 108,
+   "size": 58,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "EARLY APPLY",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "SAFEST OPTION!",
+     "color": [
+      43,
+      217,
+      107
+     ]
+    }
+   ],
+   "t0": 424.33,
+   "t1": 428.92,
+   "x": 56,
+   "y": 108,
+   "size": 58,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "SAFE WAY",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "EARLY GA APPLY CHEYYANDI",
+     "color": [
+      43,
+      217,
+      107
+     ]
+    }
+   ],
+   "t0": 428.92,
+   "t1": 431.75,
+   "x": 56,
+   "y": 108,
+   "size": 58,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "pill",
+   "text": "EARLY APPLY = SAFE",
+   "x": 1420,
+   "y": 430,
+   "size": 52,
+   "bg": [
+    22,
+    163,
+    74
+   ],
+   "in": "pop",
+   "t0": 429.22,
+   "t1": 431.75
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "DECISION EMAIL",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "WAIT CHEYYANDI",
+     "color": [
+      255,
+      196,
+      0
+     ]
+    }
+   ],
+   "t0": 431.75,
+   "t1": 435.5,
+   "x": 56,
+   "y": 108,
+   "size": 58,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "COMMENT CHEYYANDI",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "MEE WATCH HOURS ENNA?",
+     "color": [
+      255,
+      196,
+      0
+     ]
+    }
+   ],
+   "t0": 435.5,
+   "t1": 438.69,
+   "x": 56,
+   "y": 108,
+   "size": 58,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "arrow",
+   "size": 130,
+   "x": 1520,
+   "y": 330,
+   "angle": 25,
+   "in": "pop",
+   "bob": true,
+   "t0": 435.9,
+   "t1": 438.69
+  },
+  {
+   "type": "pill",
+   "text": "COMMENT CHEYYANDI",
+   "x": 1420,
+   "y": 560,
+   "size": 54,
+   "bg": [
+    220,
+    38,
+    38
+   ],
+   "in": "pop",
+   "t0": 436.1,
+   "t1": 438.69
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "NEXT VIDEO",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "FOLLOW TECHVETA!",
+     "color": [
+      255,
+      196,
+      0
+     ]
+    }
+   ],
+   "t0": 438.69,
+   "t1": 443.13,
+   "x": 56,
+   "y": 108,
+   "size": 58,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "pill",
+   "text": "FOLLOW TECHVETA",
+   "x": 1420,
+   "y": 500,
+   "size": 56,
+   "bg": [
+    2,
+    132,
+    199
+   ],
+   "in": "pop",
+   "t0": 439.09,
+   "t1": 443.13
+  }
+ ],
+ "audio": {
+  "vo": "vo/vo.wav",
+  "vo_offset": 0,
+  "sfx": [
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/pops/pop-large-in.wav",
+    "t": 0.0,
+    "db": -12
+   },
+   {
+    "file": "vo/bed.wav",
+    "t": 0.0,
+    "db": -32
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/pops/pop-medium-in.wav",
+    "t": 0.3,
+    "db": -13
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/data/data-countup-medium.wav",
+    "t": 0.9,
+    "db": -14
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/pops/pop-medium-in.wav",
+    "t": 5.41,
+    "db": -13
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/whooshes/whoosh-fast-soft.wav",
+    "t": 9.95,
+    "db": -19
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/data/data-countup-medium.wav",
+    "t": 21.62,
+    "db": -14
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/whooshes/whoosh-fast-soft.wav",
+    "t": 24.76,
+    "db": -19
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/pops/pop-medium-in.wav",
+    "t": 25.41,
+    "db": -13
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/notifications/notification-success-ding-ding.wav",
+    "t": 26.21,
+    "db": -14
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/whooshes/whoosh-fast-soft.wav",
+    "t": 30.15,
+    "db": -19
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/data/data-number-land.wav",
+    "t": 35.37,
+    "db": -12
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/data/data-countup-medium.wav",
+    "t": 35.67,
+    "db": -14
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/data/data-tick.wav",
+    "t": 39.04,
+    "db": -15
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/data/data-tick.wav",
+    "t": 39.64,
+    "db": -15
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/data/data-tick.wav",
+    "t": 40.24,
+    "db": -15
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/whooshes/whoosh-fast-soft.wav",
+    "t": 43.56,
+    "db": -19
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/whooshes/whoosh-fast-soft.wav",
+    "t": 51.06,
+    "db": -19
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/whooshes/whoosh-fast-soft.wav",
+    "t": 56.17,
+    "db": -19
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/whooshes/whoosh-fast-soft.wav",
+    "t": 65.99,
+    "db": -19
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/cinematic-hits/cinematic-slam-big.wav",
+    "t": 72.25,
+    "db": -14
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/notifications/notification-error-clear.wav",
+    "t": 72.55,
+    "db": -13
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/whooshes/whoosh-fast-soft.wav",
+    "t": 85.83,
+    "db": -19
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/whooshes/whoosh-fast-soft.wav",
+    "t": 88.98,
+    "db": -19
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/notifications/notification-success-clear.wav",
+    "t": 94.42,
+    "db": -13
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/whooshes/whoosh-fast-soft.wav",
+    "t": 97.2,
+    "db": -19
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/whooshes/whoosh-fast-soft.wav",
+    "t": 102.03,
+    "db": -19
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/whooshes/whoosh-fast-soft.wav",
+    "t": 110.45,
+    "db": -19
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/whooshes/whoosh-fast-soft.wav",
+    "t": 118.55,
+    "db": -19
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/whooshes/whoosh-fast-soft.wav",
+    "t": 128.93,
+    "db": -19
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/data/data-countup-medium.wav",
+    "t": 129.58,
+    "db": -14
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/whooshes/whoosh-fast-soft.wav",
+    "t": 133.32,
+    "db": -19
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/data/data-countup-medium.wav",
+    "t": 138.88,
+    "db": -14
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/whooshes/whoosh-fast-soft.wav",
+    "t": 143.1,
+    "db": -19
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/data/data-countup-medium.wav",
+    "t": 150.26,
+    "db": -14
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/whooshes/whoosh-fast-soft.wav",
+    "t": 154.8,
+    "db": -19
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/notifications/notification-attention-clear.wav",
+    "t": 160.14,
+    "db": -13
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/data/data-countup-long.wav",
+    "t": 160.44,
+    "db": -14
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/notifications/notification-error-soft.wav",
+    "t": 161.74,
+    "db": -14
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/whooshes/whoosh-fast-soft.wav",
+    "t": 172.0,
+    "db": -19
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/whooshes/whoosh-fast-soft.wav",
+    "t": 178.94,
+    "db": -19
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/pops/pop-medium-in.wav",
+    "t": 184.38,
+    "db": -13
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/whooshes/whoosh-fast-soft.wav",
+    "t": 188.32,
+    "db": -19
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/whooshes/whoosh-fast-soft.wav",
+    "t": 197.22,
+    "db": -19
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/whooshes/whoosh-fast-soft.wav",
+    "t": 204.88,
+    "db": -19
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/data/data-countup-long.wav",
+    "t": 209.4,
+    "db": -14
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/whooshes/whoosh-fast-soft.wav",
+    "t": 212.9,
+    "db": -19
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/notifications/notification-error-clear.wav",
+    "t": 218.0,
+    "db": -12
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/notifications/notification-error-clear.wav",
+    "t": 218.3,
+    "db": -13
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/whooshes/whoosh-fast-soft.wav",
+    "t": 230.3,
+    "db": -19
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/whooshes/whoosh-fast-soft.wav",
+    "t": 238.6,
+    "db": -19
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/whooshes/whoosh-fast-medium.wav",
+    "t": 243.28,
+    "db": -16
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/interface/click-button-medium.wav",
+    "t": 243.88,
+    "db": -14
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/whooshes/whoosh-fast-soft.wav",
+    "t": 246.94,
+    "db": -19
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/whooshes/whoosh-fast-soft.wav",
+    "t": 257.0,
+    "db": -19
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/whooshes/whoosh-fast-soft.wav",
+    "t": 265.06,
+    "db": -19
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/notifications/notification-success-chime.wav",
+    "t": 270.12,
+    "db": -13
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/pops/pop-medium-in.wav",
+    "t": 270.42,
+    "db": -13
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/whooshes/whoosh-fast-soft.wav",
+    "t": 280.3,
+    "db": -19
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/whooshes/whoosh-fast-soft.wav",
+    "t": 289.08,
+    "db": -19
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/whooshes/whoosh-fast-soft.wav",
+    "t": 297.86,
+    "db": -19
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/data/data-countup-medium.wav",
+    "t": 303.5,
+    "db": -14
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/data/data-countup-short.wav",
+    "t": 305.0,
+    "db": -14
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/whooshes/whoosh-fast-soft.wav",
+    "t": 306.04,
+    "db": -19
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/whooshes/whoosh-fast-soft.wav",
+    "t": 313.1,
+    "db": -19
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/whooshes/whoosh-fast-soft.wav",
+    "t": 320.92,
+    "db": -19
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/whooshes/whoosh-fast-soft.wav",
+    "t": 329.22,
+    "db": -19
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/whooshes/whoosh-fast-soft.wav",
+    "t": 337.96,
+    "db": -19
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/whooshes/whoosh-fast-medium.wav",
+    "t": 343.32,
+    "db": -16
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/whooshes/whoosh-fast-soft.wav",
+    "t": 346.7,
+    "db": -19
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/cinematic-hits/cinematic-slam-big.wav",
+    "t": 351.96,
+    "db": -12
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/notifications/notification-error-clear.wav",
+    "t": 352.26,
+    "db": -12
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/whooshes/whoosh-fast-soft.wav",
+    "t": 361.46,
+    "db": -19
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/whooshes/whoosh-fast-soft.wav",
+    "t": 369.48,
+    "db": -19
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/whooshes/whoosh-fast-soft.wav",
+    "t": 376.7,
+    "db": -19
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/notifications/notification-error-soft.wav",
+    "t": 381.62,
+    "db": -14
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/whooshes/whoosh-fast-soft.wav",
+    "t": 384.68,
+    "db": -19
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/interface/click-button-medium.wav",
+    "t": 388.66,
+    "db": -14
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/data/data-tick.wav",
+    "t": 388.86,
+    "db": -15
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/data/data-tick.wav",
+    "t": 389.46,
+    "db": -15
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/data/data-tick.wav",
+    "t": 390.06,
+    "db": -15
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/whooshes/whoosh-fast-soft.wav",
+    "t": 399.24,
+    "db": -19
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/whooshes/whoosh-fast-soft.wav",
+    "t": 408.46,
+    "db": -19
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/data/data-countup-medium.wav",
+    "t": 412.54,
+    "db": -14
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/whooshes/whoosh-fast-soft.wav",
+    "t": 414.96,
+    "db": -19
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/whooshes/whoosh-fast-soft.wav",
+    "t": 423.98,
+    "db": -19
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/notifications/notification-success-ding-ding.wav",
+    "t": 429.22,
+    "db": -13
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/whooshes/whoosh-fast-soft.wav",
+    "t": 431.4,
+    "db": -19
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/pops/pop-medium-in.wav",
+    "t": 436.1,
+    "db": -13
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/whooshes/whoosh-fast-soft.wav",
+    "t": 438.34,
+    "db": -19
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/pops/pop-large-in.wav",
+    "t": 438.69,
+    "db": -12
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/notifications/notification-success-pluck.wav",
+    "t": 439.09,
+    "db": -13
+   }
+  ]
+ }
+}

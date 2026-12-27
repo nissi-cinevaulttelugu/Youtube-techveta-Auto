@@ -1,0 +1,837 @@
+{
+ "total": 443.13,
+ "lines": [
+  {
+   "line": 1,
+   "vo": "line01",
+   "text": "Feb 1, 2027 nundi YouTube monetization rule maaruthundi.",
+   "src": "stills/v_worried.jpg",
+   "t0": 0.0,
+   "t1": 4.76
+  },
+  {
+   "line": 2,
+   "vo": "line02",
+   "text": "Kottha vallaki ippudu 4000 kaadu, 8000 watch hours kavali!",
+   "src": "stills/v_worried.jpg",
+   "t0": 5.11,
+   "t1": 9.95
+  },
+  {
+   "line": 3,
+   "vo": "extra01",
+   "text": "Feb 1 tarvatha zero nundi start chese vallaki target inka peddhadhi.",
+   "src": "stills/v_worried.jpg",
+   "t0": 10.3,
+   "t1": 15.34
+  },
+  {
+   "line": 4,
+   "vo": "extra02",
+   "text": "Ee rule change valla chaala beginners ki chance miss avuthundi, andhuke alert ga undali.",
+   "src": "stills/v_worried.jpg",
+   "t0": 15.69,
+   "t1": 20.97
+  },
+  {
+   "line": 5,
+   "vo": "line03",
+   "text": "1000 subscribers kuda compulsory ga undali.",
+   "src": "stills/v_shocked.jpg",
+   "t0": 21.32,
+   "t1": 24.76
+  },
+  {
+   "line": 6,
+   "vo": "line04",
+   "text": "Kani okka twist undi... Jan 31 lopu apply chesina vallaki paatha rule eh!",
+   "src": "stills/v_scratch.jpg",
+   "t0": 25.11,
+   "t1": 30.15
+  },
+  {
+   "line": 7,
+   "vo": "extra03",
+   "text": "Jan 31 lopu apply cheyadam ante race kadhu, smart decision.",
+   "src": "stills/v_scratch.jpg",
+   "t0": 30.5,
+   "t1": 35.02
+  },
+  {
+   "line": 8,
+   "vo": "line05",
+   "text": "Andhuke ee 35 days meeku golden chance.",
+   "src": "stills/s04_stage_point.jpg",
+   "t0": 35.37,
+   "t1": 38.49
+  },
+  {
+   "line": 9,
+   "vo": "line06",
+   "text": "Ee video lo gap lekka, daily plan, anni steps clear ga chepthanu.",
+   "src": "stills/v_explain.jpg",
+   "t0": 38.84,
+   "t1": 43.56
+  },
+  {
+   "line": 10,
+   "vo": "extra04",
+   "text": "Video last lo meeku daily plan table kuda isthanu, miss cheyyakandi.",
+   "src": "stills/v_explain.jpg",
+   "t0": 43.91,
+   "t1": 48.35
+  },
+  {
+   "line": 11,
+   "vo": "line07",
+   "text": "Ippudu rule ento telusukundam.",
+   "src": "boards/board_rules.jpg",
+   "t0": 48.7,
+   "t1": 51.06
+  },
+  {
+   "line": 12,
+   "vo": "line08",
+   "text": "Ippudu kavali, 1000 subscribers, plus 4000 watch hours.",
+   "src": "boards/board_rules.jpg",
+   "t0": 51.41,
+   "t1": 56.17
+  },
+  {
+   "line": 13,
+   "vo": "extra05",
+   "text": "4000 hours ante sumaru rendu lakshala nalabhai velu nimishalu watch time, chinna number kadhu.",
+   "src": "boards/board_rules.jpg",
+   "t0": 56.52,
+   "t1": 62.48
+  },
+  {
+   "line": 14,
+   "vo": "line09",
+   "text": "Leda 10 million Shorts views, 90 rojullo.",
+   "src": "boards/board_rules.jpg",
+   "t0": 62.83,
+   "t1": 65.99
+  },
+  {
+   "line": 15,
+   "vo": "extra06",
+   "text": "Shorts views tho kuda eligibility vastundi, kani adhi separate path, gurthu pettukondi.",
+   "src": "boards/board_rules.jpg",
+   "t0": 66.34,
+   "t1": 71.9
+  },
+  {
+   "line": 16,
+   "vo": "line10",
+   "text": "Feb 1 nundi idhi rettimpu ayipothundi.",
+   "src": "stills/v_shocked.jpg",
+   "t0": 72.25,
+   "t1": 75.21
+  },
+  {
+   "line": 17,
+   "vo": "extra07",
+   "text": "Double ayina target ki double plan kavali, andhuke ippude start cheyyandi.",
+   "src": "stills/v_shocked.jpg",
+   "t0": 75.56,
+   "t1": 80.92
+  },
+  {
+   "line": 18,
+   "vo": "line11",
+   "text": "8000 watch hours, leda 20 million Shorts views kavali.",
+   "src": "boards/board_rules.jpg",
+   "t0": 81.27,
+   "t1": 85.83
+  },
+  {
+   "line": 19,
+   "vo": "line12",
+   "text": "Subscribers mathram veyye, maraledu.",
+   "src": "stills/s02_stage_neutral.jpg",
+   "t0": 86.18,
+   "t1": 88.98
+  },
+  {
+   "line": 20,
+   "vo": "extra08",
+   "text": "Subscribers em perigina, watch hours lekunte monetization radu.",
+   "src": "stills/s02_stage_neutral.jpg",
+   "t0": 89.33,
+   "t1": 93.77
+  },
+  {
+   "line": 21,
+   "vo": "line13",
+   "text": "Already YPP lo unna vallaki status maaradu.",
+   "src": "stills/v_thumbsup.jpg",
+   "t0": 94.12,
+   "t1": 97.2
+  },
+  {
+   "line": 22,
+   "vo": "line14",
+   "text": "Kani andaru Jan 31 lopu kottha terms accept cheyyali.",
+   "src": "stills/v_explain.jpg",
+   "t0": 97.55,
+   "t1": 102.03
+  },
+  {
+   "line": 23,
+   "vo": "extra09",
+   "text": "Terms accept cheyyadam marchipothe earnings pause avuthayi, gurthu pettukondi.",
+   "src": "stills/v_explain.jpg",
+   "t0": 102.38,
+   "t1": 107.7
+  },
+  {
+   "line": 24,
+   "vo": "line15",
+   "text": "Ippudu mee gap lekka veddam.",
+   "src": "boards/board_gap.jpg",
+   "t0": 108.05,
+   "t1": 110.45
+  },
+  {
+   "line": 25,
+   "vo": "extra10",
+   "text": "Gap lekka teliyaka video chesthe time waste avuthundi.",
+   "src": "boards/board_gap.jpg",
+   "t0": 110.8,
+   "t1": 114.48
+  },
+  {
+   "line": 26,
+   "vo": "line16",
+   "text": "Formula simple: 4000 minus mee current watch hours.",
+   "src": "boards/board_gap.jpg",
+   "t0": 114.83,
+   "t1": 118.55
+  },
+  {
+   "line": 27,
+   "vo": "extra11",
+   "text": "Mee current hours Studio Earn tab lo exact ga kanipistayi.",
+   "src": "boards/board_gap.jpg",
+   "t0": 118.9,
+   "t1": 123.42
+  },
+  {
+   "line": 28,
+   "vo": "line17",
+   "text": "Migilina rojulu December 27 nundi January 31 varaku 35 rojulu.",
+   "src": "boards/board_gap.jpg",
+   "t0": 123.77,
+   "t1": 128.93
+  },
+  {
+   "line": 29,
+   "vo": "line18",
+   "text": "Udaharaniki meeku 3000 hours unte, gap 1000 hours.",
+   "src": "boards/board_numbers.jpg",
+   "t0": 129.28,
+   "t1": 133.32
+  },
+  {
+   "line": 30,
+   "vo": "extra12",
+   "text": "2000 hours unte gap 2000, rojuki 57 hours kavali.",
+   "src": "boards/board_numbers.jpg",
+   "t0": 133.67,
+   "t1": 138.23
+  },
+  {
+   "line": 31,
+   "vo": "line19",
+   "text": "1000 ni 35 tho bhagisthe, rojuki 29 hours kavali.",
+   "src": "boards/board_numbers.jpg",
+   "t0": 138.58,
+   "t1": 143.1
+  },
+  {
+   "line": 32,
+   "vo": "extra13",
+   "text": "Rojuki 29 hours ante 174 viewers 10 nimishalu chusthe saripothundi.",
+   "src": "boards/board_numbers.jpg",
+   "t0": 143.45,
+   "t1": 149.61
+  },
+  {
+   "line": 33,
+   "vo": "line20",
+   "text": "Meeku 3500 hours unte gap 500, rojuki 14 hours.",
+   "src": "boards/board_numbers.jpg",
+   "t0": 149.96,
+   "t1": 154.8
+  },
+  {
+   "line": 34,
+   "vo": "extra14",
+   "text": "Gap chinnaga unte daily 10 nundi 15 hours target pettukondi.",
+   "src": "boards/board_numbers.jpg",
+   "t0": 155.15,
+   "t1": 159.79
+  },
+  {
+   "line": 35,
+   "vo": "line21",
+   "text": "Zero nundi start chesthe rojuki 114 hours... nijanga kashtam.",
+   "src": "stills/v_shocked.jpg",
+   "t0": 160.14,
+   "t1": 164.74
+  },
+  {
+   "line": 36,
+   "vo": "extra15",
+   "text": "Andhuke ippudu unna hours tho plan veyyandi.",
+   "src": "stills/v_shocked.jpg",
+   "t0": 165.09,
+   "t1": 168.33
+  },
+  {
+   "line": 37,
+   "vo": "line22",
+   "text": "Andariki guarantee ledu, kani plan unte chance undi.",
+   "src": "stills/v_scratch.jpg",
+   "t0": 168.68,
+   "t1": 172.0
+  },
+  {
+   "line": 38,
+   "vo": "extra16",
+   "text": "Plan lekunda only hope tho wait chesthe time waste avuthundi.",
+   "src": "stills/v_scratch.jpg",
+   "t0": 172.35,
+   "t1": 176.31
+  },
+  {
+   "line": 39,
+   "vo": "line23",
+   "text": "Ippudu plan ento chudandi.",
+   "src": "stills/s01_desk_point.jpg",
+   "t0": 176.66,
+   "t1": 178.94
+  },
+  {
+   "line": 40,
+   "vo": "extra17",
+   "text": "Plan lo first content quality, tarvatha quantity, gurthu pettukondi.",
+   "src": "stills/s01_desk_point.jpg",
+   "t0": 179.29,
+   "t1": 183.73
+  },
+  {
+   "line": 41,
+   "vo": "line24",
+   "text": "8 nundi 20 nimishalu unde useful long videos cheyyandi.",
+   "src": "stills/v_explain.jpg",
+   "t0": 184.08,
+   "t1": 188.32
+  },
+  {
+   "line": 42,
+   "vo": "extra18",
+   "text": "8 nimishala video lo kuda value unte viewer full ga chusthadu.",
+   "src": "stills/v_explain.jpg",
+   "t0": 188.67,
+   "t1": 193.19
+  },
+  {
+   "line": 43,
+   "vo": "line25",
+   "text": "Topic ki clear problem, clear solution undali.",
+   "src": "stills/s01_desk_point.jpg",
+   "t0": 193.54,
+   "t1": 197.22
+  },
+  {
+   "line": 44,
+   "vo": "extra19",
+   "text": "Problem clear ga unte search nundi kuda traffic vastundi.",
+   "src": "stills/s01_desk_point.jpg",
+   "t0": 197.57,
+   "t1": 201.53
+  },
+  {
+   "line": 45,
+   "vo": "line26",
+   "text": "Title, thumbnail lo aa solution kanipinchali.",
+   "src": "stills/s04_stage_point.jpg",
+   "t0": 201.88,
+   "t1": 204.88
+  },
+  {
+   "line": 46,
+   "vo": "extra20",
+   "text": "Title lo number pettadam valla click rate peruguthundi.",
+   "src": "stills/s04_stage_point.jpg",
+   "t0": 205.23,
+   "t1": 208.75
+  },
+  {
+   "line": 47,
+   "vo": "line27",
+   "text": "Veekshakudu video lo unte watch time automatic ga peruguthundi.",
+   "src": "stills/v_thumbsup.jpg",
+   "t0": 209.1,
+   "t1": 212.9
+  },
+  {
+   "line": 48,
+   "vo": "extra21",
+   "text": "Viewer happy ayithe next video kuda chusthadu, adhe secret.",
+   "src": "stills/v_thumbsup.jpg",
+   "t0": 213.25,
+   "t1": 217.65
+  },
+  {
+   "line": 49,
+   "vo": "line28",
+   "text": "Shorts tho watch hours raavu, adhi gurthu pettukondi.",
+   "src": "stills/v_shocked.jpg",
+   "t0": 218.0,
+   "t1": 221.44
+  },
+  {
+   "line": 50,
+   "vo": "extra22",
+   "text": "Shorts tho subscribers perugutharu, kani hours kosam long videos eh kavali.",
+   "src": "stills/v_shocked.jpg",
+   "t0": 221.79,
+   "t1": 227.11
+  },
+  {
+   "line": 51,
+   "vo": "line29",
+   "text": "Rendho step: playlists create cheyyandi.",
+   "src": "boards/board_playlist.jpg",
+   "t0": 227.46,
+   "t1": 230.3
+  },
+  {
+   "line": 52,
+   "vo": "extra23",
+   "text": "Pakkana same topic playlists unte channel authority peruguthundi.",
+   "src": "boards/board_playlist.jpg",
+   "t0": 230.65,
+   "t1": 234.85
+  },
+  {
+   "line": 53,
+   "vo": "line30",
+   "text": "Okate topic meedha videos okka playlist lo pettandi.",
+   "src": "boards/board_playlist.jpg",
+   "t0": 235.2,
+   "t1": 238.6
+  },
+  {
+   "line": 54,
+   "vo": "extra24",
+   "text": "Playlist lo videos order ga unte binge watch avuthundi.",
+   "src": "boards/board_playlist.jpg",
+   "t0": 238.95,
+   "t1": 242.63
+  },
+  {
+   "line": 55,
+   "vo": "line31",
+   "text": "Prathi video end lo end screen lo next video pettandi.",
+   "src": "boards/board_playlist.jpg",
+   "t0": 242.98,
+   "t1": 246.94
+  },
+  {
+   "line": 56,
+   "vo": "extra25",
+   "text": "End screen lo last 20 seconds lo next video pettandi, click peruguthundi.",
+   "src": "boards/board_playlist.jpg",
+   "t0": 247.29,
+   "t1": 252.65
+  },
+  {
+   "line": 57,
+   "vo": "line32",
+   "text": "Oka veekshakudu rendu, moodhu videos chusthe watch time peruguthundi.",
+   "src": "boards/board_playlist.jpg",
+   "t0": 253.0,
+   "t1": 257.0
+  },
+  {
+   "line": 58,
+   "vo": "extra26",
+   "text": "Oka viewer 3 videos chusthe session time 30 nimishalu datuthundi.",
+   "src": "boards/board_playlist.jpg",
+   "t0": 257.35,
+   "t1": 261.99
+  },
+  {
+   "line": 59,
+   "vo": "line33",
+   "text": "Playlist ni channel home lo mundu pettandi.",
+   "src": "stills/v_point.jpg",
+   "t0": 262.34,
+   "t1": 265.06
+  },
+  {
+   "line": 60,
+   "vo": "extra27",
+   "text": "Channel home lo playlist mundu unte kottha visitors easy ga chustharu.",
+   "src": "stills/v_point.jpg",
+   "t0": 265.41,
+   "t1": 269.77
+  },
+  {
+   "line": 61,
+   "vo": "line34",
+   "text": "Moodho step: weekly live cheyyandi.",
+   "src": "boards/board_live.jpg",
+   "t0": 270.12,
+   "t1": 272.52
+  },
+  {
+   "line": 62,
+   "vo": "extra28",
+   "text": "Live ki mundu community post tho announcement cheyyandi.",
+   "src": "boards/board_live.jpg",
+   "t0": 272.87,
+   "t1": 276.43
+  },
+  {
+   "line": 63,
+   "vo": "line35",
+   "text": "Public live streams watch hours lo count avuthayi.",
+   "src": "boards/board_live.jpg",
+   "t0": 276.78,
+   "t1": 280.3
+  },
+  {
+   "line": 64,
+   "vo": "extra29",
+   "text": "Live streams lo watch time fast ga peruguthundi, enduku ante viewers live lo untaru.",
+   "src": "boards/board_live.jpg",
+   "t0": 280.65,
+   "t1": 285.89
+  },
+  {
+   "line": 65,
+   "vo": "line36",
+   "text": "Stream ayyaka replay public ga unchandi.",
+   "src": "boards/board_live.jpg",
+   "t0": 286.24,
+   "t1": 289.08
+  },
+  {
+   "line": 66,
+   "vo": "extra30",
+   "text": "Replay title lo live ani petti search ki help cheyyandi.",
+   "src": "boards/board_live.jpg",
+   "t0": 289.43,
+   "t1": 293.15
+  },
+  {
+   "line": 67,
+   "vo": "line37",
+   "text": "Live lo prashnalaki answer isthe veekshakulu ekkuva sepu untaru.",
+   "src": "stills/v_explain.jpg",
+   "t0": 293.5,
+   "t1": 297.86
+  },
+  {
+   "line": 68,
+   "vo": "extra31",
+   "text": "Weekly okka live cheyadam habit ayithe channel growth fast avuthundi.",
+   "src": "stills/v_explain.jpg",
+   "t0": 298.21,
+   "t1": 302.85
+  },
+  {
+   "line": 69,
+   "vo": "line38",
+   "text": "Naalugava step: Studio analytics chudandi.",
+   "src": "boards/board_analytics.jpg",
+   "t0": 303.2,
+   "t1": 306.04
+  },
+  {
+   "line": 70,
+   "vo": "extra32",
+   "text": "Analytics andhuke compulsory chudali, guess tho pani radhu.",
+   "src": "boards/board_analytics.jpg",
+   "t0": 306.39,
+   "t1": 309.95
+  },
+  {
+   "line": 71,
+   "vo": "line39",
+   "text": "CTR ante thumbnail chusi click chese vallu.",
+   "src": "boards/board_analytics.jpg",
+   "t0": 310.3,
+   "t1": 313.1
+  },
+  {
+   "line": 72,
+   "vo": "extra33",
+   "text": "CTR perigithe YouTube inka ekkuva mandhiki video chupisthundi.",
+   "src": "boards/board_analytics.jpg",
+   "t0": 313.45,
+   "t1": 317.33
+  },
+  {
+   "line": 73,
+   "vo": "line40",
+   "text": "Retention ante video lo ekkuva sepu chuse vallu.",
+   "src": "boards/board_analytics.jpg",
+   "t0": 317.68,
+   "t1": 320.92
+  },
+  {
+   "line": 74,
+   "vo": "extra34",
+   "text": "Retention graph chusthe ekkada viewers pothunnaro ardham avuthundi.",
+   "src": "boards/board_analytics.jpg",
+   "t0": 321.27,
+   "t1": 325.87
+  },
+  {
+   "line": 75,
+   "vo": "line41",
+   "text": "Clicks rakapothe title, thumbnail marchandi.",
+   "src": "boards/board_analytics.jpg",
+   "t0": 326.22,
+   "t1": 329.22
+  },
+  {
+   "line": 76,
+   "vo": "extra35",
+   "text": "Thumbnail lo face expression clear ga unte click vastundi.",
+   "src": "boards/board_analytics.jpg",
+   "t0": 329.57,
+   "t1": 333.81
+  },
+  {
+   "line": 77,
+   "vo": "line42",
+   "text": "Madhyalo vadilestunte start lo hook strong ga cheyyandi.",
+   "src": "stills/v_point.jpg",
+   "t0": 334.16,
+   "t1": 337.96
+  },
+  {
+   "line": 78,
+   "vo": "extra36",
+   "text": "First 30 seconds lo solution hint isthe viewer aaguthadu.",
+   "src": "stills/v_point.jpg",
+   "t0": 338.31,
+   "t1": 342.67
+  },
+  {
+   "line": 79,
+   "vo": "line43",
+   "text": "Shorts nundi long video ki related video link pettandi.",
+   "src": "stills/s01_desk_point.jpg",
+   "t0": 343.02,
+   "t1": 346.7
+  },
+  {
+   "line": 80,
+   "vo": "extra37",
+   "text": "Related link pettadam valla session time peruguthundi, adhe watch hours.",
+   "src": "stills/s01_desk_point.jpg",
+   "t0": 347.05,
+   "t1": 351.61
+  },
+  {
+   "line": 81,
+   "vo": "line44",
+   "text": "Ippudu thappulu chuddam.",
+   "src": "boards/board_mistakes.jpg",
+   "t0": 351.96,
+   "t1": 354.2
+  },
+  {
+   "line": 82,
+   "vo": "extra38",
+   "text": "Thappulu telisi avoid chesthe review easy avuthundi.",
+   "src": "boards/board_mistakes.jpg",
+   "t0": 354.55,
+   "t1": 357.95
+  },
+  {
+   "line": 83,
+   "vo": "line45",
+   "text": "Subscribers kosam sub4sub cheyyakandi.",
+   "src": "boards/board_mistakes.jpg",
+   "t0": 358.3,
+   "t1": 361.46
+  },
+  {
+   "line": 84,
+   "vo": "extra39",
+   "text": "Sub4sub valla fake subscribers ostharu, channel trust poguthundi.",
+   "src": "boards/board_mistakes.jpg",
+   "t0": 361.81,
+   "t1": 366.65
+  },
+  {
+   "line": 85,
+   "vo": "line46",
+   "text": "Watch hours konakandi, chaala risk.",
+   "src": "boards/board_mistakes.jpg",
+   "t0": 367.0,
+   "t1": 369.48
+  },
+  {
+   "line": 86,
+   "vo": "extra40",
+   "text": "Hours konadam valla channel ban ayye risk kuda undi.",
+   "src": "boards/board_mistakes.jpg",
+   "t0": 369.83,
+   "t1": 373.51
+  },
+  {
+   "line": 87,
+   "vo": "line47",
+   "text": "Mee sontha video loop chesi hours penchavaddu.",
+   "src": "boards/board_mistakes.jpg",
+   "t0": 373.86,
+   "t1": 376.7
+  },
+  {
+   "line": 88,
+   "vo": "extra41",
+   "text": "Loop tricks valla watch sessions YouTube detect chesthundi.",
+   "src": "boards/board_mistakes.jpg",
+   "t0": 377.05,
+   "t1": 380.97
+  },
+  {
+   "line": 89,
+   "vo": "line48",
+   "text": "Violations vaste monetization reject avuthundi.",
+   "src": "stills/v_worried.jpg",
+   "t0": 381.32,
+   "t1": 384.68
+  },
+  {
+   "line": 90,
+   "vo": "extra42",
+   "text": "Rules follow ayithe long term lo channel safe untundi.",
+   "src": "stills/v_worried.jpg",
+   "t0": 385.03,
+   "t1": 388.31
+  },
+  {
+   "line": 91,
+   "vo": "line49",
+   "text": "Eligible ayithe ventane Earn tab ki vellandi.",
+   "src": "boards/board_apply.jpg",
+   "t0": 388.66,
+   "t1": 391.94
+  },
+  {
+   "line": 92,
+   "vo": "extra43",
+   "text": "Apply mundu channel lo strikes unnayo levo check cheyyandi.",
+   "src": "boards/board_apply.jpg",
+   "t0": 392.29,
+   "t1": 396.09
+  },
+  {
+   "line": 93,
+   "vo": "line50",
+   "text": "January 31 varaku wait cheyyakandi.",
+   "src": "boards/board_apply.jpg",
+   "t0": 396.44,
+   "t1": 399.24
+  },
+  {
+   "line": 94,
+   "vo": "extra44",
+   "text": "Last minute lo glitch vasthe chance miss avuthundi, mundu apply cheyadam best.",
+   "src": "boards/board_apply.jpg",
+   "t0": 399.59,
+   "t1": 404.55
+  },
+  {
+   "line": 95,
+   "vo": "line51",
+   "text": "Terms accept chesi, AdSense link parikshinandi.",
+   "src": "boards/board_apply.jpg",
+   "t0": 404.9,
+   "t1": 408.46
+  },
+  {
+   "line": 96,
+   "vo": "extra45",
+   "text": "AdSense identity verification ready ga unchandi.",
+   "src": "boards/board_apply.jpg",
+   "t0": 408.81,
+   "t1": 411.89
+  },
+  {
+   "line": 97,
+   "vo": "line52",
+   "text": "Review ki sumaru oka nela ayina paduthundi.",
+   "src": "boards/board_apply.jpg",
+   "t0": 412.24,
+   "t1": 414.96
+  },
+  {
+   "line": 98,
+   "vo": "extra46",
+   "text": "Review time lo videos petadam aapakandi, content aagakudadhu.",
+   "src": "boards/board_apply.jpg",
+   "t0": 415.31,
+   "t1": 419.15
+  },
+  {
+   "line": 99,
+   "vo": "line53",
+   "text": "Pending applications ela treat chestharo official ga clear ledu.",
+   "src": "stills/v_scratch.jpg",
+   "t0": 419.5,
+   "t1": 423.98
+  },
+  {
+   "line": 100,
+   "vo": "extra47",
+   "text": "Clear rule lekapovadam valla early apply eh safest option.",
+   "src": "stills/v_scratch.jpg",
+   "t0": 424.33,
+   "t1": 428.57
+  },
+  {
+   "line": 101,
+   "vo": "line54",
+   "text": "Andhuke early ga apply cheyyadam safe.",
+   "src": "stills/v_thumbsup.jpg",
+   "t0": 428.92,
+   "t1": 431.4
+  },
+  {
+   "line": 102,
+   "vo": "extra48",
+   "text": "Apply chesaka decision email kosam wait cheyyandi.",
+   "src": "stills/v_thumbsup.jpg",
+   "t0": 431.75,
+   "t1": 435.15
+  },
+  {
+   "line": 103,
+   "vo": "line55",
+   "text": "Mee current watch hours entho comment cheyyandi.",
+   "src": "stills/v_point.jpg",
+   "t0": 435.5,
+   "t1": 438.34
+  },
+  {
+   "line": 104,
+   "vo": "line56",
+   "text": "Next video lo daily plan table isthanu. Follow cheyyandi TechVeta!",
+   "src": "stills/v_point.jpg",
+   "t0": 438.69,
+   "t1": 443.13
+  }
+ ]
+}
