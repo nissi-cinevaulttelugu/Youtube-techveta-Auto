@@ -37,6 +37,17 @@ TARGETS = [
     ("control_line01", "vo/script-te.txt", 1, "vo/line01.wav"),
 ]
 
+# Master-rule variant: English/tech words in Latin script (natural accent),
+# Telugu words in Telugu script. try3 uses this text per target.
+MIXED = {
+    "s1_line04": "Eligible అయిన వెంటనే apply చెయ్యండి.",
+    "long_line56": "Next video లో daily plan table ఇస్తాను. Follow చెయ్యండి, TechVeta!",
+    "long_extra14": "Gap చిన్నగా ఉంటే daily పది నుండి పదిహేను hours target పెట్టుకోండి.",
+    "long_line19": "1000 ని 35 తో భాగిస్తే, రోజుకి 29 hours కావాలి.",
+    "s3_line05": "Public live streams, replay కూడా count అవుతాయి.",
+    "control_line01": "February 1, 2027 నుండి YouTube monetization rule మారుతోంది.",
+}
+
 def frame_db(x, sr):
     fl = max(64, int(sr * 0.02))
     n = len(x) // fl
@@ -133,29 +144,35 @@ def main():
     sr = model.sampling_rate
 
     report = []
-    new_parts, old_parts = [], []
+    new_parts, old_parts, mixed_parts = [], [], []
     for ti, (tag, langfile, lineno, oldrel) in enumerate(TARGETS):
         texts = [l.strip() for l in (ROOT / langfile).read_text(encoding="utf-8").splitlines() if l.strip()]
         text = texts[lineno - 1]
-        best = None
-        for ai in range(3):
-            seed = 9101 + ti * 100 + ai * 17
+        seed_a = 9101 + ti * 100
+        attempts = [(text, seed_a, "telugu"), (text, seed_a + 17, "telugu"),
+                    (MIXED[tag], seed_a, "mixed")]
+        best = None; mixed_x = None
+        for ai, (atext, seed, kind) in enumerate(attempts):
             start = time.time()
-            audios = model.generate(text=text, language="te", voice_clone_prompt=prompt, seed=seed,
+            audios = model.generate(text=atext, language="te", voice_clone_prompt=prompt, seed=seed,
                                     num_step=NUM_STEP, guidance_scale=2.0, speed=SPEED,
                                     denoise=True, postprocess_output=True)
             x = to_float(audios[0])
             a = analyze(x, sr)
             save_wav16(out_dir / f"{tag}_try{ai+1}.wav", x, sr)
-            print(f"{tag} try{ai+1} seed={seed}: pen={a['penalty']:.1f} {a['why']} "
+            print(f"{tag} try{ai+1}({kind}) seed={seed}: pen={a['penalty']:.1f} {a['why']} "
                   f"rms={a.get('rms', 0):.1f} gap={a.get('maxgap', 0):.2f} ({time.time()-start:.0f}s)", flush=True)
+            if kind == "mixed":
+                mixed_x = x
+                save_wav16(out_dir / f"{tag}_mixed.wav", postprocess(x, sr), sr)
             if best is None or a["penalty"] < best[0]["penalty"]:
                 best = (a, x, ai + 1)
         a, x, anum = best
         y = postprocess(x, sr)
         save_wav16(out_dir / f"{tag}_best.wav", y, sr)
         report.append(f"{tag}: best=try{anum} pen={a['penalty']:.1f} {a['why']} rms={a.get('rms',0):.1f} gap={a.get('maxgap',0):.2f}")
-        new_parts.append(postprocess(read_wav_float(ROOT / oldrel)[0] if False else x, sr))
+        new_parts.append(y)
+        mixed_parts.append(postprocess(mixed_x, sr))
         ox, osr = read_wav_float(ROOT / oldrel)
         old_parts.append(ox)
         print(f"{tag} BEST=try{anum} -> {report[-1]}", flush=True)
@@ -168,6 +185,7 @@ def main():
             out.append(p)
         return np.concatenate(out)
     save_wav16(out_dir / "sample_new.wav", cat(new_parts), sr)
+    save_wav16(out_dir / "sample_mixed.wav", cat(mixed_parts), sr)
     # old parts are at original sr (24000 == model sr expected); resample-safe concat at sr
     save_wav16(out_dir / "sample_old.wav", cat(old_parts), sr)
     (out_dir / "report.txt").write_text("\n".join(report) + "\n", encoding="utf-8")
