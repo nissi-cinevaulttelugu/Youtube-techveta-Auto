@@ -1,0 +1,1120 @@
+{
+ "out": "monetization-2027-feb1-mistake-final.mp4",
+ "W": 1080,
+ "H": 1920,
+ "fps": 30,
+ "captions": [],
+ "shots": [
+  {
+   "src": "stills/v_worried.jpg",
+   "dur": 3.26,
+   "zoom": 1.0,
+   "zoom_to": 1.1,
+   "fx": 0.38,
+   "fy": 0.42
+  },
+  {
+   "src": "stills/v_shocked.jpg",
+   "dur": 4.46,
+   "zoom": 1.0,
+   "zoom_to": 1.1,
+   "fx": 0.38,
+   "fy": 0.42
+  },
+  {
+   "src": "stills/v_shocked.jpg",
+   "dur": 3.58,
+   "zoom": 1.0,
+   "zoom_to": 1.1,
+   "fx": 0.38,
+   "fy": 0.42
+  },
+  {
+   "src": "boards/board_s_calendar.jpg",
+   "dur": 4.3,
+   "zoom": 1.0,
+   "zoom_to": 1.03
+  },
+  {
+   "src": "boards/board_s_calendar.jpg",
+   "dur": 3.98,
+   "zoom": 1.0,
+   "zoom_to": 1.03
+  },
+  {
+   "src": "stills/v_point.jpg",
+   "dur": 2.86,
+   "zoom": 1.0,
+   "zoom_to": 1.1,
+   "fx": 0.38,
+   "fy": 0.42
+  },
+  {
+   "src": "boards/board_s_earn.jpg",
+   "dur": 3.42,
+   "zoom": 1.0,
+   "zoom_to": 1.03
+  },
+  {
+   "src": "boards/board_s_earn.jpg",
+   "dur": 2.62,
+   "zoom": 1.0,
+   "zoom_to": 1.03
+  },
+  {
+   "src": "stills/v_worried.jpg",
+   "dur": 3.54,
+   "zoom": 1.0,
+   "zoom_to": 1.1,
+   "fx": 0.38,
+   "fy": 0.42
+  },
+  {
+   "src": "stills/v_scratch.jpg",
+   "dur": 3.3,
+   "zoom": 1.0,
+   "zoom_to": 1.1,
+   "fx": 0.38,
+   "fy": 0.42
+  },
+  {
+   "src": "stills/v_worried.jpg",
+   "dur": 2.66,
+   "zoom": 1.0,
+   "zoom_to": 1.1,
+   "fx": 0.38,
+   "fy": 0.42
+  },
+  {
+   "src": "stills/v_thumbsup.jpg",
+   "dur": 4.3,
+   "zoom": 1.0,
+   "zoom_to": 1.1,
+   "fx": 0.38,
+   "fy": 0.42
+  },
+  {
+   "src": "stills/v_thumbsup.jpg",
+   "dur": 4.7,
+   "zoom": 1.0,
+   "zoom_to": 1.1,
+   "fx": 0.38,
+   "fy": 0.42
+  },
+  {
+   "src": "stills/v_thumbsup.jpg",
+   "dur": 4.94,
+   "zoom": 1.0,
+   "zoom_to": 1.1,
+   "fx": 0.38,
+   "fy": 0.42
+  },
+  {
+   "src": "stills/v_point.jpg",
+   "dur": 2.54,
+   "zoom": 1.0,
+   "zoom_to": 1.1,
+   "fx": 0.38,
+   "fy": 0.42
+  },
+  {
+   "src": "stills/v_explain.jpg",
+   "dur": 4.02,
+   "zoom": 1.0,
+   "zoom_to": 1.1,
+   "fx": 0.38,
+   "fy": 0.42
+  },
+  {
+   "src": "stills/v_point.jpg",
+   "dur": 3.44,
+   "zoom": 1.0,
+   "zoom_to": 1.1,
+   "fx": 0.38,
+   "fy": 0.42
+  }
+ ],
+ "overlays": [
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "FEB 1 NUNDI",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "RULE MAARUTHUNDI!",
+     "color": [
+      255,
+      43,
+      43
+     ]
+    }
+   ],
+   "t0": 0.0,
+   "t1": 3.26,
+   "x": 42,
+   "y": 104,
+   "size": 52,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "counter",
+   "to": 8000,
+   "label": "WATCH HOURS",
+   "suffix": "",
+   "color": [
+    255,
+    43,
+    43
+   ],
+   "size": 92,
+   "x": 770,
+   "y": 760,
+   "delay": 0.0,
+   "count_dur": 1.2,
+   "in": "fade",
+   "t0": 0.3,
+   "t1": 3.26
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "KOTTHA VALLAKI",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "8000 HOURS KAVALI!",
+     "color": [
+      255,
+      43,
+      43
+     ]
+    }
+   ],
+   "t0": 3.26,
+   "t1": 7.72,
+   "x": 42,
+   "y": 104,
+   "size": 52,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "pill",
+   "text": "4000 KAADU!",
+   "x": 540,
+   "y": 1560,
+   "size": 52,
+   "bg": [
+    220,
+    38,
+    38
+   ],
+   "in": "pop",
+   "t0": 3.56,
+   "t1": 7.72
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "DOUBLE TARGET!",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "8000 HOURS",
+     "color": [
+      255,
+      43,
+      43
+     ]
+    }
+   ],
+   "t0": 7.72,
+   "t1": 11.3,
+   "x": 42,
+   "y": 104,
+   "size": 52,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "pill",
+   "text": "RETTIMPU TARGET!",
+   "x": 540,
+   "y": 1560,
+   "size": 48,
+   "bg": [
+    220,
+    38,
+    38
+   ],
+   "in": "pop",
+   "t0": 8.02,
+   "t1": 11.3
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "CHAALA MANDI WAIT...",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "ADHE MISTAKE!",
+     "color": [
+      255,
+      140,
+      0
+     ]
+    }
+   ],
+   "t0": 11.3,
+   "t1": 15.6,
+   "x": 42,
+   "y": 104,
+   "size": 52,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "x",
+   "size": 140,
+   "x": 540,
+   "y": 1560,
+   "in": "pop",
+   "t0": 11.6,
+   "t1": 15.6
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "FEB 1 TARVATHA",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "KOTTHA RULE EH!",
+     "color": [
+      255,
+      140,
+      0
+     ]
+    }
+   ],
+   "t0": 15.6,
+   "t1": 19.58,
+   "x": 42,
+   "y": 104,
+   "size": 52,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "pill",
+   "text": "NEW RULE APPLIES",
+   "x": 540,
+   "y": 1560,
+   "size": 44,
+   "bg": [
+    245,
+    158,
+    11
+   ],
+   "in": "pop",
+   "fg": [
+    26,
+    26,
+    26
+   ],
+   "t0": 15.9,
+   "t1": 19.58
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "VENTANE APPLY",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "CHEYYANDI!",
+     "color": [
+      43,
+      217,
+      107
+     ]
+    }
+   ],
+   "t0": 19.58,
+   "t1": 22.44,
+   "x": 42,
+   "y": 104,
+   "size": 52,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "pill",
+   "text": "ELIGIBLE AYINA VENTANE",
+   "x": 540,
+   "y": 1560,
+   "size": 44,
+   "bg": [
+    22,
+    163,
+    74
+   ],
+   "in": "pop",
+   "t0": 19.88,
+   "t1": 22.44
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "TERMS ACCEPT",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "MARCHIPOKANDI!",
+     "color": [
+      43,
+      217,
+      107
+     ]
+    }
+   ],
+   "t0": 22.44,
+   "t1": 25.86,
+   "x": 42,
+   "y": 104,
+   "size": 52,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "pill",
+   "text": "TERMS ACCEPT CHEYYANDI",
+   "x": 540,
+   "y": 1560,
+   "size": 42,
+   "bg": [
+    22,
+    163,
+    74
+   ],
+   "in": "pop",
+   "t0": 22.74,
+   "t1": 25.86
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "REVIEW KI",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "~1 MONTH PADUTHUNDI",
+     "color": [
+      255,
+      196,
+      0
+     ]
+    }
+   ],
+   "t0": 25.86,
+   "t1": 28.48,
+   "x": 42,
+   "y": 104,
+   "size": 52,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "counter",
+   "to": 30,
+   "label": "DAYS REVIEW ~",
+   "suffix": " DAYS",
+   "color": [
+    255,
+    196,
+    0
+   ],
+   "size": 92,
+   "x": 770,
+   "y": 1500,
+   "delay": 0.0,
+   "count_dur": 1.2,
+   "in": "fade",
+   "t0": 26.16,
+   "t1": 28.48
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "VIOLATIONS UNTE",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "REJECT AVUTHUNDI!",
+     "color": [
+      255,
+      43,
+      43
+     ]
+    }
+   ],
+   "t0": 28.48,
+   "t1": 32.02,
+   "x": 42,
+   "y": 104,
+   "size": 52,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "x",
+   "size": 130,
+   "x": 420,
+   "y": 1560,
+   "in": "pop",
+   "t0": 28.78,
+   "t1": 32.02
+  },
+  {
+   "type": "pill",
+   "text": "REJECT RISK",
+   "x": 700,
+   "y": 1560,
+   "size": 44,
+   "bg": [
+    220,
+    38,
+    38
+   ],
+   "in": "pop",
+   "t0": 28.78,
+   "t1": 32.02
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "PENDING APPLY?",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "CLEAR RULE LEDU",
+     "color": [
+      255,
+      140,
+      0
+     ]
+    }
+   ],
+   "t0": 32.02,
+   "t1": 35.32,
+   "x": 42,
+   "y": 104,
+   "size": 52,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "pill",
+   "text": "OFFICIAL GA CLEAR LEDU",
+   "x": 540,
+   "y": 1560,
+   "size": 42,
+   "bg": [
+    245,
+    158,
+    11
+   ],
+   "in": "pop",
+   "fg": [
+    26,
+    26,
+    26
+   ],
+   "t0": 32.32,
+   "t1": 35.32
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "LATE CHEYYAKANDI",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "RISK MEEDHE!",
+     "color": [
+      255,
+      43,
+      43
+     ]
+    }
+   ],
+   "t0": 35.32,
+   "t1": 37.98,
+   "x": 42,
+   "y": 104,
+   "size": 52,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "pill",
+   "text": "WAIT = RISK!",
+   "x": 540,
+   "y": 1560,
+   "size": 54,
+   "bg": [
+    220,
+    38,
+    38
+   ],
+   "in": "pop",
+   "t0": 35.62,
+   "t1": 37.98
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "GAP TELISTE",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "PLAN THO FAST!",
+     "color": [
+      43,
+      217,
+      107
+     ]
+    }
+   ],
+   "t0": 37.98,
+   "t1": 42.28,
+   "x": 42,
+   "y": 104,
+   "size": 52,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "pill",
+   "text": "DAILY PLAN FOLLOW",
+   "x": 540,
+   "y": 1560,
+   "size": 46,
+   "bg": [
+    22,
+    163,
+    74
+   ],
+   "in": "pop",
+   "t0": 38.28,
+   "t1": 42.28
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "JAN 31 LOPU APPLY",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "OLD RULE CHANCE!",
+     "color": [
+      43,
+      217,
+      107
+     ]
+    }
+   ],
+   "t0": 42.28,
+   "t1": 46.98,
+   "x": 42,
+   "y": 104,
+   "size": 52,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "pill",
+   "text": "4000 RULE CHANCE UNDI",
+   "x": 540,
+   "y": 1560,
+   "size": 44,
+   "bg": [
+    22,
+    163,
+    74
+   ],
+   "in": "pop",
+   "t0": 42.58,
+   "t1": 46.98
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "GOLDEN OPPORTUNITY",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "JAN 31 LOPU!",
+     "color": [
+      255,
+      196,
+      0
+     ]
+    }
+   ],
+   "t0": 46.98,
+   "t1": 51.92,
+   "x": 42,
+   "y": 104,
+   "size": 52,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "pill",
+   "text": "GOLDEN CHANCE",
+   "x": 540,
+   "y": 1560,
+   "size": 48,
+   "bg": [
+    245,
+    158,
+    11
+   ],
+   "in": "pop",
+   "fg": [
+    26,
+    26,
+    26
+   ],
+   "t0": 47.28,
+   "t1": 51.92
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "COMMENT CHEYYANDI",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "MEE GAP ENTHA?",
+     "color": [
+      255,
+      196,
+      0
+     ]
+    }
+   ],
+   "t0": 51.92,
+   "t1": 54.46,
+   "x": 42,
+   "y": 104,
+   "size": 52,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "pill",
+   "text": "MEE HOURS ENNI?",
+   "x": 540,
+   "y": 1560,
+   "size": 48,
+   "bg": [
+    245,
+    158,
+    11
+   ],
+   "in": "pop",
+   "fg": [
+    26,
+    26,
+    26
+   ],
+   "t0": 52.22,
+   "t1": 54.46
+  },
+  {
+   "type": "arrow",
+   "size": 110,
+   "x": 860,
+   "y": 1380,
+   "angle": 25,
+   "in": "pop",
+   "bob": true,
+   "t0": 52.82,
+   "t1": 54.46
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "FULL GAP LEKKA",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "LONG VIDEO LO!",
+     "color": [
+      41,
+      182,
+      246
+     ]
+    }
+   ],
+   "t0": 54.46,
+   "t1": 58.48,
+   "x": 42,
+   "y": 104,
+   "size": 52,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "arrow",
+   "size": 110,
+   "x": 540,
+   "y": 1400,
+   "angle": 25,
+   "in": "pop",
+   "bob": true,
+   "t0": 54.76,
+   "t1": 58.48
+  },
+  {
+   "type": "pill",
+   "text": "LONG VIDEO CHUDANDI",
+   "x": 540,
+   "y": 1580,
+   "size": 44,
+   "bg": [
+    2,
+    132,
+    199
+   ],
+   "in": "pop",
+   "t0": 55.36,
+   "t1": 58.48
+  },
+  {
+   "type": "toptitle",
+   "lines": [
+    {
+     "text": "FULL PLAN LONG VIDEO LO",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "text": "FOLLOW TECHVETA!",
+     "color": [
+      255,
+      196,
+      0
+     ]
+    }
+   ],
+   "t0": 58.48,
+   "t1": 61.92,
+   "x": 42,
+   "y": 104,
+   "size": 52,
+   "anchor": "left",
+   "in": "slide"
+  },
+  {
+   "type": "pill",
+   "text": "FULL PLAN LONG VIDEO LO",
+   "x": 540,
+   "y": 1520,
+   "size": 42,
+   "bg": [
+    2,
+    132,
+    199
+   ],
+   "in": "pop",
+   "t0": 58.78,
+   "t1": 61.92
+  },
+  {
+   "type": "arrow",
+   "size": 110,
+   "x": 860,
+   "y": 1340,
+   "angle": 25,
+   "in": "pop",
+   "bob": true,
+   "t0": 59.38,
+   "t1": 61.92
+  },
+  {
+   "type": "pill",
+   "text": "FOLLOW TECHVETA",
+   "x": 540,
+   "y": 1660,
+   "size": 46,
+   "bg": [
+    220,
+    38,
+    38
+   ],
+   "in": "pop",
+   "t0": 59.98,
+   "t1": 61.92
+  }
+ ],
+ "audio": {
+  "vo": "shorts/vo/vo_s1.wav",
+  "vo_offset": 0,
+  "sfx": [
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/pops/pop-large-in.wav",
+    "t": 0.0,
+    "db": -12
+   },
+   {
+    "file": "../../../projects/monetization-2027/flow3d/shorts/vo/bed.wav",
+    "t": 0.0,
+    "db": -32
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/data/data-countup-medium.wav",
+    "t": 0.3,
+    "db": -14
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/cinematic-hits/cinematic-slam-big.wav",
+    "t": 3.26,
+    "db": -14
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/pops/pop-medium-in.wav",
+    "t": 3.56,
+    "db": -13
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/notifications/notification-attention-clear.wav",
+    "t": 7.72,
+    "db": -13
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/pops/pop-medium-in.wav",
+    "t": 8.02,
+    "db": -13
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/notifications/notification-attention-clear.wav",
+    "t": 11.3,
+    "db": -13
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/notifications/notification-error-clear.wav",
+    "t": 11.6,
+    "db": -12
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/whooshes/whoosh-fast-soft.wav",
+    "t": 15.6,
+    "db": -15
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/pops/pop-small-in.wav",
+    "t": 15.9,
+    "db": -13
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/interface/click-button-firm.wav",
+    "t": 19.58,
+    "db": -13
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/notifications/notification-success-ding-ding.wav",
+    "t": 19.88,
+    "db": -13
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/interface/click-button-medium.wav",
+    "t": 22.44,
+    "db": -14
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/notifications/notification-success-pluck.wav",
+    "t": 22.74,
+    "db": -14
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/data/data-countup-medium.wav",
+    "t": 26.06,
+    "db": -14
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/notifications/notification-error-soft.wav",
+    "t": 28.48,
+    "db": -13
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/notifications/notification-error-clear.wav",
+    "t": 28.78,
+    "db": -13
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/whooshes/whoosh-fast-soft.wav",
+    "t": 32.02,
+    "db": -15
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/pops/pop-small-in.wav",
+    "t": 32.32,
+    "db": -13
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/notifications/notification-error-soft.wav",
+    "t": 35.32,
+    "db": -13
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/notifications/notification-error-clear.wav",
+    "t": 35.62,
+    "db": -13
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/data/data-progress-short.wav",
+    "t": 37.98,
+    "db": -13
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/pops/pop-medium-in.wav",
+    "t": 38.28,
+    "db": -13
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/notifications/notification-success-chime.wav",
+    "t": 42.28,
+    "db": -13
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/pops/pop-medium-in.wav",
+    "t": 42.58,
+    "db": -13
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/tones/tone-ding-mid.wav",
+    "t": 46.98,
+    "db": -14
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/pops/pop-medium-in.wav",
+    "t": 47.28,
+    "db": -13
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/pops/pop-medium-in.wav",
+    "t": 51.92,
+    "db": -13
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/whooshes/whoosh-fast-medium.wav",
+    "t": 54.46,
+    "db": -15
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/interface/click-button-medium.wav",
+    "t": 55.36,
+    "db": -14
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/whooshes/whoosh-fast-medium.wav",
+    "t": 58.48,
+    "db": -15
+   },
+   {
+    "file": "../../../assets/sfx/sfx-kit/sounds/pops/pop-large-in.wav",
+    "t": 58.78,
+    "db": -12
+   }
+  ]
+ }
+}
