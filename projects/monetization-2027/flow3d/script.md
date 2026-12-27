@@ -95,3 +95,6 @@ Titles (5): "Feb 1 Nundi 8000 Watch Hours! Monetization Rule Change | Telugu" (b
 Long description: hook + chapters (00:00 ... per rendered timings) + CTA + hashtags.
 Shorts descriptions: standalone summary + "Full plan long video lo link pin chesanu" + hashtags.
 Pinned comment: "Mee current watch hours enni? Comment cheyyandi — gap lekka chepthanu!"
+
+## Expansion note (final)
+Long base 56 lines rendered 3:37, so 48 extra lines were interleaved (vo/seq.json, 104 lines, final 7:23.10, -14.0 LUFS). Shorts expanded 10->17 lines each (final 61.9s/61.9s/59.8s, GAP 0.18 in make_shorts.py to meet the 55-62s spec at natural pace).
